@@ -79,6 +79,7 @@ def main():
         print("没有待合成的集。")
         return
     jobs = {"model": QW["model"], "refs": ref_payload(),
+            "dtype": QW.get("dtype", "float32"), "batch": QW.get("batch", 8), "batch_chars": QW.get("batch_chars", 480),
             "episodes": [{"id": ep["id"], "turns": turns_for(ep, v)[:args.max_turns]} for ep, v in eps]}
     user = kaggle_user()
     slug = f"{user}/podcast-qwen-tts"
@@ -90,8 +91,10 @@ def main():
     (kdir / "kernel-metadata.json").write_text(json.dumps({
         "id": slug, "title": "podcast-qwen-tts", "code_file": "synth.py", "language": "python",
         "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
+        "machine_shape": QW.get("machine_shape", "NvidiaTeslaT4"),
         "dataset_sources": [], "competition_sources": [], "kernel_sources": [],
     }), encoding="utf-8")
+    print("Kaggle GPU 额度：", kaggle("quota", check=False).strip(), flush=True)
     print(kaggle("kernels", "push", "-p", str(kdir)))
     time.sleep(30)
     deadline = time.time() + 5 * 3600
@@ -115,6 +118,7 @@ def main():
     with tarfile.open(dl / "out.tar") as tf:
         tf.extractall(ROOT / "build" / "qwen")
     print((ROOT / "build" / "qwen" / "out" / "stats.txt").read_text(encoding="utf-8"))
+    print("Kaggle GPU 额度：", kaggle("quota", check=False).strip(), flush=True)
 
 
 if __name__ == "__main__":
