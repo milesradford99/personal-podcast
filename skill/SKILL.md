@@ -14,7 +14,7 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
 - 电台仓库（含 `podcast.json`、`tools/render.py`、`.github/workflows/publish.yml`）已克隆到当前工作目录，且你有推送权限。不在仓库里时，先问用户仓库地址并克隆。
 - Notion 连接器可用。**只读 Notion，绝不修改。**
 - 关键文件：
-  - `podcast.json`：配置。`notion_root` 是知识库根页面，`per_run_minutes` 是每次产出的目标时长，`voices` 是两位主持人的音色：`B` 是主讲（F1 温柔知性女声），`A` 是搭档（M2 科技青年男声）。
+  - `podcast.json`：配置。`notion_root` 是知识库根页面，`per_run_minutes` 是每次产出的目标时长。两位主持人：`B` 是主讲（温柔知性女声），`A` 是搭档（科技青年男声）。`engine` 是 `qwen` 时用 Qwen3-TTS 合成：`qwen.voices.A`、`qwen.voices.B` 的音色是用 VoiceDesign 设计好、存在 `voices/*.wav` 里的，每集用 Base 模型克隆，音色固定。`engine` 改回 `edge` 就用 `voices` 里的 edge-tts 音色（Brian、Vivienne 多语言）。
   - `state/notion-index.json`：你维护的状态，结构见下文。
   - `docs/episodes.json`：已发布的集，由 Actions 写入，你只读。
   - `episodes/<id>/episode.json`：每集脚本，由你新建。
@@ -176,5 +176,5 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
 - “做 3 集”“做 2 小时”：覆盖 `per_run_minutes`。
 - “做某某笔记”“只做 Go 分类”：直接按指定选题，跳过优先级。
 - “只要稿子，先不配音”：照常走完四步和朗读适配，把 `episode.json` 和 `work/` 下的文件交给用户，不提交、不推送。
-- “换某个主持人的声音”：改 `podcast.json` 里对应的 `voices` 项。只影响之后渲染的集。
+- “换某个主持人的声音”：Qwen 引擎下，用 VoiceDesign 写一段音色描述，生成试听（`samples/voicedesign/voices.json` 改描述后推送，会触发试听工作流），选中的那段转成 24kHz 单声道 wav 放到 `voices/`，再改 `podcast.json` 里对应 `qwen.voices` 项的 `ref_audio`、`ref_text`（试听那句台词原文）和 `design_instruct`。edge 引擎下：改 `voices` 里对应项的 `voice`，同时设置 `rate` 和 `pitch`：女声音高 `-2Hz`、男声 `-4Hz` 能去掉电子味；多语言音色说中文时原速偏慢，用 `+16%` 左右。只影响之后渲染的集。
 - “重做某一集”：改写对应的 `episode.json`，同时从 `docs/episodes.json` 删掉这一集的条目、删掉 `docs/chapters/<id>.json`，再提交。Actions 会用同一个 id 重新渲染并覆盖原音频。

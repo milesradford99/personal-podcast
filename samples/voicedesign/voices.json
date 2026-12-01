@@ -1,0 +1,138 @@
+{
+ "seed": 1234,
+ "ref_text": {
+  "female": "大家好，欢迎收听我的无限电台。今天我们换个方式聊技术：我来当面试官，问一道看起来很简单、其实能挖得很深的题。",
+  "male": "嗯，这题我之前确实踩过坑。一开始我觉得加个缓存就完事了，后来线上半夜命中率掉到零，才发现问题没那么简单。"
+ },
+ "voices": [
+  {
+   "id": "F1-温柔知性",
+   "gender": "female",
+   "instruct": "温柔知性的女性声音，语速中等偏慢，语调中带有思考和关切的情感，仿佛在耐心地向朋友解释一个复杂的概念。",
+   "source": "CSDN《Qwen3-TTS-12Hz-1.7B-Base音色设计实战》作者实测，说听起来像耐心讲解的老师",
+   "url": "https://agent.csdn.net/6a4e4d46662f9a54cb8bb1b2.html"
+  },
+  {
+   "id": "F2-年轻知性",
+   "gender": "female",
+   "instruct": "年轻知性的女性声音，语速平稳清晰，带有温和的教导语气，适合教育类内容",
+   "source": "CSDN《Qwen3-TTS全功能演示》VoiceDesign 代码示例",
+   "url": "https://mcp.csdn.net/6a32528c662f9a54cb80c480.html"
+  },
+  {
+   "id": "F3-沉稳冷幽默",
+   "gender": "female",
+   "instruct": "A thoughtful female voice in her 40s with a calm, lower register and measured, deliberate pacing, with a touch of dry wit, pausing slightly before key points.",
+   "source": "Stream 博客双人播客示例的主持人 B（去掉了英式口音一句）",
+   "url": "https://getstream.io/blog/qwen3-voice-design/"
+  },
+  {
+   "id": "F4-温暖旁白",
+   "gender": "female",
+   "instruct": "A warm, confident female narrator in her 30s with a clear mid-range voice.",
+   "source": "Stream 博客，实际用作 Vision Agents 插件里的旁白音色",
+   "url": "https://getstream.io/blog/qwen3-voice-design/"
+  },
+  {
+   "id": "F5-干净自然",
+   "gender": "female",
+   "instruct": "Young adult with a neutral-leaning female voice, mid pitch, and a clean, clear timbre. Use a medium pace that feels friendly, natural, and unforced.",
+   "source": "qwen3tts.net 提示词指南的助手类模板",
+   "url": "https://www.qwen3tts.net/qwen3-tts-prompt-guide"
+  },
+  {
+   "id": "M1-温暖朗读",
+   "gender": "male",
+   "instruct": "A man in his forties with a warm, natural, medium-low voice, speaking clearly and calmly at an easy conversational pace, like someone reading aloud to a friend.",
+   "source": "Armin Ronacher 博客《Custom Voices With Qwen3-TTS》，作者实际拿来做旁白底音",
+   "url": "https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/"
+  },
+  {
+   "id": "M2-科技青年",
+   "gender": "male",
+   "instruct": "青年男性，音色干净明亮，略带一点沙哑的质感，语速较快，充满朝气和探索欲，像科技爱好者分享新发现。",
+   "source": "CSDN《音色设计实战》作者实测，说沙哑是质感不是失真",
+   "url": "https://agent.csdn.net/6a4e4d46662f9a54cb8bb1b2.html"
+  },
+  {
+   "id": "M3-沉稳播报",
+   "gender": "male",
+   "instruct": "40岁左右的成熟男性，音调低沉而稳定，语速适中且清晰，带有权威感和信任感，适合新闻播报和专业讲解",
+   "source": "CSDN《Qwen3-TTS全功能演示》，作者说生成结果与描述高度匹配",
+   "url": "https://mcp.csdn.net/6a32528c662f9a54cb80c480.html"
+  },
+  {
+   "id": "M4-开朗主持",
+   "gender": "male",
+   "instruct": "A cheerful male voice in his early 30s with a warm, mid-range tone and upbeat, energetic pacing, friendly and conversational.",
+   "source": "Stream 博客双人播客示例的主持人 A（去掉了美式口音和笑声一句）",
+   "url": "https://getstream.io/blog/qwen3-voice-design/"
+  },
+  {
+   "id": "M5-理性科普",
+   "gender": "male",
+   "instruct": "Male, age 35 to 45, with a mid-low pitch and precise articulation. Use a medium-slow pace, rational tone, and a subtle sense of curiosity for science documentary narration.",
+   "source": "qwen3tts.net 提示词指南的科普纪录片模板",
+   "url": "https://www.qwen3tts.net/qwen3-tts-prompt-guide"
+  },
+  {
+   "id": "M6-年轻专业",
+   "gender": "male",
+   "instruct": "Male, 25 years old, friendly and professional tone",
+   "source": "Qwen3-TTS 官方文档 Voice Design 指南示例",
+   "url": "https://www.mintlify.com/QwenLM/Qwen3-TTS/guides/voice-design"
+  }
+ ],
+ "pairs": [
+  [
+   "F1-温柔知性",
+   "M2-科技青年"
+  ],
+  [
+   "F3-沉稳冷幽默",
+   "M1-温暖朗读"
+  ],
+  [
+   "F2-年轻知性",
+   "M4-开朗主持"
+  ],
+  [
+   "F5-干净自然",
+   "M6-年轻专业"
+  ],
+  [
+   "F4-温暖旁白",
+   "M5-理性科普"
+  ],
+  [
+   "F1-温柔知性",
+   "M3-沉稳播报"
+  ]
+ ],
+ "dialogue": [
+  {
+   "speaker": "B",
+   "text": "好，那我们聊点基础的。你写过本地缓存吧？"
+  },
+  {
+   "speaker": "A",
+   "text": "写过，就是开个 map，接口慢的时候先查 map。"
+  },
+  {
+   "speaker": "B",
+   "text": "那 map 一直往里塞，会怎么样？"
+  },
+  {
+   "speaker": "A",
+   "text": "会越来越大，最后……进程 OOM 掉。所以得限制容量，满了就得扔掉一些。"
+  },
+  {
+   "speaker": "B",
+   "text": "嗯。那你现在给我手写一个 LRU，Get 和 Put，都要常数时间。先说思路。"
+  },
+  {
+   "speaker": "A",
+   "text": "LRU 就是扔掉最久没用过的。我先想想……按 key 找数据，要常数时间，那肯定是哈希表。"
+  }
+ ]
+}
