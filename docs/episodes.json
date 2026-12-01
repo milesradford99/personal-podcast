@@ -178,5 +178,125 @@
       }
     ],
     "published_at": "2026-11-25T09:12:47+00:00"
+  },
+  {
+    "id": "2026-12-01-agent-loop-p1",
+    "seq": 4,
+    "title": "Agent loop 精读（上）：一轮之内",
+    "description": "从只请求一次模型开始，一版一版读 pi 的 agent-loop.ts：循环为什么是协议推出来的，出错为什么直接退出，被截断的工具调用为什么一个都不执行，工具到底怎么并行执行。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "1. Agent loop 逐段精读（agent-loop.ts）",
+        "url": "https://app.notion.com/p/420d45e5266781beb989f2d458942979",
+        "last_edited": "2026-11-23T05:02:38Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-agent-loop-p1/2026-12-01-agent-loop-p1.mp3",
+    "bytes": 5947524,
+    "duration": 742.4,
+    "chapters": [
+      {
+        "title": "开场：一个能通过校验的半截文件",
+        "startTime": 0.0,
+        "endTime": 73.71
+      },
+      {
+        "title": "入口：两个函数，一个 runLoop",
+        "startTime": 73.71,
+        "endTime": 112.82
+      },
+      {
+        "title": "第零版和第一版：循环是协议推出来的",
+        "startTime": 112.82,
+        "endTime": 213.19
+      },
+      {
+        "title": "第二版：只发事件",
+        "startTime": 213.19,
+        "endTime": 304.22
+      },
+      {
+        "title": "第三版：出错和中止，直接退出",
+        "startTime": 304.22,
+        "endTime": 412.58
+      },
+      {
+        "title": "第四版：截断的消息，工具一个都不执行",
+        "startTime": 412.58,
+        "endTime": 493.69
+      },
+      {
+        "title": "第五版：工具可以叫停",
+        "startTime": 493.69,
+        "endTime": 560.37
+      },
+      {
+        "title": "工具执行：预检一个一个来，执行一起跑，结果按原顺序",
+        "startTime": 560.37,
+        "endTime": 704.28
+      },
+      {
+        "title": "收尾",
+        "startTime": 704.28,
+        "endTime": 742.38
+      }
+    ],
+    "published_at": "2026-12-01T13:44:12+00:00"
+  },
+  {
+    "id": "2026-12-01-agent-loop-p2",
+    "seq": 5,
+    "title": "Agent loop 精读（下）：什么时候可以改上下文",
+    "description": "接着读后六版：用户中途插话该塞在哪，排队的任务怎么等，上层应用的三个钩子为什么都放在同一个位置，工具列表变了怎么告诉模型。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "1. Agent loop 逐段精读（agent-loop.ts）",
+        "url": "https://app.notion.com/p/420d45e5266781beb989f2d458942979",
+        "last_edited": "2026-11-23T05:02:38Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-agent-loop-p2/2026-12-01-agent-loop-p2.mp3",
+    "bytes": 4776757,
+    "duration": 596.2,
+    "chapters": [
+      {
+        "title": "开场：上期留下的问题",
+        "startTime": 0.0,
+        "endTime": 23.5
+      },
+      {
+        "title": "第六版：steering 只有一条合法的缝",
+        "startTime": 23.5,
+        "endTime": 108.41
+      },
+      {
+        "title": "第七版：follow-up，和第三版的 return",
+        "startTime": 108.41,
+        "endTime": 182.99
+      },
+      {
+        "title": "第八版：finishTurn，让上层表态",
+        "startTime": 182.99,
+        "endTime": 303.39
+      },
+      {
+        "title": "第九版和第十版：两个看起来很像的钩子",
+        "startTime": 303.39,
+        "endTime": 429.81
+      },
+      {
+        "title": "第十一版：工具列表变了，也是一条消息",
+        "startTime": 429.81,
+        "endTime": 532.73
+      },
+      {
+        "title": "回头看这十一步",
+        "startTime": 532.73,
+        "endTime": 596.19
+      }
+    ],
+    "published_at": "2026-12-01T13:44:27+00:00"
   }
 ]

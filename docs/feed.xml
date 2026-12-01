@@ -42,5 +42,27 @@
 <itunes:episodeType>full</itunes:episodeType>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-11-25-sdk-p2.json" type="application/json+chapters"/>
 </item>
+<item>
+<title>Agent loop 精读（上）：一轮之内</title>
+<description>从只请求一次模型开始，一版一版读 pi 的 agent-loop.ts：循环为什么是协议推出来的，出错为什么直接退出，被截断的工具调用为什么一个都不执行，工具到底怎么并行执行。</description>
+<guid isPermaLink="false">2026-12-01-agent-loop-p1</guid>
+<pubDate>Tue, 01 Dec 2026 13:44:12 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-agent-loop-p1/2026-12-01-agent-loop-p1.mp3" length="5947524" type="audio/mpeg"/>
+<itunes:duration>00:12:22</itunes:duration>
+<itunes:episode>4</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-agent-loop-p1.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Agent loop 精读（下）：什么时候可以改上下文</title>
+<description>接着读后六版：用户中途插话该塞在哪，排队的任务怎么等，上层应用的三个钩子为什么都放在同一个位置，工具列表变了怎么告诉模型。</description>
+<guid isPermaLink="false">2026-12-01-agent-loop-p2</guid>
+<pubDate>Tue, 01 Dec 2026 13:44:27 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-agent-loop-p2/2026-12-01-agent-loop-p2.mp3" length="4776757" type="audio/mpeg"/>
+<itunes:duration>00:09:56</itunes:duration>
+<itunes:episode>5</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-agent-loop-p2.json" type="application/json+chapters"/>
+</item>
 </channel>
 </rss>

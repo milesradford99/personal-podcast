@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：一个能通过校验的半截文件",
+      "startTime": 0.0,
+      "endTime": 73.71
+    },
+    {
+      "title": "入口：两个函数，一个 runLoop",
+      "startTime": 73.71,
+      "endTime": 112.82
+    },
+    {
+      "title": "第零版和第一版：循环是协议推出来的",
+      "startTime": 112.82,
+      "endTime": 213.19
+    },
+    {
+      "title": "第二版：只发事件",
+      "startTime": 213.19,
+      "endTime": 304.22
+    },
+    {
+      "title": "第三版：出错和中止，直接退出",
+      "startTime": 304.22,
+      "endTime": 412.58
+    },
+    {
+      "title": "第四版：截断的消息，工具一个都不执行",
+      "startTime": 412.58,
+      "endTime": 493.69
+    },
+    {
+      "title": "第五版：工具可以叫停",
+      "startTime": 493.69,
+      "endTime": 560.37
+    },
+    {
+      "title": "工具执行：预检一个一个来，执行一起跑，结果按原顺序",
+      "startTime": 560.37,
+      "endTime": 704.28
+    },
+    {
+      "title": "收尾",
+      "startTime": 704.28,
+      "endTime": 742.38
+    }
+  ]
+}
