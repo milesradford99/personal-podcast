@@ -2,7 +2,7 @@
 """把待渲染的集交给 Kaggle 免费 GPU 用 Qwen3-TTS 合成，等它跑完，把逐句音频取回到 build/qwen/。
 在 GitHub Actions 里运行，需要 KAGGLE_API_TOKEN（新令牌）或 KAGGLE_USERNAME+KAGGLE_KEY（旧版 kaggle.json）。
 用法：python tools/kaggle_job.py            # 合成所有未发布的集
-      python tools/kaggle_job.py --samples  # 合成音色对比样本（第一集前两章，多种搭配）"""
+音色：podcast.json 的 qwen.voices，用 Base 模型克隆 voices/*.wav（VoiceDesign 设计的音色）。"""
 import re
 import argparse, base64, json, os, subprocess, sys, tarfile, time
 from pathlib import Path
@@ -11,25 +11,21 @@ import render
 
 ROOT = render.ROOT
 QW = render.CONFIG["qwen"]
-SAMPLE_PAIRS = [("Vivian", "Uncle_Fu"), ("Serena", "Uncle_Fu"), ("Vivian", "Dylan"), ("Serena", "Aiden"), ("Vivian", "Ryan")]
 
 
 def turns_for(ep, voices):
-    out = []
-    for _, line in render.merge_turns(ep):
-        v = voices[line["speaker"]]
-        out.append({"text": line["text"], "speaker": v["speaker"], "instruct": v.get("instruct")})
-    return out
+    return [{"text": line["text"], "voice": line["speaker"] if line["speaker"] in voices else next(iter(voices))}
+            for _, line in render.merge_turns(ep)]
 
 
-def sample_episodes():
-    base = json.loads((render.EPISODES_DIR / "2026-11-25-cache-eviction" / "episode.json").read_text(encoding="utf-8"))
-    eps = []
-    for iv, cand in SAMPLE_PAIRS:
-        ep = dict(base, id=f"s-{iv.lower()}-{cand.lower().replace('_', '')}", chapters=base["chapters"][:2])
-        voices = {"A": dict(QW["voices"]["A"], speaker=cand), "B": dict(QW["voices"]["B"], speaker=iv)}
-        eps.append((ep, voices))
-    return eps
+def ref_payload():
+    """克隆参考音频（VoiceDesign 设计好的音色）转成 flac 后随任务一起发给 Kaggle"""
+    refs = {}
+    for k, v in QW["voices"].items():
+        flac = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(ROOT / v["ref_audio"]),
+                               "-ac", "1", "-ar", "24000", "-f", "flac", "-"], capture_output=True, check=True).stdout
+        refs[k] = {"audio": base64.b64encode(flac).decode(), "text": v["ref_text"]}
+    return refs
 
 
 def pending_episodes():
@@ -70,14 +66,20 @@ def kaggle_user():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--samples", action="store_true")
+    ap.add_argument("--only", help="只合成指定 id（已发布的也行，用来试听）")
+    ap.add_argument("--max-turns", type=int, help="每集只合成前几句（试跑用）")
     args = ap.parse_args()
     clean_env()
-    eps = sample_episodes() if args.samples else pending_episodes()
+    if args.only:
+        f = render.EPISODES_DIR / args.only / "episode.json"
+        eps = [(json.loads(f.read_text(encoding="utf-8")), QW["voices"])]
+    else:
+        eps = pending_episodes()
     if not eps:
         print("没有待合成的集。")
         return
-    jobs = {"model": QW["model"], "episodes": [{"id": ep["id"], "turns": turns_for(ep, v)} for ep, v in eps]}
+    jobs = {"model": QW["model"], "refs": ref_payload(),
+            "episodes": [{"id": ep["id"], "turns": turns_for(ep, v)[:args.max_turns]} for ep, v in eps]}
     user = kaggle_user()
     slug = f"{user}/podcast-qwen-tts"
     kdir = ROOT / "build" / "kaggle"
@@ -113,13 +115,6 @@ def main():
     with tarfile.open(dl / "out.tar") as tf:
         tf.extractall(ROOT / "build" / "qwen")
     print((ROOT / "build" / "qwen" / "out" / "stats.txt").read_text(encoding="utf-8"))
-    if args.samples:
-        import asyncio, shutil
-        (ROOT / "out").mkdir(exist_ok=True)
-        for ep, _ in eps:
-            mp3, total, _ = asyncio.run(render.render_episode(ep, "files"))
-            shutil.copy(mp3, ROOT / "out" / f"{ep['id']}.mp3")
-            print(ep["id"], f"{total:.0f} 秒")
 
 
 if __name__ == "__main__":

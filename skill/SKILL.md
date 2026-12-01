@@ -12,7 +12,7 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
 - 电台仓库（含 `podcast.json`、`tools/render.py`、`.github/workflows/publish.yml`）已克隆到当前工作目录，且你有推送权限。不在仓库里时，先问用户仓库地址并克隆。
 - Notion 连接器可用。**只读 Notion，绝不修改。**
 - 关键文件：
-  - `podcast.json`：配置。`notion_root` 是知识库根页面，`per_run_minutes` 是每次产出的目标时长，`voices.A` 是候选人（默认 Brian 多语言），`voices.B` 是面试官（默认 Vivienne 多语言），音色可以在这里换。
+  - `podcast.json`：配置。`notion_root` 是知识库根页面，`per_run_minutes` 是每次产出的目标时长，`engine` 是 `qwen` 时用 Qwen3-TTS 合成：`qwen.voices.A` 是候选人（科技青年），`qwen.voices.B` 是面试官（温柔知性），两个音色是用 VoiceDesign 设计好、存在 `voices/*.wav` 里的，每集用 Base 模型克隆，音色固定。`engine` 改回 `edge` 就用 `voices` 里的 edge-tts 音色（Brian、Vivienne 多语言）。
   - `state/notion-index.json`：你维护的状态，结构见下文。
   - `docs/episodes.json`：已发布的集，由 Actions 写入，你只读。
   - `episodes/<id>/episode.json`：每集脚本，由你新建。
@@ -176,5 +176,5 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
 - “做 3 集”“做 2 小时”：覆盖 `per_run_minutes`。
 - “做某某笔记”“只做 Go 分类”：直接按指定选题，跳过优先级。
 - “换成系统设计面”：指定面试风格。
-- “换面试官的声音”：改 `podcast.json` 里 `voices.B.voice`，同时设置 `rate` 和 `pitch`：女声音高 `-2Hz`、男声 `-4Hz` 能去掉电子味，语速一般用 `+0%`；`en-US-BrianMultilingualNeural` 这类多语言音色说中文时原速偏慢，用 `+16%` 左右。只影响之后渲染的集。
+- “换面试官的声音”：Qwen 引擎下，用 VoiceDesign 写一段音色描述，生成试听（`samples/voicedesign/voices.json` 改描述后推送，会触发试听工作流），选中的那段转成 24kHz 单声道 wav 放到 `voices/`，再改 `podcast.json` 里 `qwen.voices.B` 的 `ref_audio`、`ref_text`（试听那句台词原文）和 `design_instruct`。edge 引擎下：改 `voices.B.voice`，同时设置 `rate` 和 `pitch`：女声音高 `-2Hz`、男声 `-4Hz` 能去掉电子味；多语言音色说中文时原速偏慢，用 `+16%` 左右。只影响之后渲染的集。
 - “重做某一集”：改写对应的 `episode.json`，同时从 `docs/episodes.json` 删掉这一集的条目、删掉 `docs/chapters/<id>.json`，再提交。Actions 会用同一个 id 重新渲染并覆盖原音频。
