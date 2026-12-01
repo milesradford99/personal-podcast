@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：上期留下的问题",
+      "startTime": 0.0,
+      "endTime": 23.5
+    },
+    {
+      "title": "第六版：steering 只有一条合法的缝",
+      "startTime": 23.5,
+      "endTime": 108.41
+    },
+    {
+      "title": "第七版：follow-up，和第三版的 return",
+      "startTime": 108.41,
+      "endTime": 182.99
+    },
+    {
+      "title": "第八版：finishTurn，让上层表态",
+      "startTime": 182.99,
+      "endTime": 303.39
+    },
+    {
+      "title": "第九版和第十版：两个看起来很像的钩子",
+      "startTime": 303.39,
+      "endTime": 429.81
+    },
+    {
+      "title": "第十一版：工具列表变了，也是一条消息",
+      "startTime": 429.81,
+      "endTime": 532.73
+    },
+    {
+      "title": "回头看这十一步",
+      "startTime": 532.73,
+      "endTime": 596.19
+    }
+  ]
+}
