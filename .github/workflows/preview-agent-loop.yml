@@ -1,0 +1,43 @@
+name: 临时：Agent loop 新稿试听
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/preview-agent-loop.yml"]
+permissions:
+  contents: write
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts mutagen "kaggle>=1.8.0" six
+      - name: Kaggle 上合成两集（只合成未发布的，也就是这两集）
+        shell: bash
+        run: python tools/kaggle_job.py 2>&1 | tee job.log; exit ${PIPESTATUS[0]}
+      - name: 拼成整集（不发布、不提交）
+        run: python tools/render.py --tts files
+      - name: 上传试听
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls -la build
+          gh release delete agent-loop-preview --yes --cleanup-tag 2>/dev/null || true
+          gh release create agent-loop-preview build/2026-12-01-agent-loop-p1*.mp3 build/2026-12-01-agent-loop-p2*.mp3 --target "$GITHUB_SHA" --title "Agent loop 新稿试听" --notes "上下两集，温柔知性 + 科技青年" --prerelease
+      - name: 失败时上传日志
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          touch job.log
+          gh release delete agent-loop-preview-log --yes --cleanup-tag 2>/dev/null || true
+          gh release create agent-loop-preview-log job.log --target "$GITHUB_SHA" --title "试听日志" --notes "log" --prerelease
