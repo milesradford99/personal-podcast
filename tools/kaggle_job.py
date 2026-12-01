@@ -79,7 +79,7 @@ def main():
         print("没有待合成的集。")
         return
     jobs = {"model": QW["model"], "refs": ref_payload(),
-            "dtype": QW.get("dtype", "float32"), "batch": QW.get("batch", 8), "batch_chars": QW.get("batch_chars", 480),
+            "dtype": QW.get("dtype", "float32"), "batch": QW.get("batch", 8), "batch_chars": QW.get("batch_chars", 320),
             "episodes": [{"id": ep["id"], "turns": turns_for(ep, v)[:args.max_turns]} for ep, v in eps]}
     user = kaggle_user()
     slug = f"{user}/podcast-qwen-tts"
@@ -108,7 +108,7 @@ def main():
             out = ROOT / "build" / "kaggle-log"
             kaggle("kernels", "output", slug, "-p", str(out), check=False)
             for p in out.glob("*.log"):
-                print(p.read_text(errors="ignore")[-4000:])
+                print(p.read_text(errors="ignore")[-12000:])
             sys.exit("Kaggle 运行失败")
         if time.time() > deadline:
             sys.exit("Kaggle 超时")
