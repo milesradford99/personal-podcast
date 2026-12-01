@@ -19,11 +19,11 @@ def turns_for(ep, voices):
 
 
 def ref_payload():
-    """克隆参考音频（VoiceDesign 设计好的音色）转成 flac 后随任务一起发给 Kaggle"""
+    """克隆参考音频（VoiceDesign 设计好的音色）转成 mp3 后随任务一起发给 Kaggle"""
     refs = {}
     for k, v in QW["voices"].items():
         flac = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(ROOT / v["ref_audio"]),
-                               "-ac", "1", "-ar", "24000", "-f", "flac", "-"], capture_output=True, check=True).stdout
+                               "-ac", "1", "-ar", "24000", "-b:a", "96k", "-f", "mp3", "-"], capture_output=True, check=True).stdout
         refs[k] = {"audio": base64.b64encode(flac).decode(), "text": v["ref_text"]}
     return refs
 

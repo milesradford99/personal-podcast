@@ -21,7 +21,8 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q edge-tts mutagen "kaggle>=1.8.0" six
-      - run: python tools/kaggle_job.py --only 2026-11-25-cache-eviction --max-turns 12
+      - run: python tools/kaggle_job.py --only 2026-11-25-cache-eviction --max-turns 12 2>&1 | tee job.log; exit ${PIPESTATUS[0]}
+        shell: bash
       - name: 拼成试听
         env:
           GH_TOKEN: ${{ github.token }}
@@ -41,3 +42,11 @@ jobs:
           PY
           gh release delete qwen-clone-test --yes --cleanup-tag 2>/dev/null || true
           gh release create qwen-clone-test clone-test.mp3 build/qwen/out/stats.txt --target "$GITHUB_SHA" --title "Qwen 克隆音色试跑" --notes "温柔知性 + 科技青年" --prerelease
+      - name: 失败时上传日志
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          touch job.log
+          gh release delete qwen-clone-test-log --yes --cleanup-tag 2>/dev/null || true
+          gh release create qwen-clone-test-log job.log --target "$GITHUB_SHA" --title "试跑日志" --notes "log" --prerelease

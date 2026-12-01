@@ -13,7 +13,7 @@ print(f"加载 {time.time() - t0:.0f} 秒", flush=True)
 os.makedirs("/kaggle/working/refs", exist_ok=True)
 prompts = {}
 for k, r in JOBS["refs"].items():
-    path = f"/kaggle/working/refs/{k}.flac"
+    path = f"/kaggle/working/refs/{k}.mp3"
     open(path, "wb").write(base64.b64decode(r["audio"]))
     prompts[k] = model.create_voice_clone_prompt(ref_audio=path, ref_text=r["text"])
 root = "/kaggle/working/out"
