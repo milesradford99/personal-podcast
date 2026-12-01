@@ -227,35 +227,72 @@ def publish_release(ep, mp3):
     return f"https://github.com/{repo}/releases/download/{tag}/{mp3.name}"
 
 
+def _abs(url, site):
+    """播客 App 只认绝对地址：相对路径按站点根目录补全。"""
+    return url if re.match(r"^https?://", url) else site + url.lstrip("/")
+
+
+def _hms(sec):
+    d = int(sec)
+    return f"{d // 3600:02d}:{d % 3600 // 60:02d}:{d % 60:02d}"
+
+
 def build_feed(items):
     site = CONFIG["site_url"].rstrip("/") + "/"
+    cover = f"{site}cover.png"
+    items = sorted(items, key=lambda x: x["seq"])
+    latest = max((it["published_at"] for it in items), default=None)
     out = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" '
-        'xmlns:podcast="https://podcastindex.org/namespace/1.0">',
+        'xmlns:podcast="https://podcastindex.org/namespace/1.0" '
+        'xmlns:atom="http://www.w3.org/2005/Atom" '
+        'xmlns:content="http://purl.org/rss/1.0/modules/content/">',
         "<channel>",
         f"<title>{escape(CONFIG['title'])}</title>",
         f"<link>{escape(site)}</link>",
+        f'<atom:link href="{escape(site)}feed.xml" rel="self" type="application/rss+xml"/>',
         f"<description>{escape(CONFIG['description'])}</description>",
+        f"<itunes:summary>{escape(CONFIG['description'])}</itunes:summary>",
         f"<language>{CONFIG.get('language', 'zh-cn')}</language>",
+        f"<copyright>© {datetime.now(timezone.utc).year} {escape(CONFIG['author'])}</copyright>",
         f"<itunes:author>{escape(CONFIG['author'])}</itunes:author>",
+        f"<itunes:owner><itunes:name>{escape(CONFIG['author'])}</itunes:name></itunes:owner>",
+        f'<itunes:category text="{escape(CONFIG.get("category", "Technology"))}"/>',
         "<itunes:type>serial</itunes:type>",
         "<itunes:explicit>false</itunes:explicit>",
-        f'<itunes:image href="{escape(site)}cover.png"/>',
+        f'<itunes:image href="{escape(cover)}"/>',
+        f"<image><url>{escape(cover)}</url><title>{escape(CONFIG['title'])}</title>"
+        f"<link>{escape(site)}</link></image>",
+        "<generator>personal-podcast/tools/render.py</generator>",
     ]
-    for n, it in enumerate(sorted(items, key=lambda x: x["seq"]), start=1):
+    if latest:
+        out.append(f"<lastBuildDate>{email.utils.format_datetime(datetime.fromisoformat(latest))}</lastBuildDate>")
+    for it in items:
         pub = email.utils.format_datetime(datetime.fromisoformat(it["published_at"]))
-        d = int(it["duration"])
+        desc = it.get("description", "")
+        # 节目说明里附上章节和参考资料，不支持章节的 App 也能看到
+        notes = [f"<p>{escape(desc)}</p>"] if desc else []
+        if it.get("chapters"):
+            notes.append("<p>章节</p><ul>" + "".join(
+                f"<li>{_hms(c['startTime'])} {escape(c['title'])}</li>" for c in it["chapters"]) + "</ul>")
+        if it.get("sources"):
+            notes.append("<p>参考</p><ul>" + "".join(
+                f'<li><a href="{escape(s["url"])}">{escape(s["title"])}</a></li>'
+                for s in it["sources"] if s.get("url")) + "</ul>")
         out += [
             "<item>",
             f"<title>{escape(it['title'])}</title>",
-            f"<description>{escape(it.get('description', ''))}</description>",
+            f"<link>{escape(site)}#{escape(it['id'])}</link>",
+            f"<description>{escape(desc)}</description>",
+            f"<content:encoded><![CDATA[{''.join(notes).replace(']]>', ']]]]><![CDATA[>')}]]></content:encoded>",
             f"<guid isPermaLink=\"false\">{escape(it['id'])}</guid>",
             f"<pubDate>{pub}</pubDate>",
-            f'<enclosure url="{escape(it["url"])}" length="{it["bytes"]}" type="audio/mpeg"/>',
-            f"<itunes:duration>{d // 3600:02d}:{d % 3600 // 60:02d}:{d % 60:02d}</itunes:duration>",
+            f'<enclosure url="{escape(_abs(it["url"], site))}" length="{it["bytes"]}" type="audio/mpeg"/>',
+            f"<itunes:duration>{_hms(it['duration'])}</itunes:duration>",
             f"<itunes:episode>{it['seq']}</itunes:episode>",
             "<itunes:episodeType>full</itunes:episodeType>",
+            f'<itunes:image href="{escape(cover)}"/>',
             f'<podcast:chapters url="{escape(site)}chapters/{escape(it["id"])}.json" '
             'type="application/json+chapters"/>',
             "</item>",

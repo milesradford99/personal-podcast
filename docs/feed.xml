@@ -1,67 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
 <title>我的无限电台</title>
 <link>https://milesradford99.github.io/personal-podcast/</link>
+<atom:link href="https://milesradford99.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
 <description>由我的 Notion 技术知识库自动生成的个人播客，永远有下一段可听。</description>
+<itunes:summary>由我的 Notion 技术知识库自动生成的个人播客，永远有下一段可听。</itunes:summary>
 <language>zh-cn</language>
+<copyright>© 2026 fly</copyright>
 <itunes:author>fly</itunes:author>
+<itunes:owner><itunes:name>fly</itunes:name></itunes:owner>
+<itunes:category text="Technology"/>
 <itunes:type>serial</itunes:type>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
-<item>
-<title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
-<description>模拟面试。面试官从手写 LRU 开始追问：全表扫描怎么办、LFU 的坑、Caffeine 凭什么命中率高、S3-FIFO 为什么不用锁、Redis 为什么不用严格 LRU。</description>
-<guid isPermaLink="false">2026-11-25-cache-eviction</guid>
-<pubDate>Tue, 01 Dec 2026 02:43:36 +0000</pubDate>
-<enclosure url="2026-11-25-cache-eviction.mp3" length="5377977" type="audio/mpeg"/>
-<itunes:duration>00:11:11</itunes:duration>
-<itunes:episode>1</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-11-25-cache-eviction.json" type="application/json+chapters"/>
-</item>
-<item>
-<title>面试：Claude Agent SDK（上）loop 到底跑在哪</title>
-<description>源码深挖面。从“它和直接调 API 有什么区别”问起，一路追到子进程架构、双向控制协议、hook 怎么跨进程调用、消息流的坑，以及三个工具参数的区别。</description>
-<guid isPermaLink="false">2026-11-25-sdk-p1</guid>
-<pubDate>Wed, 25 Nov 2026 09:10:49 +0000</pubDate>
-<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-11-25-sdk-p1/2026-11-25-sdk-p1.mp3" length="5092207" type="audio/mpeg"/>
-<itunes:duration>00:10:35</itunes:duration>
-<itunes:episode>2</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-11-25-sdk-p1.json" type="application/json+chapters"/>
-</item>
-<item>
-<title>面试：Claude Agent SDK（下）权限、默认值和上生产</title>
-<description>挑刺面。面试官专挑候选人方案里的漏洞：权限的六步判定顺序、系统提示默认是空的、设置文件会不会被加载、会话怎么跨机器恢复、子 agent 的真正价值，以及四种写 agent 的方式怎么选。</description>
-<guid isPermaLink="false">2026-11-25-sdk-p2</guid>
-<pubDate>Wed, 25 Nov 2026 09:12:47 +0000</pubDate>
-<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-11-25-sdk-p2/2026-11-25-sdk-p2.mp3" length="4689546" type="audio/mpeg"/>
-<itunes:duration>00:09:45</itunes:duration>
-<itunes:episode>3</itunes:episode>
-<itunes:episodeType>full</itunes:episodeType>
-<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-11-25-sdk-p2.json" type="application/json+chapters"/>
-</item>
+<image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
+<generator>personal-podcast/tools/render.py</generator>
+<lastBuildDate>Tue, 01 Dec 2026 13:44:27 +0000</lastBuildDate>
 <item>
 <title>Agent loop 精读（上）：一轮之内</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-agent-loop-p1</link>
 <description>从只请求一次模型开始，一版一版读 pi 的 agent-loop.ts：循环为什么是协议推出来的，出错为什么直接退出，被截断的工具调用为什么一个都不执行，工具到底怎么并行执行。</description>
+<content:encoded><![CDATA[<p>从只请求一次模型开始，一版一版读 pi 的 agent-loop.ts：循环为什么是协议推出来的，出错为什么直接退出，被截断的工具调用为什么一个都不执行，工具到底怎么并行执行。</p><p>章节</p><ul><li>00:00:00 开场：一个能通过校验的半截文件</li><li>00:01:13 入口：两个函数，一个 runLoop</li><li>00:01:52 第零版和第一版：循环是协议推出来的</li><li>00:03:33 第二版：只发事件</li><li>00:05:04 第三版：出错和中止，直接退出</li><li>00:06:52 第四版：截断的消息，工具一个都不执行</li><li>00:08:13 第五版：工具可以叫停</li><li>00:09:20 工具执行：预检一个一个来，执行一起跑，结果按原顺序</li><li>00:11:44 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/420d45e5266781beb989f2d458942979">1. Agent loop 逐段精读（agent-loop.ts）</a></li></ul>]]></content:encoded>
 <guid isPermaLink="false">2026-12-01-agent-loop-p1</guid>
 <pubDate>Tue, 01 Dec 2026 13:44:12 +0000</pubDate>
 <enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-agent-loop-p1/2026-12-01-agent-loop-p1.mp3" length="5947524" type="audio/mpeg"/>
 <itunes:duration>00:12:22</itunes:duration>
 <itunes:episode>4</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-agent-loop-p1.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>Agent loop 精读（下）：什么时候可以改上下文</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-agent-loop-p2</link>
 <description>接着读后六版：用户中途插话该塞在哪，排队的任务怎么等，上层应用的三个钩子为什么都放在同一个位置，工具列表变了怎么告诉模型。</description>
+<content:encoded><![CDATA[<p>接着读后六版：用户中途插话该塞在哪，排队的任务怎么等，上层应用的三个钩子为什么都放在同一个位置，工具列表变了怎么告诉模型。</p><p>章节</p><ul><li>00:00:00 开场：上期留下的问题</li><li>00:00:23 第六版：steering 只有一条合法的缝</li><li>00:01:48 第七版：follow-up，和第三版的 return</li><li>00:03:02 第八版：finishTurn，让上层表态</li><li>00:05:03 第九版和第十版：两个看起来很像的钩子</li><li>00:07:09 第十一版：工具列表变了，也是一条消息</li><li>00:08:52 回头看这十一步</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/420d45e5266781beb989f2d458942979">1. Agent loop 逐段精读（agent-loop.ts）</a></li></ul>]]></content:encoded>
 <guid isPermaLink="false">2026-12-01-agent-loop-p2</guid>
 <pubDate>Tue, 01 Dec 2026 13:44:27 +0000</pubDate>
 <enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-agent-loop-p2/2026-12-01-agent-loop-p2.mp3" length="4776757" type="audio/mpeg"/>
 <itunes:duration>00:09:56</itunes:duration>
 <itunes:episode>5</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-agent-loop-p2.json" type="application/json+chapters"/>
 </item>
 </channel>
