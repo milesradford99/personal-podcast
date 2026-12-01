@@ -1,0 +1,386 @@
+{
+  "id": "2026-12-01-netpoll",
+  "title": "Go netpoll 精读：一次 Read 的一生",
+  "description": "顺着一次 conn.Read 走完 Go 网络层：同步写法怎么换来异步性能，pollDesc 这张登记卡记着什么，Close 为什么不会串包，以及防丢唤醒的状态机和叫醒 epoll 的门铃。",
+  "format": "双人精读",
+  "sources": [
+    {
+      "title": "01-Go标准库netpoll深度剖析",
+      "url": "https://app.notion.com/p/423d45e5266781b9bf52f87bda7c4688",
+      "last_edited": "2026-11-25T07:40:27Z"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "开场：被复用的七号描述符",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "先说笔记里的一个场景。协程甲正准备 read 七号 fd，刚走到系统调用门口，被切走了。"
+        },
+        {
+          "speaker": "B",
+          "text": "这时协程乙把七号 close 了。紧接着来了个新客户端，内核把刚回收的七号分给了新连接。协程甲恢复执行，read 七号。"
+        },
+        {
+          "speaker": "A",
+          "text": "那它读走的，就是新连接的数据了。"
+        },
+        {
+          "speaker": "B",
+          "text": "直接裸调 close 就会这样。可在 Go 里，一个协程读、一个协程写、第三个协程 Close，是安全的。它怎么防住的，留到中间再说。"
+        },
+        {
+          "speaker": "B",
+          "text": "这篇是 Go 标准库的 netpoll。笔记开头一共问了四个问题，刚才的串包是第四个。"
+        },
+        {
+          "speaker": "B",
+          "text": "另外三个是：conn 的 Read 看着在傻等，为什么十万个连接，既没开十万个线程，CPU 也没卡死？"
+        },
+        {
+          "speaker": "B",
+          "text": "SetReadDeadline 或者 Close，怎么瞬间把卡在 Read 里的协程叫醒？"
+        },
+        {
+          "speaker": "B",
+          "text": "为什么读 Socket 并发再高都不卡线程，读本地磁盘文件却可能让线程数飙高？"
+        },
+        {
+          "speaker": "B",
+          "text": "我们顺着一次 Read 的完整生命周期，一个个讲到。"
+        }
+      ]
+    },
+    {
+      "title": "同步写法，异步性能",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Go 之前，写高并发网络服务有两条路。一连接一线程，代码好写，但线程太重，几千个连接，内存和上下文切换就吃不消。"
+        },
+        {
+          "speaker": "B",
+          "text": "手写 epoll 事件循环，比如用 C 语言写，或者用 Netty，性能很高，但业务被拆成满屏的回调和状态机。"
+        },
+        {
+          "speaker": "A",
+          "text": "Go 选的是第三条吧，两头都要。"
+        },
+        {
+          "speaker": "B",
+          "text": "它把操作系统的 IO 多路复用，Linux 的 epoll、macOS 的 kqueue、Windows 的 IOCP，直接嵌进 GMP 调度器里。"
+        },
+        {
+          "speaker": "B",
+          "text": "过程是这样：Go 在底层把所有网络 Socket 设成非阻塞。你调 Read，没数据时系统调用立刻返回 EAGAIN，意思是现在没数据，别干等。"
+        },
+        {
+          "speaker": "B",
+          "text": "Go 不卡线程，而是用 gopark 把这个协程挂起，线程马上去跑别的协程。"
+        },
+        {
+          "speaker": "B",
+          "text": "等网卡收到数据，epoll 亮灯，调度器再用 goready 把它放回运行队列。它醒来再读一次，就拿到了数据。"
+        },
+        {
+          "speaker": "A",
+          "text": "写的是同步代码，跑的是事件驱动。"
+        },
+        {
+          "speaker": "B",
+          "text": "笔记算了一笔示意：十万个连接，线程栈按一 MB 算，光栈就是一百 GB 左右；协程按两 KB 算，大约两百 MB。十万连接不卡死，就是这么回事。"
+        }
+      ]
+    },
+    {
+      "title": "四层包装，两张卡片",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "你拿到的 net 的 Conn，剥开是四层。最上面是 TCPConn，你调的 Read、Write、Close。下面一层存 IP、端口、协议。"
+        },
+        {
+          "speaker": "B",
+          "text": "再下面一层是 poll 包里的 FD，持有系统描述符，管并发安全；最底下是 runtime 里的 pollDesc，挂在 epoll 上。"
+        },
+        {
+          "speaker": "A",
+          "text": "真正要看的是后两层吧。"
+        },
+        {
+          "speaker": "B",
+          "text": "看懂这两层，就是八成精髓。"
+        },
+        {
+          "speaker": "B",
+          "text": "poll 的 FD 里，最关键的是一把轻量的原子锁，叫 fdMutex，里面有读锁位、写锁位和引用计数；还有一个标记，表示这个描述符走不走 netpoll。"
+        },
+        {
+          "speaker": "B",
+          "text": "pollDesc 像一张连接登记卡。rg 记着谁在等读，可能是一个状态，也可能直接存着那个协程的指针；rt 是读的超时定时器；还有一个版本号。"
+        },
+        {
+          "speaker": "B",
+          "text": "写那边也有对应的一套。"
+        },
+        {
+          "speaker": "B",
+          "text": "还有一件事先记着：注册 epoll 的时候，pollDesc 的内存地址，是直接塞进内核的事件结构里的。"
+        },
+        {
+          "speaker": "B",
+          "text": "分工就一句话：poll 的 FD 对外管安全，读写互不挡路，Close 和 Read 不打架。"
+        },
+        {
+          "speaker": "B",
+          "text": "pollDesc 对内接调度器，一边连着 epoll，一边记着谁在等、什么时候超时。"
+        }
+      ]
+    },
+    {
+      "title": "一次 Read 的全程，和谁在调 epoll wait",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "串起来走一遍。Read 先拿读锁，试一次非阻塞的 read，返回 EAGAIN。然后一路进到 runtime，把 rg 设成当前协程的指针，gopark 挂起。"
+        },
+        {
+          "speaker": "B",
+          "text": "这时候线程已经去跑别人了。"
+        },
+        {
+          "speaker": "B",
+          "text": "网卡收到数据，这个描述符进了 epoll 的就绪队列。"
+        },
+        {
+          "speaker": "B",
+          "text": "调度器调 netpoll，底下就是 epoll wait，收割就绪的 pollDesc，从 rg 里取出协程指针，goready。"
+        },
+        {
+          "speaker": "B",
+          "text": "协程被重新调度，再读一次，拿到数据，释放读锁返回。"
+        },
+        {
+          "speaker": "A",
+          "text": "那是谁在调 epoll wait？有一个专门的 epoll 线程？"
+        },
+        {
+          "speaker": "B",
+          "text": "这是笔记说最容易误解的地方：没有。是调度器里两个角色合力。"
+        },
+        {
+          "speaker": "B",
+          "text": "一个是干完活的工作线程，在 findRunnable 找新活的时候，顺手做一次非阻塞的 netpoll。"
+        },
+        {
+          "speaker": "B",
+          "text": "实在没活要去睡了，就留一个线程，阻塞地守着 epoll wait。"
+        },
+        {
+          "speaker": "A",
+          "text": "要是所有线程都在埋头算 CPU 密集的活，谁也不来查网络呢？"
+        },
+        {
+          "speaker": "B",
+          "text": "那就靠后台的 sysmon。它发现超过十毫秒没人轮询网络，就主动 netpoll 一次，把就绪的协程塞进全局队列，防止网络请求被饿死。"
+        }
+      ]
+    },
+    {
+      "title": "四个实战真相",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "SetReadDeadline 我一直以为是每次读的超时。建连的时候设十秒，之后每次 Read 都有十秒。"
+        },
+        {
+          "speaker": "B",
+          "text": "这是新手最常踩的坑。十秒一到，这条健康的长连接直接报 IO timeout。因为 rt 存的是一个绝对时间点，像闹钟定在十点零分十秒。"
+        },
+        {
+          "speaker": "B",
+          "text": "时间一到，定时器把 pollDesc 标成超时，把挂在 rg 上的协程强制叫醒，返回错误。"
+        },
+        {
+          "speaker": "B",
+          "text": "正确做法是在读循环里，每次 Read 之前都重新推一次，比如推到当前时间加三十秒，意思就是空闲三十秒没数据才超时。"
+        },
+        {
+          "speaker": "B",
+          "text": "第二个，就是开头那个七号描述符。Go 分几步来。Read 和 Write 各占 fdMutex 里不同的锁位，所以一读一写完全并发，互不阻塞。"
+        },
+        {
+          "speaker": "B",
+          "text": "别的协程调 Close，不会立刻关掉七号，而是先打上关闭标记，新的读写一律拒绝。"
+        },
+        {
+          "speaker": "A",
+          "text": "可要是有个读协程一直卡在 Read 里不出来，引用计数就一直不归零，Close 岂不是永远等下去？"
+        },
+        {
+          "speaker": "B",
+          "text": "所以第二步，是调 netpollunblock，把卡在 Read、Write 里的协程统统叫醒，返回 use of closed connection。"
+        },
+        {
+          "speaker": "B",
+          "text": "它们退出，引用计数减一。Close 用一个信号量等着，等到计数归零，确认再也没有任何协程握着七号，才真正调系统的 close。"
+        },
+        {
+          "speaker": "A",
+          "text": "等七号被内核分给新连接的时候，手里还拿着旧七号的协程，一个都没有了。"
+        },
+        {
+          "speaker": "B",
+          "text": "关闭的那一刻，和释放描述符的那一刻，被拆开了。"
+        },
+        {
+          "speaker": "B",
+          "text": "第三个，读本地磁盘文件不走 netpoll。"
+        },
+        {
+          "speaker": "A",
+          "text": "为什么不把磁盘文件也加进 epoll？"
+        },
+        {
+          "speaker": "B",
+          "text": "加不进去。Linux 的 epoll 支持管道和 Socket，不支持普通磁盘文件，加进去直接报 EPERM。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以打开的本地文件被标成阻塞模式，每次读都是阻塞系统调用，真的把线程卡住。"
+        },
+        {
+          "speaker": "B",
+          "text": "同时起五千个协程并发读盘，调度器为了不饿死其他任务，会不停地开新线程。默认上限一万个，超了直接崩溃，报线程数超限。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以大并发读写磁盘，要用带缓冲的 channel 或者工作池限制并发，比如最多同时十六到六十四个协程做磁盘 IO。"
+        },
+        {
+          "speaker": "B",
+          "text": "第四个，十万长连接时标准库的瓶颈。每个连接挂一个读协程，栈初始两 KB，业务跑过之后常涨到四到八 KB，再加 bufio 的 Reader 默认四 KB。"
+        },
+        {
+          "speaker": "B",
+          "text": "十万个什么都不干的空闲连接，站着不动就要一到两 GB。"
+        },
+        {
+          "speaker": "B",
+          "text": "而且标准库要求你先准备好 buf 再传进去，连接闲着，这块 buf 也一直占着，没法按需分配和零拷贝复用。"
+        },
+        {
+          "speaker": "B",
+          "text": "字节的 CloudWeGo Netpoll、社区的 gnet，就是冲着这种海量连接的场景去的。"
+        }
+      ]
+    },
+    {
+      "title": "三个底层巧思",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "再往深处，是三个很巧的底层设计。先看那个塞进内核的地址。"
+        },
+        {
+          "speaker": "A",
+          "text": "GC 看不见内核里存了什么。"
+        },
+        {
+          "speaker": "B",
+          "text": "对。如果 pollDesc 在普通的 Go 堆上，GC 可能以为没人引用它了，回收复用。过两毫秒来了个延迟包，内核把旧地址还回来，程序一解引用，当场内存错乱。"
+        },
+        {
+          "speaker": "B",
+          "text": "Go 的解法很干脆：pollCache，一块 GC 永远不管的内存。pollDesc 声明在堆外，只分配，永不还给操作系统。"
+        },
+        {
+          "speaker": "B",
+          "text": "连接关了，卡片不销毁，放回空闲链表复用。"
+        },
+        {
+          "speaker": "A",
+          "text": "复用又有新问题：老连接的迟到事件，会不会打到复用这张卡的新连接上？"
+        },
+        {
+          "speaker": "B",
+          "text": "所以每张卡带一个递增的版本号。关一次连接，版本号加一，旧事件带的还是旧号。事件回来先对一下，对不上直接忽略。"
+        },
+        {
+          "speaker": "B",
+          "text": "第二个，丢唤醒。协程刚发现 EAGAIN，正准备睡；就在闭眼前，数据到了，netpoll 来叫它，发现它还没睡下，就走了；下一刻它安心睡下去，再也没人叫醒。"
+        },
+        {
+          "speaker": "B",
+          "text": "这条连接永久卡死。"
+        },
+        {
+          "speaker": "A",
+          "text": "那直接睡之前加把锁不行吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "Go 没用锁，用的是 rg 上一个四状态的原子状态机：空闲，有数据了，准备睡，还有协程指针。"
+        },
+        {
+          "speaker": "B",
+          "text": "睡之前先占坑，把 rg 设成“准备睡”；真正挂起那一刻，再做一次原子比较交换，把“准备睡”换成自己的协程指针。"
+        },
+        {
+          "speaker": "B",
+          "text": "如果这中间数据到了，状态早被改成“有数据了”，比较交换就会失败。协程一看，数据已经到了，那就不睡了，直接去读。"
+        },
+        {
+          "speaker": "A",
+          "text": "先占坑，再确认。要是没有“准备睡”这一步，数据到的时候就分不清它是睡了还是没睡。"
+        },
+        {
+          "speaker": "B",
+          "text": "第三个，epoll wait 正睡着，突然来了个更早的超时。"
+        },
+        {
+          "speaker": "B",
+          "text": "比如一个线程没活干，epoll wait 设了十秒；第一秒的时候，另一个协程给某条连接设了一百毫秒的读超时。"
+        },
+        {
+          "speaker": "A",
+          "text": "死睡十秒的话，这个超时就晚了将近九秒。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以 Go 在 epoll 里提前放了一个门铃，Linux 下是一个 eventfd。"
+        },
+        {
+          "speaker": "B",
+          "text": "有更早的定时器要触发时，运行时调 netpollBreak，往里写一个字节，epoll wait 立刻被吵醒，重新算最近的定时器，一百毫秒的超时准时触发。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以叫醒协程的是超时定时器，门铃保证 epoll wait 不会睡过头，错过它。Close 能瞬间叫醒，靠的是 netpollunblock。"
+        }
+      ]
+    },
+    {
+      "title": "收尾",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "收一下架构。netpoll 把非阻塞 Socket 和 epoll 焊进 GMP 调度器，让你写同步代码，拿到异步的性能。"
+        },
+        {
+          "speaker": "B",
+          "text": "外面一层 poll 的 FD，用锁位和引用计数，保证读写并发、Close 不串包；里面一层 pollDesc，记着谁在等、什么时候超时，带着版本号防旧事件。"
+        },
+        {
+          "speaker": "A",
+          "text": "我记三条能马上用的：长连接每次 Read 前都要推 Deadline；磁盘文件不走 netpoll，大并发要自己控；十万空闲连接光站着就要一两个 GB。"
+        },
+        {
+          "speaker": "B",
+          "text": "那个一两个 GB，今天只点到为止。下次可以看字节的 CloudWeGo Netpoll，看它怎么绕开标准库，重写一套。"
+        }
+      ]
+    }
+  ]
+}
