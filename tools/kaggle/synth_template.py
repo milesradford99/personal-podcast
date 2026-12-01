@@ -31,13 +31,18 @@ for it in items:
 if cur:
     batches.append(cur)
 t1, audio_s = time.time(), 0.0
+def cap(batch):
+    # 12Hz 编码约每秒 12 个 token，中文约每秒 4 字；给两倍余量，防止某句不收尾一直生成到 2048 拖慢整批
+    return min(2048, max(len(t["text"]) for _, _, t in batch) * 6 + 60)
+
 def synth(batch, seed):
     # 显存不够就把这一批对半拆开重试，直到单句
     global audio_s
     try:
         torch.manual_seed(seed)
         wavs, sr = model.generate_voice_clone(text=[t["text"] for _, _, t in batch], language="Chinese",
-                                              voice_clone_prompt=[prompts[t["voice"]] for _, _, t in batch])
+                                              voice_clone_prompt=[prompts[t["voice"]] for _, _, t in batch],
+                                              max_new_tokens=cap(batch))
     except torch.OutOfMemoryError:
         torch.cuda.empty_cache()
         if len(batch) == 1:
