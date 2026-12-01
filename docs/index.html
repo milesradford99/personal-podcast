@@ -2,103 +2,336 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>我的无限电台</title>
+<meta name="description" content="由我的 Notion 技术知识库自动生成的个人播客，永远有下一段可听。">
+<meta name="theme-color" content="#d97757">
+<meta property="og:type" content="website">
+<meta property="og:title" content="我的无限电台">
+<meta property="og:description" content="技术精读 · 每日更新。由 Notion 技术知识库自动生成的个人播客。">
+<meta property="og:image" content="cover.png">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
 <link rel="manifest" href="manifest.json">
+<link rel="alternate" type="application/rss+xml" title="我的无限电台" href="feed.xml">
 <style>
-  :root { color-scheme: light dark; --accent: #d97757; }
-  body { font: 16px/1.5 -apple-system, "PingFang SC", "Noto Sans SC", sans-serif; margin: 0; padding: 16px; max-width: 640px; margin-inline: auto; }
-  h1 { font-size: 20px; margin: 4px 0 12px; }
-  .now { position: sticky; top: 0; background: Canvas; padding: 8px 0 12px; border-bottom: 1px solid #8884; }
-  .now .t { font-weight: 600; }
-  .now .c { color: #888; font-size: 14px; min-height: 21px; }
-  audio { width: 100%; margin-top: 8px; }
-  .ctl { display: flex; gap: 8px; margin-top: 8px; }
-  .ctl button { flex: 1; padding: 10px; border-radius: 10px; border: 1px solid #8886; background: transparent; font-size: 15px; }
-  ol { padding: 0; list-style: none; }
-  li.ep { padding: 10px 0; border-bottom: 1px solid #8882; }
-  li.ep.on > .h { color: var(--accent); font-weight: 600; }
-  li.ep.done > .h { opacity: .55; }
-  .h { cursor: pointer; }
-  .meta { color: #888; font-size: 13px; }
-  .chs { margin: 6px 0 0 12px; font-size: 14px; }
-  .chs div { cursor: pointer; padding: 2px 0; }
-  .chs div.on { color: var(--accent); }
-  .rss { font-size: 13px; color: #888; word-break: break-all; }
+  :root {
+    color-scheme: light;
+    --bg: #faf7f2; --surface: #ffffff; --surface-2: #f3eee6; --line: #e7dfd3;
+    --text: #1f1a17; --muted: #7a6f66; --accent: #c8623f; --accent-soft: #f6e3da; --on-accent: #fff;
+    --shadow: 0 1px 2px rgba(40,25,15,.06), 0 8px 24px rgba(40,25,15,.06);
+    --serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg: #161311; --surface: #1f1b18; --surface-2: #2a2420; --line: #342d28;
+      --text: #f3ece3; --muted: #a59a90; --accent: #e08462; --accent-soft: #3a2820; --on-accent: #1b1210;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #161311; --surface: #1f1b18; --surface-2: #2a2420; --line: #342d28;
+    --text: #f3ece3; --muted: #a59a90; --accent: #e08462; --accent-soft: #3a2820; --on-accent: #1b1210;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  a { color: inherit; }
+  svg { display: block; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+
+  /* 节目头部 */
+  .show { display: grid; grid-template-columns: 200px 1fr; gap: 28px; align-items: end; padding: 40px 0 8px; }
+  .show img { width: 100%; aspect-ratio: 1; border-radius: 14px; box-shadow: var(--shadow); background: #181513; }
+  .eyebrow { font-size: 13px; letter-spacing: .12em; color: var(--accent); font-weight: 600; }
+  .show h1 { font: 900 40px/1.15 var(--serif); margin: 6px 0 8px; letter-spacing: .02em; }
+  .byline { color: var(--muted); font-size: 14px; }
+  .desc { margin: 20px 0 0; color: var(--text); opacity: .86; max-width: 60ch; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 18px; border-radius: 999px; font-size: 15px; font-weight: 600; text-decoration: none; }
+  .btn.primary { background: var(--accent); color: var(--on-accent); }
+  .btn.ghost { border: 1px solid var(--line); background: var(--surface); }
+  .btn svg { width: 18px; height: 18px; }
+  .sub { display: none; margin-top: 14px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+  .sub.open { display: block; }
+  .sub p { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
+  .sub .apps { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .sub .apps a { font-size: 14px; padding: 6px 12px; border-radius: 999px; background: var(--surface-2); text-decoration: none; }
+  .feed { display: flex; gap: 8px; }
+  .feed input { flex: 1; min-width: 0; height: 38px; padding: 0 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font: 13px/1 ui-monospace, Menlo, monospace; }
+  .feed button { height: 38px; padding: 0 14px; border-radius: 10px; background: var(--surface-2); font-size: 14px; white-space: nowrap; }
+
+  /* 单集列表 */
+  .bar { display: flex; align-items: baseline; justify-content: space-between; border-top: 1px solid var(--line); padding: 22px 0 6px; margin-top: 32px; }
+  .bar h2 { margin: 0; font: 700 20px/1.3 var(--serif); }
+  .bar button { font-size: 13px; color: var(--muted); padding: 4px 0; }
+  ol.eps { list-style: none; margin: 0; padding: 0 0 180px; }
+  .ep { padding: 20px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 16px; }
+  .ep-top { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: start; }
+  .ep .meta { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+  .tag { font-size: 12px; padding: 1px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
+  .tag.new { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .tag.done { background: transparent; border: 1px solid var(--line); }
+  .ep h3 { margin: 6px 0 6px; font: 700 18px/1.45 var(--sans); cursor: pointer; }
+  .ep.on h3 { color: var(--accent); }
+  .ep.done:not(.on) h3 { color: var(--muted); }
+  .ep p.d { margin: 0; font-size: 15px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .ep.on p.d { -webkit-line-clamp: unset; display: block; }
+  .play { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; border: 1px solid var(--line); background: var(--surface); margin-top: 4px; }
+  .ep.on .play { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .play svg { width: 18px; height: 18px; }
+  .prog { height: 3px; border-radius: 3px; background: var(--surface-2); margin-top: 12px; overflow: hidden; }
+  .prog i { display: block; height: 100%; background: var(--accent); }
+  .detail { margin-top: 14px; }
+  .detail h4 { margin: 16px 0 6px; font-size: 13px; font-weight: 600; color: var(--muted); letter-spacing: .06em; }
+  .chs { list-style: none; margin: 0; padding: 0; }
+  .chs li { display: grid; grid-template-columns: 56px 1fr; gap: 8px; padding: 7px 10px; margin: 0 -10px; border-radius: 8px; cursor: pointer; font-size: 15px; }
+  .chs li:hover { background: var(--surface-2); }
+  .chs li time { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 13px; padding-top: 2px; }
+  .chs li.on { background: var(--accent-soft); color: var(--accent); }
+  .chs li.on time { color: var(--accent); }
+  .srcs { margin: 0; padding-left: 18px; font-size: 14px; color: var(--muted); }
+  .empty { padding: 40px 0; color: var(--muted); text-align: center; }
+  footer { color: var(--muted); font-size: 13px; text-align: center; padding: 0 0 24px; }
+
+  /* 底部播放器 */
+  .player { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
+  .player .wrap { padding-top: 10px; padding-bottom: 12px; }
+  .np { display: grid; grid-template-columns: 44px 1fr auto; gap: 12px; align-items: center; }
+  .np img { width: 44px; height: 44px; border-radius: 8px; }
+  .np .t { font-weight: 600; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .np .c { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-height: 20px; }
+  .rate { font-size: 13px; font-weight: 700; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); font-variant-numeric: tabular-nums; min-width: 54px; }
+  .seek { position: relative; height: 22px; margin: 6px 0 0; touch-action: none; cursor: pointer; }
+  .seek .track { position: absolute; left: 0; right: 0; top: 9px; height: 4px; border-radius: 4px; background: var(--line); }
+  .seek .fill { position: absolute; left: 0; top: 9px; height: 4px; border-radius: 4px; background: var(--accent); }
+  .seek .tick { position: absolute; top: 7px; width: 2px; height: 8px; background: var(--bg); border-radius: 1px; }
+  .seek .knob { position: absolute; top: 4px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px var(--surface); }
+  .times { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .ctl { display: flex; justify-content: center; align-items: center; gap: 6px; margin-top: 2px; }
+  .ctl button { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; color: var(--text); position: relative; }
+  .ctl button:hover { background: var(--surface-2); }
+  .ctl button svg { width: 22px; height: 22px; }
+  .ctl button small { position: absolute; font-size: 9px; font-weight: 700; top: 16px; }
+  .ctl .pp { width: 54px; height: 54px; background: var(--accent); color: var(--on-accent); margin: 0 6px; }
+  .ctl .pp:hover { background: var(--accent); filter: brightness(1.05); }
+  .ctl .pp svg { width: 26px; height: 26px; }
+  .player[hidden] { display: none; }
+
+  @media (max-width: 600px) {
+    .show { grid-template-columns: 1fr; gap: 18px; padding-top: 24px; justify-items: start; }
+    .show img { width: 180px; }
+    .show h1 { font-size: 34px; }
+    .ctl { gap: 0; }
+    .ctl button { width: 40px; }
+  }
+  @media (max-width: 360px) { .ctl .opt { display: none; } }
 </style>
 </head>
 <body>
-<h1>我的无限电台</h1>
-<div class="now">
-  <div class="t" id="nt">加载中…</div>
-  <div class="c" id="nc"></div>
-  <audio id="au" controls preload="metadata"></audio>
-  <div class="ctl">
-    <button id="prevCh">上一章</button>
-    <button id="back">-15 秒</button>
-    <button id="fwd">+30 秒</button>
-    <button id="nextCh">下一章</button>
-    <button id="nextEp">下一集</button>
+<div class="wrap">
+  <header class="show">
+    <img src="cover.png" alt="我的无限电台 封面" width="200" height="200">
+    <div>
+      <div class="eyebrow">技术精读 · 每日更新</div>
+      <h1 id="showTitle">我的无限电台</h1>
+      <div class="byline" id="byline">fly 出品</div>
+    </div>
+  </header>
+  <p class="desc" id="showDesc">由我的 Notion 技术知识库自动生成的个人播客，永远有下一段可听。每集两位主播一问一答，把一篇笔记讲透；听完自动接下一集，没有新内容时从头重温。</p>
+  <div class="actions">
+    <button class="btn primary" id="cta"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg><span>开始收听</span></button>
+    <button class="btn ghost" id="subBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.5" fill="currentColor"/></svg>订阅</button>
+  </div>
+  <div class="sub" id="sub">
+    <p>在播客 App 里订阅，新集发布后会自动出现：</p>
+    <div class="apps" id="apps"></div>
+    <div class="feed"><input id="feedUrl" readonly aria-label="RSS 地址"><button id="copy">复制 RSS</button></div>
+  </div>
+
+  <div class="bar">
+    <h2>全部单集</h2>
+    <button id="order">最新在前</button>
+  </div>
+  <ol class="eps" id="list"><li class="empty">加载中…</li></ol>
+  <footer>由 Notion 笔记自动生成 · Qwen3-TTS 配音 · <a href="feed.xml">RSS</a></footer>
+</div>
+
+<div class="player" id="player" hidden>
+  <div class="wrap">
+    <div class="np">
+      <img src="icon-180.png" alt="">
+      <div style="min-width:0">
+        <div class="t" id="nt"></div>
+        <div class="c" id="nc"></div>
+      </div>
+      <button class="rate" id="rate" title="播放速度">1.0×</button>
+    </div>
+    <div class="seek" id="seek" role="slider" aria-label="播放进度" tabindex="0">
+      <div class="track"></div><div class="fill" id="fill"></div><div id="ticks"></div><div class="knob" id="knob"></div>
+    </div>
+    <div class="times"><span id="cur">0:00</span><span id="rem">-0:00</span></div>
+    <div class="ctl">
+      <button id="prevCh" class="opt" title="上一章"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zM9.5 12 18 6v12z"/></svg></button>
+      <button id="back" title="后退 15 秒"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg><small>15</small></button>
+      <button id="pp" class="pp" title="播放/暂停"><svg viewBox="0 0 24 24" fill="currentColor" id="ppIcon"><path d="M8 5v14l11-7z"/></svg></button>
+      <button id="fwd" title="前进 30 秒"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v4h-4"/></svg><small>30</small></button>
+      <button id="nextCh" class="opt" title="下一章"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zM14.5 12 6 18V6z"/></svg></button>
+      <button id="nextEp" title="下一集"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h10M4 12h10M4 17h6"/><path d="M16 14v6l5-3z" fill="currentColor"/></svg></button>
+    </div>
   </div>
 </div>
-<ol id="list"></ol>
-<p class="rss">用播客 App 订阅：<span id="rss"></span></p>
+<audio id="au" preload="metadata"></audio>
+
 <script>
-const au = document.getElementById('au');
+const $ = id => document.getElementById(id);
+const au = $('au');
+const SHOW = '我的无限电台';
 const KEY = 'radio-state-v1';
-let eps = [], cur = 0;
-const st = JSON.parse(localStorage.getItem(KEY) || '{"id":null,"t":0,"done":[]}');
-const save = () => localStorage.setItem(KEY, JSON.stringify(st));
-const fmt = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
-document.getElementById('rss').textContent = new URL('feed.xml', location.href).href;
+const RATES = [0.8, 1, 1.25, 1.5, 1.75, 2];
+const ICON_PLAY = '<path d="M8 5v14l11-7z"/>', ICON_PAUSE = '<path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/>';
+let eps = [], cur = -1, newestFirst = true;
+let st = { id: null, t: 0, done: [] };
+try { st = Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+st.pos = st.pos || {}; st.rate = st.rate || 1;
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+try { newestFirst = localStorage.getItem('radio-order') !== 'asc'; } catch (e) {}
+const fmt = s => { s = Math.max(0, Math.floor(s || 0)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = String(s % 60).padStart(2, '0'); return h ? `${h}:${String(m).padStart(2, '0')}:${x}` : `${m}:${x}`; };
+const fmtDate = iso => { const d = new Date(iso); return isNaN(d) ? '' : `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日`; };
+const mins = s => `${Math.max(1, Math.round(s / 60))} 分钟`;
+const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+const dur = () => (isFinite(au.duration) && au.duration) || eps[cur]?.duration || 0;
+
+// 订阅
+const feed = new URL('feed.xml', location.href).href;
+$('feedUrl').value = feed;
+const noProto = feed.replace(/^https?:\/\//, '');
+[['Apple 播客', 'podcast://' + noProto], ['Overcast', 'overcast://x-callback-url/add?url=' + encodeURIComponent(feed)],
+ ['Pocket Casts', 'pktc://subscribe/' + noProto], ['小宇宙 / 其他 App：复制下方 RSS', null]].forEach(([name, href]) => {
+  const a = el(href ? 'a' : 'span', '', name); if (href) a.href = href; else a.style.cssText = 'font-size:13px;color:var(--muted);align-self:center';
+  $('apps').appendChild(a);
+});
+$('subBtn').onclick = () => $('sub').classList.toggle('open');
+$('copy').onclick = () => {
+  const done = () => { $('copy').textContent = '已复制'; setTimeout(() => $('copy').textContent = '复制 RSS', 1500); };
+  (navigator.clipboard ? navigator.clipboard.writeText(feed) : Promise.reject()).then(done, () => { $('feedUrl').select(); document.execCommand('copy'); done(); });
+};
+$('order').onclick = () => { newestFirst = !newestFirst; try { localStorage.setItem('radio-order', newestFirst ? 'desc' : 'asc'); } catch (e) {} render(); };
 
 function chIndex() {
   const ch = eps[cur]?.chapters || [];
   let i = 0; ch.forEach((c, k) => { if (au.currentTime >= c.startTime - 0.2) i = k; });
   return i;
 }
+function progressOf(e) {
+  if (st.done.includes(e.id)) return 1;
+  const t = e.id === eps[cur]?.id ? au.currentTime : st.pos[e.id];
+  return t ? Math.min(1, t / e.duration) : 0;
+}
 function render() {
-  const list = document.getElementById('list');
+  const list = $('list');
   list.innerHTML = '';
-  eps.forEach((e, k) => {
-    const li = document.createElement('li');
-    li.className = 'ep' + (k === cur ? ' on' : '') + (st.done.includes(e.id) ? ' done' : '');
-    li.innerHTML = `<div class="h"></div><div class="meta"></div>`;
-    li.querySelector('.h').textContent = `${e.seq}. ${e.title}`;
-    li.querySelector('.meta').textContent = `${e.format || ''} · ${Math.round(e.duration / 60)} 分钟`;
-    li.querySelector('.h').onclick = () => load(k, 0, true);
-    if (k === cur) {
-      const chs = document.createElement('div'); chs.className = 'chs';
-      e.chapters.forEach((c, j) => {
-        const d = document.createElement('div');
-        d.textContent = `${fmt(c.startTime)}  ${c.title}`;
-        d.dataset.j = j;
-        d.onclick = () => { au.currentTime = c.startTime; au.play(); };
-        chs.appendChild(d);
-      });
-      li.appendChild(chs);
+  $('order').textContent = newestFirst ? '最新在前' : '从第一集开始';
+  if (!eps.length) { list.appendChild(el('li', 'empty', '还没有内容，等第一集生成。')); return; }
+  const total = eps.reduce((s, e) => s + (e.duration || 0), 0);
+  $('byline').textContent = `fly 出品 · 共 ${eps.length} 集 · ${total >= 3600 ? (total / 3600).toFixed(1) + ' 小时' : mins(total)}`;
+  const order = eps.map((e, k) => k); if (newestFirst) order.reverse();
+  const now = Date.now();
+  order.forEach(k => {
+    const e = eps[k], on = k === cur, done = st.done.includes(e.id);
+    const li = el('li', 'ep' + (on ? ' on' : '') + (done ? ' done' : '')); li.id = e.id;
+    const top = el('div', 'ep-top'), body = el('div');
+    const meta = el('div', 'meta');
+    meta.appendChild(el('span', '', `第 ${e.seq} 集`));
+    if (e.published_at) meta.appendChild(el('span', '', fmtDate(e.published_at)));
+    meta.appendChild(el('span', '', mins(e.duration)));
+    if (e.format) meta.appendChild(el('span', 'tag', e.format));
+    if (done) meta.appendChild(el('span', 'tag done', '已听完'));
+    else if (now - new Date(e.published_at) < 3 * 864e5 && !st.pos[e.id]) meta.appendChild(el('span', 'tag new', '新'));
+    const h = el('h3', '', e.title); h.onclick = () => openEp(k);
+    body.append(meta, h, el('p', 'd', e.description || ''));
+    const btn = el('button', 'play'); btn.setAttribute('aria-label', on && !au.paused ? '暂停' : '播放');
+    btn.innerHTML = `<svg viewBox="0 0 24 24" fill="currentColor">${on && !au.paused ? ICON_PAUSE : ICON_PLAY}</svg>`;
+    btn.onclick = () => on ? toggle() : openEp(k);
+    top.append(body, btn); li.appendChild(top);
+    const p = progressOf(e);
+    if (p > 0 && p < 1 || on) { const bar = el('div', 'prog'), i = el('i'); i.style.width = (p * 100) + '%'; i.dataset.id = e.id; bar.appendChild(i); li.appendChild(bar); }
+    if (on) {
+      const det = el('div', 'detail');
+      if (e.chapters?.length) {
+        det.appendChild(el('h4', '', '章节'));
+        const ul = el('ul', 'chs');
+        e.chapters.forEach((c, j) => {
+          const r = el('li'); r.dataset.j = j;
+          r.append(el('time', '', fmt(c.startTime)), el('span', '', c.title));
+          r.onclick = () => { au.currentTime = c.startTime; au.play(); };
+          ul.appendChild(r);
+        });
+        det.appendChild(ul);
+      }
+      const srcs = (e.sources || []).filter(s => s.url);
+      if (srcs.length) {
+        det.appendChild(el('h4', '', '参考笔记'));
+        const ul = el('ul', 'srcs');
+        srcs.forEach(s => { const a = el('a', '', s.title); a.href = s.url; a.target = '_blank'; a.rel = 'noopener'; const li2 = el('li'); li2.appendChild(a); ul.appendChild(li2); });
+        det.appendChild(ul);
+      }
+      li.appendChild(det);
     }
     list.appendChild(li);
   });
+  drawTicks();
   updateNow();
+}
+function drawTicks() {
+  const box = $('ticks'); box.innerHTML = '';
+  const e = eps[cur], d = dur(); if (!e || !d) return;
+  (e.chapters || []).slice(1).forEach(c => { const t = el('div', 'tick'); t.style.left = (c.startTime / d * 100) + '%'; box.appendChild(t); });
 }
 function updateNow() {
   const e = eps[cur]; if (!e) return;
-  const j = chIndex();
-  document.getElementById('nt').textContent = e.title;
-  document.getElementById('nc').textContent = e.chapters[j] ? `第 ${j + 1} 章 · ${e.chapters[j].title}` : '';
-  document.querySelectorAll('.chs div').forEach(d => d.classList.toggle('on', +d.dataset.j === j));
+  const j = chIndex(), d = dur(), p = d ? Math.min(1, au.currentTime / d) : 0;
+  $('nt').textContent = e.title;
+  $('nc').textContent = e.chapters?.[j] ? `第 ${e.seq} 集 · ${j + 1}/${e.chapters.length} ${e.chapters[j].title}` : `第 ${e.seq} 集`;
+  $('fill').style.width = $('knob').style.left = (p * 100) + '%';
+  $('cur').textContent = fmt(au.currentTime); $('rem').textContent = '-' + fmt(d - au.currentTime);
+  $('seek').setAttribute('aria-valuenow', Math.round(p * 100));
+  document.querySelectorAll('.chs li').forEach(n => n.classList.toggle('on', +n.dataset.j === j));
+  const bar = document.querySelector(`.prog i[data-id="${CSS.escape(e.id)}"]`); if (bar) bar.style.width = (p * 100) + '%';
+}
+function setPlayingUI() {
+  $('ppIcon').innerHTML = au.paused ? ICON_PLAY : ICON_PAUSE;
+  $('cta').querySelector('span').textContent = au.paused ? (st.t > 1 ? '继续收听' : '开始收听') : '正在播放';
+  document.querySelectorAll('.ep').forEach(n => {
+    const on = n.classList.contains('on'), b = n.querySelector('.play svg');
+    if (b) b.innerHTML = on && !au.paused ? ICON_PAUSE : ICON_PLAY;
+  });
+  if ('mediaSession' in navigator) navigator.mediaSession.playbackState = au.paused ? 'paused' : 'playing';
 }
 function load(k, t, play) {
   if (k < 0 || k >= eps.length) return;
   cur = k; st.id = eps[k].id; st.t = t || 0; save();
   au.src = eps[k].url;
-  au.addEventListener('loadedmetadata', () => { au.currentTime = st.t; if (play) au.play(); }, { once: true });
+  au.playbackRate = st.rate;
+  au.addEventListener('loadedmetadata', () => { au.currentTime = st.t; au.playbackRate = st.rate; drawTicks(); if (play) au.play(); }, { once: true });
   if ('mediaSession' in navigator) {
-    navigator.mediaSession.metadata = new MediaMetadata({ title: eps[k].title, artist: '我的无限电台' });
+    navigator.mediaSession.metadata = new MediaMetadata({ title: eps[k].title, artist: SHOW, album: eps[k].format || SHOW,
+      artwork: [{ src: new URL('icon-512.png', location.href).href, sizes: '512x512', type: 'image/png' }] });
   }
-  render();
+  $('player').hidden = false;
+  render(); setPlayingUI();
 }
+// 点开某一集：没听完的从上次位置接着播，听完的从头播
+function openEp(k) {
+  const e = eps[k];
+  load(k, st.done.includes(e.id) ? 0 : (st.pos[e.id] || 0), true);
+}
+function toggle() { if (cur < 0) return; au.paused ? au.play() : au.pause(); }
 function seekCh(d) {
   const ch = eps[cur].chapters, j = chIndex() + d;
   if (j >= ch.length) return nextEp();
@@ -116,6 +349,7 @@ function refresh() {
 // 听完一集：先拉一次最新列表，有没听过的就接着播；全听完了就从头重温，不断档
 function nextEp() {
   const e = eps[cur]; if (e && !st.done.includes(e.id)) st.done.push(e.id);
+  if (e) delete st.pos[e.id];
   save();
   refresh().then(() => {
     let k = eps.findIndex((x, i) => i > cur && !st.done.includes(x.id));
@@ -125,23 +359,73 @@ function nextEp() {
   });
 }
 document.addEventListener('visibilitychange', () => { if (!document.hidden && au.paused) refresh().then(render); });
-au.ontimeupdate = () => { st.t = au.currentTime; if (Math.floor(au.currentTime) % 5 === 0) save(); updateNow(); };
+let lastSave = 0;
+au.ontimeupdate = () => {
+  st.t = au.currentTime;
+  if (eps[cur] && au.currentTime > 1) st.pos[eps[cur].id] = au.currentTime;
+  if (Date.now() - lastSave > 5000) { lastSave = Date.now(); save(); }
+  updateNow();
+};
+au.onpause = () => { save(); setPlayingUI(); };
+au.onplay = setPlayingUI;
+au.ondurationchange = drawTicks;
 au.onended = nextEp;
-document.getElementById('back').onclick = () => au.currentTime -= 15;
-document.getElementById('fwd').onclick = () => au.currentTime += 30;
-document.getElementById('prevCh').onclick = () => seekCh(-1);
-document.getElementById('nextCh').onclick = () => seekCh(1);
-document.getElementById('nextEp').onclick = nextEp;
-if ('mediaSession' in navigator) {
-  navigator.mediaSession.setActionHandler('nexttrack', () => seekCh(1));
-  navigator.mediaSession.setActionHandler('previoustrack', () => seekCh(-1));
-}
-refresh().then(() => {
-  if (!eps.length) { document.getElementById('nt').textContent = '还没有内容，等第一集生成。'; return; }
-  let k = eps.findIndex(e => e.id === st.id);
-  if (k < 0) k = Math.max(0, eps.findIndex(e => !st.done.includes(e.id)));
-  load(k, k >= 0 && eps[k].id === st.id ? st.t : 0, false);
+au.onerror = () => { if (cur >= 0) $('nc').textContent = '音频加载失败，可以试试下一集'; };
+
+// 控件
+$('pp').onclick = toggle;
+$('back').onclick = () => au.currentTime -= 15;
+$('fwd').onclick = () => au.currentTime += 30;
+$('prevCh').onclick = () => seekCh(-1);
+$('nextCh').onclick = () => seekCh(1);
+$('nextEp').onclick = nextEp;
+const showRate = () => $('rate').textContent = (st.rate % 1 ? st.rate : st.rate.toFixed(1)) + '×';
+$('rate').onclick = () => { st.rate = RATES[(RATES.indexOf(st.rate) + 1) % RATES.length] || 1; au.playbackRate = st.rate; showRate(); save(); };
+showRate();
+$('cta').onclick = () => {
+  if (cur >= 0) { if (au.paused) au.play(); return; }
+  if (!eps.length) return;
+  const k = eps.findIndex(e => !st.done.includes(e.id));
+  openEp(k < 0 ? 0 : k);
+};
+// 进度条：点按或拖动
+(() => {
+  const s = $('seek');
+  const at = ev => { const r = s.getBoundingClientRect(); return Math.min(1, Math.max(0, (ev.clientX - r.left) / r.width)) * dur(); };
+  let drag = false;
+  s.addEventListener('pointerdown', ev => { if (cur < 0) return; drag = true; s.setPointerCapture(ev.pointerId); au.currentTime = at(ev); });
+  s.addEventListener('pointermove', ev => { if (drag) au.currentTime = at(ev); });
+  s.addEventListener('pointerup', () => drag = false);
+  s.addEventListener('keydown', ev => { if (ev.key === 'ArrowLeft') au.currentTime -= 15; if (ev.key === 'ArrowRight') au.currentTime += 30; });
+})();
+document.addEventListener('keydown', ev => {
+  if (ev.target.closest('input, textarea, [role=slider]') || ev.metaKey || ev.ctrlKey) return;
+  if (ev.code === 'Space') { ev.preventDefault(); toggle(); }
+  else if (ev.key === 'ArrowLeft') au.currentTime -= 15;
+  else if (ev.key === 'ArrowRight') au.currentTime += 30;
 });
+if ('mediaSession' in navigator) {
+  const ms = navigator.mediaSession, set = (a, f) => { try { ms.setActionHandler(a, f); } catch (e) {} };
+  set('play', () => au.play()); set('pause', () => au.pause());
+  set('nexttrack', () => seekCh(1));
+  set('previoustrack', () => seekCh(-1));
+  set('seekbackward', () => au.currentTime -= 15);
+  set('seekforward', () => au.currentTime += 30);
+  set('seekto', d => { au.currentTime = d.seekTime; });
+}
+
+refresh().then(() => {
+  if (!eps.length) { render(); return; }
+  const hash = decodeURIComponent(location.hash.slice(1));
+  let k = eps.findIndex(e => e.id === hash);
+  if (k >= 0) { load(k, st.done.includes(hash) ? 0 : (st.pos[hash] || 0), false); }
+  else {
+    k = eps.findIndex(e => e.id === st.id);
+    if (k < 0) k = Math.max(0, eps.findIndex(e => !st.done.includes(e.id)));
+    load(k, k >= 0 && eps[k].id === st.id ? st.t : 0, false);
+  }
+  if (hash) document.getElementById(hash)?.scrollIntoView();
+}).catch(() => { $('list').innerHTML = ''; $('list').appendChild(el('li', 'empty', '单集列表加载失败，请稍后刷新。')); });
 </script>
 </body>
 </html>

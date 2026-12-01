@@ -1,45 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
 <title>我的无限电台</title>
 <link>https://milesradford99.github.io/personal-podcast/</link>
+<atom:link href="https://milesradford99.github.io/personal-podcast/feed.xml" rel="self" type="application/rss+xml"/>
 <description>由我的 Notion 技术知识库自动生成的个人播客，永远有下一段可听。</description>
+<itunes:summary>由我的 Notion 技术知识库自动生成的个人播客，永远有下一段可听。</itunes:summary>
 <language>zh-cn</language>
+<copyright>© 2026 fly</copyright>
 <itunes:author>fly</itunes:author>
+<itunes:owner><itunes:name>fly</itunes:name></itunes:owner>
+<itunes:category text="Technology"/>
 <itunes:type>serial</itunes:type>
 <itunes:explicit>false</itunes:explicit>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
+<generator>personal-podcast/tools/render.py</generator>
+<lastBuildDate>Tue, 01 Dec 2026 02:43:36 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
 <description>模拟面试。面试官从手写 LRU 开始追问：全表扫描怎么办、LFU 的坑、Caffeine 凭什么命中率高、S3-FIFO 为什么不用锁、Redis 为什么不用严格 LRU。</description>
+<content:encoded><![CDATA[<p>模拟面试。面试官从手写 LRU 开始追问：全表扫描怎么办、LFU 的坑、Caffeine 凭什么命中率高、S3-FIFO 为什么不用锁、Redis 为什么不用严格 LRU。</p><p>章节</p><ul><li>00:00:00 开场：手写一个 LRU</li><li>00:01:52 追问：你这个 Put 有 bug</li><li>00:02:30 压力题：半夜的全表扫描</li><li>00:03:46 换思路：LFU 怎么做到 O(1)</li><li>00:05:22 LFU 的两个硬伤</li><li>00:06:14 Caffeine 凭什么命中率高</li><li>00:07:43 加分题：S3-FIFO 为什么不用锁</li><li>00:09:16 最后一问：Redis 为什么不用严格 LRU</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781899c0ccb39404038c0">07-缓存淘汰结构LRU与LFU</a></li></ul>]]></content:encoded>
 <guid isPermaLink="false">2026-11-25-cache-eviction</guid>
 <pubDate>Tue, 01 Dec 2026 02:43:36 +0000</pubDate>
-<enclosure url="2026-11-25-cache-eviction.mp3" length="5377977" type="audio/mpeg"/>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-11-25-cache-eviction/2026-11-25-cache-eviction.mp3" length="5377977" type="audio/mpeg"/>
 <itunes:duration>00:11:11</itunes:duration>
 <itunes:episode>1</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-11-25-cache-eviction.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>面试：Claude Agent SDK（上）loop 到底跑在哪</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-11-25-sdk-p1</link>
 <description>源码深挖面。从“它和直接调 API 有什么区别”问起，一路追到子进程架构、双向控制协议、hook 怎么跨进程调用、消息流的坑，以及三个工具参数的区别。</description>
+<content:encoded><![CDATA[<p>源码深挖面。从“它和直接调 API 有什么区别”问起，一路追到子进程架构、双向控制协议、hook 怎么跨进程调用、消息流的坑，以及三个工具参数的区别。</p><p>章节</p><ul><li>00:00:00 开场：它和直接调 API 有什么区别</li><li>00:01:27 深挖：loop 不在 SDK 里</li><li>00:03:07 追问：为什么 hooks 不走命令行</li><li>00:04:22 深挖：双向控制协议</li><li>00:06:01 追问：消息流里的坑</li><li>00:07:33 手撕：三个工具参数</li><li>00:08:50 追问：hook 和权限回调</li><li>00:09:59 收尾：总结一下</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/41fd45e52667810aa442fd3a242ab458">Claude Agent SDK：从懂 agent loop 到能扛住面试追问</a></li></ul>]]></content:encoded>
 <guid isPermaLink="false">2026-11-25-sdk-p1</guid>
 <pubDate>Wed, 25 Nov 2026 09:10:49 +0000</pubDate>
 <enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-11-25-sdk-p1/2026-11-25-sdk-p1.mp3" length="5092207" type="audio/mpeg"/>
 <itunes:duration>00:10:35</itunes:duration>
 <itunes:episode>2</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-11-25-sdk-p1.json" type="application/json+chapters"/>
 </item>
 <item>
 <title>面试：Claude Agent SDK（下）权限、默认值和上生产</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-11-25-sdk-p2</link>
 <description>挑刺面。面试官专挑候选人方案里的漏洞：权限的六步判定顺序、系统提示默认是空的、设置文件会不会被加载、会话怎么跨机器恢复、子 agent 的真正价值，以及四种写 agent 的方式怎么选。</description>
+<content:encoded><![CDATA[<p>挑刺面。面试官专挑候选人方案里的漏洞：权限的六步判定顺序、系统提示默认是空的、设置文件会不会被加载、会话怎么跨机器恢复、子 agent 的真正价值，以及四种写 agent 的方式怎么选。</p><p>章节</p><ul><li>00:00:00 开场：你的方案安全吗</li><li>00:00:52 深挖：权限判定的六步</li><li>00:02:05 挑刺：规则不是沙箱</li><li>00:03:14 挑刺：为什么你的 agent 不像 Claude Code</li><li>00:04:55 深挖：会话存在哪</li><li>00:06:16 挑刺：子 agent 的真正价值</li><li>00:07:28 挑刺：上生产，你漏了什么</li><li>00:08:45 收尾：四种写法怎么选</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/41fd45e52667810aa442fd3a242ab458">Claude Agent SDK：从懂 agent loop 到能扛住面试追问</a></li></ul>]]></content:encoded>
 <guid isPermaLink="false">2026-11-25-sdk-p2</guid>
 <pubDate>Wed, 25 Nov 2026 09:12:47 +0000</pubDate>
 <enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-11-25-sdk-p2/2026-11-25-sdk-p2.mp3" length="4689546" type="audio/mpeg"/>
 <itunes:duration>00:09:45</itunes:duration>
 <itunes:episode>3</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-11-25-sdk-p2.json" type="application/json+chapters"/>
 </item>
 </channel>
