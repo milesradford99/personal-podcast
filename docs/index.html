@@ -104,10 +104,27 @@ function seekCh(d) {
   if (j >= ch.length) return nextEp();
   au.currentTime = ch[Math.max(0, j)].startTime;
 }
+function refresh() {
+  return fetch('episodes.json', { cache: 'no-store' }).then(r => r.json()).then(list => {
+    const id = eps[cur]?.id;
+    eps = list.sort((a, b) => a.seq - b.seq);
+    const k = eps.findIndex(e => e.id === id);
+    if (k >= 0) cur = k;
+    return eps;
+  });
+}
+// 听完一集：先拉一次最新列表，有没听过的就接着播；全听完了就从头重温，不断档
 function nextEp() {
   const e = eps[cur]; if (e && !st.done.includes(e.id)) st.done.push(e.id);
-  load(cur + 1, 0, true);
+  save();
+  refresh().then(() => {
+    let k = eps.findIndex((x, i) => i > cur && !st.done.includes(x.id));
+    if (k < 0) k = eps.findIndex(x => !st.done.includes(x.id));
+    if (k < 0) { st.done = []; k = 0; }
+    load(k, 0, true);
+  });
 }
+document.addEventListener('visibilitychange', () => { if (!document.hidden && au.paused) refresh().then(render); });
 au.ontimeupdate = () => { st.t = au.currentTime; if (Math.floor(au.currentTime) % 5 === 0) save(); updateNow(); };
 au.onended = nextEp;
 document.getElementById('back').onclick = () => au.currentTime -= 15;
@@ -119,8 +136,7 @@ if ('mediaSession' in navigator) {
   navigator.mediaSession.setActionHandler('nexttrack', () => seekCh(1));
   navigator.mediaSession.setActionHandler('previoustrack', () => seekCh(-1));
 }
-fetch('episodes.json', { cache: 'no-store' }).then(r => r.json()).then(list => {
-  eps = list.sort((a, b) => a.seq - b.seq);
+refresh().then(() => {
   if (!eps.length) { document.getElementById('nt').textContent = '还没有内容，等第一集生成。'; return; }
   let k = eps.findIndex(e => e.id === st.id);
   if (k < 0) k = Math.max(0, eps.findIndex(e => !st.done.includes(e.id)));
