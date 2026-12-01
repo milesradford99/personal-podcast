@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Tue, 01 Dec 2026 17:51:10 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 20:22:44 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -86,6 +86,48 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-agent-loop-p2.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>系统设计总纲：先算账，再画图</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-capacity-math</link>
+<description>从一台应用加一个库出发，手算峰值、在途并发、存储和带宽；用同一个利特尔法则，解释五百 QPS 的 AI 接口为什么比五千 QPS 还难扛；最后是四个高频坑和单元化、自适应限流、防脑裂。</description>
+<content:encoded><![CDATA[<p>从一台应用加一个库出发，手算峰值、在途并发、存储和带宽；用同一个利特尔法则，解释五百 QPS 的 AI 接口为什么比五千 QPS 还难扛；最后是四个高频坑和单元化、自适应限流、防脑裂。</p><p>章节</p><ul><li>00:00:00 开场：五百 QPS 为什么比五千还难扛</li><li>00:00:50 第一条铁律和一把尺子</li><li>00:02:44 四个数字（上）：峰值和在途并发</li><li>00:04:50 四个数字（下）：存储和带宽</li><li>00:06:22 画图：照着瓶颈搭积木</li><li>00:08:29 AI 容量：同一个公式，放大几百倍</li><li>00:11:01 四个高频的坑</li><li>00:13:30 进阶：隔离和自保</li><li>00:16:17 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e526678109aaa9cdd2a537ee27">01-现代系统设计方法论总纲</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-capacity-math</guid>
+<pubDate>Tue, 01 Dec 2026 20:22:21 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-capacity-math/2026-12-01-capacity-math.mp3" length="8258978" type="audio/mpeg"/>
+<itunes:duration>00:17:11</itunes:duration>
+<itunes:episode>6</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-capacity-math.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>LLM 推理：读题吃算力，答题在搬书</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-llm-inference</link>
+<description>从 System Prompt 开头一行时间戳讲起：Prefill 和 Decode 两段各卡在哪，KV Cache 为什么总是撑爆显存，vLLM 的三招怎么榨性能，以及量化、投机解码和 PD 分离。</description>
+<content:encoded><![CDATA[<p>从 System Prompt 开头一行时间戳讲起：Prefill 和 Decode 两段各卡在哪，KV Cache 为什么总是撑爆显存，vLLM 的三招怎么榨性能，以及量化、投机解码和 PD 分离。</p><p>章节</p><ul><li>00:00:00 开场：一行时间戳，账单就涨了</li><li>00:01:16 文字接龙：两个阶段</li><li>00:02:38 读题吃算力，答题在搬书</li><li>00:04:10 KV Cache：越写越长的草稿纸</li><li>00:05:31 推理引擎的三招</li><li>00:07:35 时间戳的答案，和另外三个坑</li><li>00:10:35 进阶：量化、投机解码、PD 分离</li><li>00:12:58 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781b6a8a8cd15903e9cc8">01-LLM推理原理与系统性能瓶颈</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-llm-inference</guid>
+<pubDate>Tue, 01 Dec 2026 20:22:33 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-llm-inference/2026-12-01-llm-inference.mp3" length="6666344" type="audio/mpeg"/>
+<itunes:duration>00:13:52</itunes:duration>
+<itunes:episode>7</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-llm-inference.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Go netpoll 精读：一次 Read 的一生</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-netpoll</link>
+<description>顺着一次 conn.Read 走完 Go 网络层：同步写法怎么换来异步性能，pollDesc 这张登记卡记着什么，Close 为什么不会串包，以及防丢唤醒的状态机和叫醒 epoll 的门铃。</description>
+<content:encoded><![CDATA[<p>顺着一次 conn.Read 走完 Go 网络层：同步写法怎么换来异步性能，pollDesc 这张登记卡记着什么，Close 为什么不会串包，以及防丢唤醒的状态机和叫醒 epoll 的门铃。</p><p>章节</p><ul><li>00:00:00 开场：被复用的七号描述符</li><li>00:01:09 同步写法，异步性能</li><li>00:02:30 四层包装，两张卡片</li><li>00:03:42 一次 Read 的全程，和谁在调 epoll wait</li><li>00:04:57 四个实战真相</li><li>00:07:54 三个底层巧思</li><li>00:10:37 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781b9bf52f87bda7c4688">01-Go标准库netpoll深度剖析</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-netpoll</guid>
+<pubDate>Tue, 01 Dec 2026 20:22:44 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-netpoll/2026-12-01-netpoll.mp3" length="5426158" type="audio/mpeg"/>
+<itunes:duration>00:11:17</itunes:duration>
+<itunes:episode>8</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-netpoll.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

@@ -298,5 +298,185 @@
       }
     ],
     "published_at": "2026-12-01T13:44:27+00:00"
+  },
+  {
+    "id": "2026-12-01-capacity-math",
+    "seq": 6,
+    "title": "系统设计总纲：先算账，再画图",
+    "description": "从一台应用加一个库出发，手算峰值、在途并发、存储和带宽；用同一个利特尔法则，解释五百 QPS 的 AI 接口为什么比五千 QPS 还难扛；最后是四个高频坑和单元化、自适应限流、防脑裂。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "01-现代系统设计方法论总纲",
+        "url": "https://app.notion.com/p/423d45e526678109aaa9cdd2a537ee27",
+        "last_edited": "2026-11-25T06:18:30Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-capacity-math/2026-12-01-capacity-math.mp3",
+    "bytes": 8258978,
+    "duration": 1031.0,
+    "chapters": [
+      {
+        "title": "开场：五百 QPS 为什么比五千还难扛",
+        "startTime": 0.0,
+        "endTime": 50.27
+      },
+      {
+        "title": "第一条铁律和一把尺子",
+        "startTime": 50.27,
+        "endTime": 164.26
+      },
+      {
+        "title": "四个数字（上）：峰值和在途并发",
+        "startTime": 164.26,
+        "endTime": 290.46
+      },
+      {
+        "title": "四个数字（下）：存储和带宽",
+        "startTime": 290.46,
+        "endTime": 382.38
+      },
+      {
+        "title": "画图：照着瓶颈搭积木",
+        "startTime": 382.38,
+        "endTime": 509.05
+      },
+      {
+        "title": "AI 容量：同一个公式，放大几百倍",
+        "startTime": 509.05,
+        "endTime": 661.64
+      },
+      {
+        "title": "四个高频的坑",
+        "startTime": 661.64,
+        "endTime": 810.84
+      },
+      {
+        "title": "进阶：隔离和自保",
+        "startTime": 810.84,
+        "endTime": 977.59
+      },
+      {
+        "title": "收尾",
+        "startTime": 977.59,
+        "endTime": 1031.04
+      }
+    ],
+    "published_at": "2026-12-01T20:22:21+00:00"
+  },
+  {
+    "id": "2026-12-01-llm-inference",
+    "seq": 7,
+    "title": "LLM 推理：读题吃算力，答题在搬书",
+    "description": "从 System Prompt 开头一行时间戳讲起：Prefill 和 Decode 两段各卡在哪，KV Cache 为什么总是撑爆显存，vLLM 的三招怎么榨性能，以及量化、投机解码和 PD 分离。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "01-LLM推理原理与系统性能瓶颈",
+        "url": "https://app.notion.com/p/423d45e5266781b6a8a8cd15903e9cc8",
+        "last_edited": "2026-11-25T07:14:29Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-llm-inference/2026-12-01-llm-inference.mp3",
+    "bytes": 6666344,
+    "duration": 832.2,
+    "chapters": [
+      {
+        "title": "开场：一行时间戳，账单就涨了",
+        "startTime": 0.0,
+        "endTime": 76.41
+      },
+      {
+        "title": "文字接龙：两个阶段",
+        "startTime": 76.41,
+        "endTime": 158.43
+      },
+      {
+        "title": "读题吃算力，答题在搬书",
+        "startTime": 158.43,
+        "endTime": 250.08
+      },
+      {
+        "title": "KV Cache：越写越长的草稿纸",
+        "startTime": 250.08,
+        "endTime": 331.0
+      },
+      {
+        "title": "推理引擎的三招",
+        "startTime": 331.0,
+        "endTime": 455.46
+      },
+      {
+        "title": "时间戳的答案，和另外三个坑",
+        "startTime": 455.46,
+        "endTime": 635.0
+      },
+      {
+        "title": "进阶：量化、投机解码、PD 分离",
+        "startTime": 635.0,
+        "endTime": 778.86
+      },
+      {
+        "title": "收尾",
+        "startTime": 778.86,
+        "endTime": 832.18
+      }
+    ],
+    "published_at": "2026-12-01T20:22:33+00:00"
+  },
+  {
+    "id": "2026-12-01-netpoll",
+    "seq": 8,
+    "title": "Go netpoll 精读：一次 Read 的一生",
+    "description": "顺着一次 conn.Read 走完 Go 网络层：同步写法怎么换来异步性能，pollDesc 这张登记卡记着什么，Close 为什么不会串包，以及防丢唤醒的状态机和叫醒 epoll 的门铃。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "01-Go标准库netpoll深度剖析",
+        "url": "https://app.notion.com/p/423d45e5266781b9bf52f87bda7c4688",
+        "last_edited": "2026-11-25T07:40:27Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-netpoll/2026-12-01-netpoll.mp3",
+    "bytes": 5426158,
+    "duration": 677.3,
+    "chapters": [
+      {
+        "title": "开场：被复用的七号描述符",
+        "startTime": 0.0,
+        "endTime": 69.8
+      },
+      {
+        "title": "同步写法，异步性能",
+        "startTime": 69.8,
+        "endTime": 150.65
+      },
+      {
+        "title": "四层包装，两张卡片",
+        "startTime": 150.65,
+        "endTime": 222.59
+      },
+      {
+        "title": "一次 Read 的全程，和谁在调 epoll wait",
+        "startTime": 222.59,
+        "endTime": 297.76
+      },
+      {
+        "title": "四个实战真相",
+        "startTime": 297.76,
+        "endTime": 474.49
+      },
+      {
+        "title": "三个底层巧思",
+        "startTime": 474.49,
+        "endTime": 637.0
+      },
+      {
+        "title": "收尾",
+        "startTime": 637.0,
+        "endTime": 677.31
+      }
+    ],
+    "published_at": "2026-12-01T20:22:44+00:00"
   }
 ]

@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：五百 QPS 为什么比五千还难扛",
+      "startTime": 0.0,
+      "endTime": 50.27
+    },
+    {
+      "title": "第一条铁律和一把尺子",
+      "startTime": 50.27,
+      "endTime": 164.26
+    },
+    {
+      "title": "四个数字（上）：峰值和在途并发",
+      "startTime": 164.26,
+      "endTime": 290.46
+    },
+    {
+      "title": "四个数字（下）：存储和带宽",
+      "startTime": 290.46,
+      "endTime": 382.38
+    },
+    {
+      "title": "画图：照着瓶颈搭积木",
+      "startTime": 382.38,
+      "endTime": 509.05
+    },
+    {
+      "title": "AI 容量：同一个公式，放大几百倍",
+      "startTime": 509.05,
+      "endTime": 661.64
+    },
+    {
+      "title": "四个高频的坑",
+      "startTime": 661.64,
+      "endTime": 810.84
+    },
+    {
+      "title": "进阶：隔离和自保",
+      "startTime": 810.84,
+      "endTime": 977.59
+    },
+    {
+      "title": "收尾",
+      "startTime": 977.59,
+      "endTime": 1031.04
+    }
+  ]
+}

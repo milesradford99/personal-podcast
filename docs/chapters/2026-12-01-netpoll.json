@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：被复用的七号描述符",
+      "startTime": 0.0,
+      "endTime": 69.8
+    },
+    {
+      "title": "同步写法，异步性能",
+      "startTime": 69.8,
+      "endTime": 150.65
+    },
+    {
+      "title": "四层包装，两张卡片",
+      "startTime": 150.65,
+      "endTime": 222.59
+    },
+    {
+      "title": "一次 Read 的全程，和谁在调 epoll wait",
+      "startTime": 222.59,
+      "endTime": 297.76
+    },
+    {
+      "title": "四个实战真相",
+      "startTime": 297.76,
+      "endTime": 474.49
+    },
+    {
+      "title": "三个底层巧思",
+      "startTime": 474.49,
+      "endTime": 637.0
+    },
+    {
+      "title": "收尾",
+      "startTime": 637.0,
+      "endTime": 677.31
+    }
+  ]
+}

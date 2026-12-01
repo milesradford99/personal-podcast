@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：一行时间戳，账单就涨了",
+      "startTime": 0.0,
+      "endTime": 76.41
+    },
+    {
+      "title": "文字接龙：两个阶段",
+      "startTime": 76.41,
+      "endTime": 158.43
+    },
+    {
+      "title": "读题吃算力，答题在搬书",
+      "startTime": 158.43,
+      "endTime": 250.08
+    },
+    {
+      "title": "KV Cache：越写越长的草稿纸",
+      "startTime": 250.08,
+      "endTime": 331.0
+    },
+    {
+      "title": "推理引擎的三招",
+      "startTime": 331.0,
+      "endTime": 455.46
+    },
+    {
+      "title": "时间戳的答案，和另外三个坑",
+      "startTime": 455.46,
+      "endTime": 635.0
+    },
+    {
+      "title": "进阶：量化、投机解码、PD 分离",
+      "startTime": 635.0,
+      "endTime": 778.86
+    },
+    {
+      "title": "收尾",
+      "startTime": 778.86,
+      "endTime": 832.18
+    }
+  ]
+}
