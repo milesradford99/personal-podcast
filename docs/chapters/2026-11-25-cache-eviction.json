@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：手写一个 LRU",
+      "startTime": 0.0,
+      "endTime": 81.66
+    },
+    {
+      "title": "追问：你这个 Put 有 bug",
+      "startTime": 81.66,
+      "endTime": 109.29
+    },
+    {
+      "title": "压力题：半夜的全表扫描",
+      "startTime": 109.29,
+      "endTime": 163.39
+    },
+    {
+      "title": "换思路：LFU 怎么做到 O(1)",
+      "startTime": 163.39,
+      "endTime": 230.48
+    },
+    {
+      "title": "LFU 的两个硬伤",
+      "startTime": 230.48,
+      "endTime": 271.43
+    },
+    {
+      "title": "Caffeine 凭什么命中率高",
+      "startTime": 271.43,
+      "endTime": 334.18
+    },
+    {
+      "title": "加分题：S3-FIFO 为什么不用锁",
+      "startTime": 334.18,
+      "endTime": 393.14
+    },
+    {
+      "title": "最后一问：Redis 为什么不用严格 LRU",
+      "startTime": 393.14,
+      "endTime": 469.77
+    }
+  ]
+}

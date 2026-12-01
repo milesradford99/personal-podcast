@@ -1,5 +1,185 @@
 [
   {
+    "id": "2026-11-25-cache-eviction",
+    "seq": 1,
+    "title": "面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO",
+    "description": "模拟面试。面试官从手写 LRU 开始追问：全表扫描怎么办、LFU 的坑、Caffeine 凭什么命中率高、S3-FIFO 为什么不用锁、Redis 为什么不用严格 LRU。",
+    "format": "面试问答",
+    "sources": [
+      {
+        "title": "07-缓存淘汰结构LRU与LFU",
+        "url": "https://app.notion.com/p/423d45e5266781899c0ccb39404038c0",
+        "last_edited": "2026-11-25T02:43:29Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-11-25-cache-eviction/2026-11-25-cache-eviction.mp3",
+    "bytes": 3764295,
+    "duration": 469.8,
+    "chapters": [
+      {
+        "title": "开场：手写一个 LRU",
+        "startTime": 0.0,
+        "endTime": 81.66
+      },
+      {
+        "title": "追问：你这个 Put 有 bug",
+        "startTime": 81.66,
+        "endTime": 109.29
+      },
+      {
+        "title": "压力题：半夜的全表扫描",
+        "startTime": 109.29,
+        "endTime": 163.39
+      },
+      {
+        "title": "换思路：LFU 怎么做到 O(1)",
+        "startTime": 163.39,
+        "endTime": 230.48
+      },
+      {
+        "title": "LFU 的两个硬伤",
+        "startTime": 230.48,
+        "endTime": 271.43
+      },
+      {
+        "title": "Caffeine 凭什么命中率高",
+        "startTime": 271.43,
+        "endTime": 334.18
+      },
+      {
+        "title": "加分题：S3-FIFO 为什么不用锁",
+        "startTime": 334.18,
+        "endTime": 393.14
+      },
+      {
+        "title": "最后一问：Redis 为什么不用严格 LRU",
+        "startTime": 393.14,
+        "endTime": 469.77
+      }
+    ],
+    "published_at": "2026-12-01T17:50:42+00:00"
+  },
+  {
+    "id": "2026-11-25-sdk-p1",
+    "seq": 2,
+    "title": "面试：Claude Agent SDK（上）loop 到底跑在哪",
+    "description": "源码深挖面。从“它和直接调 API 有什么区别”问起，一路追到子进程架构、双向控制协议、hook 怎么跨进程调用、消息流的坑，以及三个工具参数的区别。",
+    "format": "面试问答",
+    "sources": [
+      {
+        "title": "Claude Agent SDK：从懂 agent loop 到能扛住面试追问",
+        "url": "https://app.notion.com/p/41fd45e52667810aa442fd3a242ab458",
+        "last_edited": "2026-11-23T13:15:00Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-11-25-sdk-p1/2026-11-25-sdk-p1.mp3",
+    "bytes": 4572164,
+    "duration": 570.7,
+    "chapters": [
+      {
+        "title": "开场：它和直接调 API 有什么区别",
+        "startTime": 0.0,
+        "endTime": 81.44
+      },
+      {
+        "title": "深挖：loop 不在 SDK 里",
+        "startTime": 81.44,
+        "endTime": 167.83
+      },
+      {
+        "title": "追问：为什么 hooks 不走命令行",
+        "startTime": 167.83,
+        "endTime": 236.5
+      },
+      {
+        "title": "深挖：双向控制协议",
+        "startTime": 236.5,
+        "endTime": 324.16
+      },
+      {
+        "title": "追问：消息流里的坑",
+        "startTime": 324.16,
+        "endTime": 403.64
+      },
+      {
+        "title": "手撕：三个工具参数",
+        "startTime": 403.64,
+        "endTime": 474.06
+      },
+      {
+        "title": "追问：hook 和权限回调",
+        "startTime": 474.06,
+        "endTime": 536.88
+      },
+      {
+        "title": "收尾：总结一下",
+        "startTime": 536.88,
+        "endTime": 570.66
+      }
+    ],
+    "published_at": "2026-12-01T17:50:57+00:00"
+  },
+  {
+    "id": "2026-11-25-sdk-p2",
+    "seq": 3,
+    "title": "面试：Claude Agent SDK（下）权限、默认值和上生产",
+    "description": "挑刺面。面试官专挑候选人方案里的漏洞：权限的六步判定顺序、系统提示默认是空的、设置文件会不会被加载、会话怎么跨机器恢复、子 agent 的真正价值，以及四种写 agent 的方式怎么选。",
+    "format": "面试问答",
+    "sources": [
+      {
+        "title": "Claude Agent SDK：从懂 agent loop 到能扛住面试追问",
+        "url": "https://app.notion.com/p/41fd45e52667810aa442fd3a242ab458",
+        "last_edited": "2026-11-23T13:15:00Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-11-25-sdk-p2/2026-11-25-sdk-p2.mp3",
+    "bytes": 4227448,
+    "duration": 527.6,
+    "chapters": [
+      {
+        "title": "开场：你的方案安全吗",
+        "startTime": 0.0,
+        "endTime": 48.88
+      },
+      {
+        "title": "深挖：权限判定的六步",
+        "startTime": 48.88,
+        "endTime": 114.16
+      },
+      {
+        "title": "挑刺：规则不是沙箱",
+        "startTime": 114.16,
+        "endTime": 176.68
+      },
+      {
+        "title": "挑刺：为什么你的 agent 不像 Claude Code",
+        "startTime": 176.68,
+        "endTime": 267.33
+      },
+      {
+        "title": "深挖：会话存在哪",
+        "startTime": 267.33,
+        "endTime": 340.56
+      },
+      {
+        "title": "挑刺：子 agent 的真正价值",
+        "startTime": 340.56,
+        "endTime": 405.49
+      },
+      {
+        "title": "挑刺：上生产，你漏了什么",
+        "startTime": 405.49,
+        "endTime": 474.38
+      },
+      {
+        "title": "收尾：四种写法怎么选",
+        "startTime": 474.38,
+        "endTime": 527.61
+      }
+    ],
+    "published_at": "2026-12-01T17:51:10+00:00"
+  },
+  {
     "id": "2026-12-01-agent-loop-p1",
     "seq": 4,
     "title": "Agent loop 精读（上）：一轮之内",

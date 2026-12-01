@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：你的方案安全吗",
+      "startTime": 0.0,
+      "endTime": 48.88
+    },
+    {
+      "title": "深挖：权限判定的六步",
+      "startTime": 48.88,
+      "endTime": 114.16
+    },
+    {
+      "title": "挑刺：规则不是沙箱",
+      "startTime": 114.16,
+      "endTime": 176.68
+    },
+    {
+      "title": "挑刺：为什么你的 agent 不像 Claude Code",
+      "startTime": 176.68,
+      "endTime": 267.33
+    },
+    {
+      "title": "深挖：会话存在哪",
+      "startTime": 267.33,
+      "endTime": 340.56
+    },
+    {
+      "title": "挑刺：子 agent 的真正价值",
+      "startTime": 340.56,
+      "endTime": 405.49
+    },
+    {
+      "title": "挑刺：上生产，你漏了什么",
+      "startTime": 405.49,
+      "endTime": 474.38
+    },
+    {
+      "title": "收尾：四种写法怎么选",
+      "startTime": 474.38,
+      "endTime": 527.61
+    }
+  ]
+}
