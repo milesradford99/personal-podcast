@@ -6,7 +6,7 @@
   "repo": "milesradford99/personal-podcast",
   "site_url": "https://milesradford99.github.io/personal-podcast/",
   "notion_root": "https://app.notion.com/p/423d45e52667811ebec7cbf258ed3705",
-  "per_run_minutes": 60,
+  "per_run_minutes": 75,
   "voices": {
     "A": {
       "name": "Brian",
