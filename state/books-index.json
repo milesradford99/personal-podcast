@@ -10,7 +10,7 @@
     "模块七 人机边界与价值锚点（12本）"
   ],
   "rotation": {
-    "last_module_index": 0
+    "last_module_index": 1
   },
   "pages": {
     "418d45e5266780a8bf98dc6a15ab0c73": {
@@ -152,8 +152,10 @@
       "title": "16 冲突的战略",
       "module": "模块二 系统、博弈与全球结构（13本）",
       "url": "https://app.notion.com/p/419d45e52667814bbc7bde8d2db74a0f",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-21T07:02:45.090Z",
+      "episodes": [
+        "2026-12-01-book16-strategy-of-conflict"
+      ]
     },
     "419d45e5266781e38092d934356a2033": {
       "num": 17,
