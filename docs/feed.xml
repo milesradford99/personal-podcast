@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 05:14:10 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 05:21:59 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -282,6 +282,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book45-private-life.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜57《庄子今注今译》：在不自由的世界里，留一块谁也够不着的地方</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book57-zhuangzi</link>
+<description></description>
+<content:encoded><![CDATA[<p>章节</p><ul><li>00:00:00 庄子不是躺平，也不该被压成几条观点</li><li>00:01:17 《逍遥游》：大鹏不算真逍遥，“无用”也不是万全之策</li><li>00:03:12 《齐物论》：是非怎么来的，为什么辩不出对错</li><li>00:05:00 《养生主》与《人间世》：硬砍伤刀，超脱是被现实逼出来的</li><li>00:07:18 生死、混沌之死与濠梁之辩</li><li>00:09:45 带着批评读：它和《论语》是中国人的两条腿</li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book57-zhuangzi</guid>
+<pubDate>Wed, 02 Dec 2026 05:21:59 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book57-zhuangzi/2026-12-01-book57-zhuangzi.mp3" length="5126174" type="audio/mpeg"/>
+<itunes:duration>00:10:39</itunes:duration>
+<itunes:episode>20</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book57-zhuangzi.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
