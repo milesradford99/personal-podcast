@@ -10,7 +10,7 @@
     "模块七 人机边界与价值锚点（12本）"
   ],
   "rotation": {
-    "last_module_index": 6
+    "last_module_index": 0
   },
   "pages": {
     "418d45e5266780a8bf98dc6a15ab0c73": {
@@ -32,8 +32,10 @@
       "title": "02 怎样解题",
       "module": "模块一 破妄与祛魅（14本）",
       "url": "https://app.notion.com/p/418d45e52667815eaa3df9a6f11b03cd",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-24T12:56:48.929Z",
+      "episodes": [
+        "2026-12-01-book02-how-to-solve-it"
+      ]
     },
     "419d45e5266781979e31d0238a17a609": {
       "num": 3,
