@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book57-zhuangzi/2026-12-01-book57-zhuangzi.mp3",
+  "bytes": 5126174,
+  "duration": 639.8,
+  "chapters": [
+    {
+      "title": "庄子不是躺平，也不该被压成几条观点",
+      "startTime": 0.0,
+      "endTime": 77.19
+    },
+    {
+      "title": "《逍遥游》：大鹏不算真逍遥，“无用”也不是万全之策",
+      "startTime": 77.19,
+      "endTime": 192.54
+    },
+    {
+      "title": "《齐物论》：是非怎么来的，为什么辩不出对错",
+      "startTime": 192.54,
+      "endTime": 300.26
+    },
+    {
+      "title": "《养生主》与《人间世》：硬砍伤刀，超脱是被现实逼出来的",
+      "startTime": 300.26,
+      "endTime": 438.86
+    },
+    {
+      "title": "生死、混沌之死与濠梁之辩",
+      "startTime": 438.86,
+      "endTime": 585.82
+    },
+    {
+      "title": "带着批评读：它和《论语》是中国人的两条腿",
+      "startTime": 585.82,
+      "endTime": 639.84
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "f02441a95544038a323f32abe108490b436407e3bc47dafdacb0de045bc0fa0c",
+  "rendered_at": "2026-12-02T05:21:25+00:00"
+}
