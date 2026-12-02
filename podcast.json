@@ -27,23 +27,31 @@
   "qwen": {
     "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
     "mlx_model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
-    "note": "音色用 VoiceDesign 设计一次，把那段试听存成 voices/*.wav；之后每集都用 Base 模型克隆它，保证每句、每集音色一致。",
+    "note": "克隆参考音频放在 voices/*.wav；每集都用 Base 模型克隆它，并在合成后用声纹检查每句是否像参考音色。",
     "voices": {
       "A": {
-        "name": "科技青年",
+        "name": "m191",
         "role": "候选人",
-        "ref_audio": "voices/A-科技青年.wav",
-        "ref_text": "嗯，这题我之前确实踩过坑。一开始我觉得加个缓存就完事了，后来线上半夜命中率掉到零，才发现问题没那么简单。",
-        "design_instruct": "青年男性，音色干净明亮，略带一点沙哑的质感，语速较快，充满朝气和探索欲，像科技爱好者分享新发现。"
+        "ref_audio": "voices/A-m191.wav",
+        "ref_text": "风穿过林间的低语，像清泉淌过心间，听着就好像可以吹散所有烦恼。",
+        "note": "用户提供的 TTS 控制台合成男声；参考文本由语音识别转写，按原音频停顿加标点"
       },
       "B": {
-        "name": "温柔知性",
+        "name": "tuanzi",
         "role": "面试官",
-        "ref_audio": "voices/B-温柔知性.wav",
-        "ref_text": "大家好，欢迎收听我的无限电台。今天我们换个方式聊技术：我来当面试官，问一道看起来很简单、其实能挖得很深的题。",
-        "design_instruct": "温柔知性的女性声音，语速中等偏慢，语调中带有思考和关切的情感，仿佛在耐心地向朋友解释一个复杂的概念。"
+        "ref_audio": "voices/B-tuanzi.wav",
+        "ref_text": "如果觉得委屈了，就大声哭出来吧。我会给你一个大大的拥抱，一直陪着你的。",
+        "note": "用户提供的 TTS 控制台合成女声；参考文本由语音识别转写，按原音频停顿加标点"
       }
     },
-    "batch": 1
+    "batch": 1,
+    "sampling": {
+      "temperature": 0.7,
+      "subtalker_temperature": 0.7
+    },
+    "voice_check": {
+      "enabled": true,
+      "retries": 3
+    }
   }
 }

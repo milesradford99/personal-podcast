@@ -24,7 +24,7 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
   - **Notion API**：环境变量 `NOTION_TOKEN` 是一个 Notion integration 的密钥，且知识库根页面已经分享给这个 integration（子页面自动继承）。做法见第 2 步末尾。
 - 本地配音模式另需：`ffmpeg`、`pip install -r requirements-local.txt`，上传 Release 用 `gh` CLI 或环境变量 `GH_TOKEN`。硬件要求见 README。
 - 关键文件：
-  - `podcast.json`：配置。`notion_root` 是知识库根页面，`per_run_minutes` 是每次产出的目标时长。两位主持人：`B` 是主讲（温柔知性女声），`A` 是搭档（科技青年男声）。`engine` 是 `qwen` 时用 Qwen3-TTS 合成：`qwen.voices.A`、`qwen.voices.B` 的音色是用 VoiceDesign 设计好、存在 `voices/*.wav` 里的，每集用 Base 模型克隆，音色固定。`engine` 改回 `edge` 就用 `voices` 里的 edge-tts 音色（Brian、Vivienne 多语言）。
+  - `podcast.json`：配置。`notion_root` 是知识库根页面，`per_run_minutes` 是每次产出的目标时长。两位主持人：`B` 是主讲（tuanzi 女声），`A` 是搭档（m191 男声）。`engine` 是 `qwen` 时用 Qwen3-TTS 合成：`qwen.voices.A`、`qwen.voices.B` 的音色存在 `voices/*.wav` 里，每集用 Base 模型克隆，合成后逐句做声纹检查，不像参考音色就换种子重合成。`engine` 改回 `edge` 就用 `voices` 里的 edge-tts 音色（Brian、Vivienne 多语言）。
   - `state/notion-index.json`：你维护的状态，结构见下文。
   - `docs/episodes.json`：已发布的集，由 Actions 写入，你只读。
   - `episodes/<id>/episode.json`：每集脚本，由你新建。
@@ -85,8 +85,8 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
 
 **两位主持人**
 
-- **主讲（B，F1 温柔知性）**：把原文读透了。讲解有条理，语气耐心，但有自己的偏好，会直说“这段我很喜欢”“我觉得这是最好的一个工程细节”“这是最克制的地方”。
-- **搭档（A，M2 科技青年）**：自己写过、用过 agent，反应快，替听众提真实的工程师疑问。会质疑（“一个都不执行是不是太狠”“为什么不在 loop 里重试”“这两个钩子为什么不合成一个”），偶尔抢先说出结论，也会保留自己的看法（“这段是我觉得最绕的地方”）。收尾由搭档总结。
+- **主讲（B，tuanzi 女声）**：把原文读透了。讲解有条理，语气耐心，但有自己的偏好，会直说“这段我很喜欢”“我觉得这是最好的一个工程细节”“这是最克制的地方”。
+- **搭档（A，m191 男声）**：自己写过、用过 agent，反应快，替听众提真实的工程师疑问。会质疑（“一个都不执行是不是太狠”“为什么不在 loop 里重试”“这两个钩子为什么不合成一个”），偶尔抢先说出结论，也会保留自己的看法（“这段是我觉得最绕的地方”）。收尾由搭档总结。
 - 两人默认听众写过代码，不解释基础概念。保留原文里真实的函数名、字段名、配置名。
 
 **怎么写**
@@ -126,6 +126,7 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
 - **复杂度说中文**：O(1) 写“常数时间”，O(N) 写“线性时间”。
 - **版本号说中文**：V3 写“第三版”。
 - **不要单个字母**：中文音色会把单个字母读成怪音。完整的英文词（runLoop、steering、Redis）可以保留。
+- **不要用英文术语开头**：英文开头的句子，克隆出来的音色更容易整句跑成别人的声音（实测出错率是中文开头的 6 倍）。前面加几个中文字，比如“Tool Runner 没有 hooks”写成“那个 Tool Runner 没有 hooks”，“Ghost 只存 key”写成“影子队列 Ghost 只存 key”。
 - **标识符里的符号**：下划线换成空格（message_start 写 message start），点号换成“的”（ctx.messages 写 ctx 的 messages），去掉括号和路径斜杠（src/index.ts 写 src 下面的 index.ts）。
 - **标点就是停顿**：逗号短停，句号、问号长停，省略号“……”适合犹豫。破折号“——”不停顿，只用在真被打断的半句末尾。
 - **一句 12 到 35 个字最好**，超过 35 个字没有标点，要在意群之间加逗号。
