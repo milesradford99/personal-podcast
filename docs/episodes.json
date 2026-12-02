@@ -583,5 +583,55 @@
       }
     ],
     "published_at": "2026-12-02T03:09:58+00:00"
+  },
+  {
+    "id": "2026-12-01-book28-zizhi-tongjian",
+    "seq": 11,
+    "title": "100本书｜28《资治通鉴》：别当历史故事读，当决策复盘读",
+    "description": "司马光写给皇帝的决策案例库：从三家分晋的总纲、才德之辨，到继承危机、功臣结局、纳谏代价、王莽改制与编年体的并行线索，聊聊为什么这部上千年通史不能当故事看，而要合上书问一句“换我怎么办”。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "28 资治通鉴",
+        "url": "https://app.notion.com/p/419d45e52667815590e9dd9cde7a57eb",
+        "last_edited": "2026-11-16T00:45:47Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book28-zizhi-tongjian/2026-12-01-book28-zizhi-tongjian.mp3",
+    "bytes": 7101019,
+    "duration": 886.5,
+    "chapters": [
+      {
+        "title": "开场：第一件事为什么是三家分晋",
+        "startTime": 0.0,
+        "endTime": 150.99
+      },
+      {
+        "title": "总纲与臣光曰：规则、才德与信用",
+        "startTime": 150.99,
+        "endTime": 336.93
+      },
+      {
+        "title": "交接班与功臣：位置本身就是罪",
+        "startTime": 336.93,
+        "endTime": 488.66
+      },
+      {
+        "title": "纳谏的代价与好人改制的灾难",
+        "startTime": 488.66,
+        "endTime": 635.85
+      },
+      {
+        "title": "顶层的盲区，以及为什么 AI 摘要替代不了编年体",
+        "startTime": 635.85,
+        "endTime": 775.69
+      },
+      {
+        "title": "带着警觉读，以及留给自己的几个问题",
+        "startTime": 775.69,
+        "endTime": 886.46
+      }
+    ],
+    "published_at": "2026-12-02T03:35:47+00:00"
   }
 ]

@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 03:09:58 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 03:35:47 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -156,6 +156,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book15-chip-war.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜28《资治通鉴》：别当历史故事读，当决策复盘读</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book28-zizhi-tongjian</link>
+<description>司马光写给皇帝的决策案例库：从三家分晋的总纲、才德之辨，到继承危机、功臣结局、纳谏代价、王莽改制与编年体的并行线索，聊聊为什么这部上千年通史不能当故事看，而要合上书问一句“换我怎么办”。</description>
+<content:encoded><![CDATA[<p>司马光写给皇帝的决策案例库：从三家分晋的总纲、才德之辨，到继承危机、功臣结局、纳谏代价、王莽改制与编年体的并行线索，聊聊为什么这部上千年通史不能当故事看，而要合上书问一句“换我怎么办”。</p><p>章节</p><ul><li>00:00:00 开场：第一件事为什么是三家分晋</li><li>00:02:30 总纲与臣光曰：规则、才德与信用</li><li>00:05:36 交接班与功臣：位置本身就是罪</li><li>00:08:08 纳谏的代价与好人改制的灾难</li><li>00:10:35 顶层的盲区，以及为什么 AI 摘要替代不了编年体</li><li>00:12:55 带着警觉读，以及留给自己的几个问题</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e52667815590e9dd9cde7a57eb">28 资治通鉴</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book28-zizhi-tongjian</guid>
+<pubDate>Wed, 02 Dec 2026 03:35:47 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book28-zizhi-tongjian/2026-12-01-book28-zizhi-tongjian.mp3" length="7101019" type="audio/mpeg"/>
+<itunes:duration>00:14:46</itunes:duration>
+<itunes:episode>11</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book28-zizhi-tongjian.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
