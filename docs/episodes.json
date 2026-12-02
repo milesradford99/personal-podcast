@@ -877,5 +877,54 @@
       }
     ],
     "published_at": "2026-12-02T04:48:39+00:00"
+  },
+  {
+    "id": "2026-12-01-book16-strategy-of-conflict",
+    "seq": 17,
+    "title": "100本书｜16《冲突的战略》：为什么自断后路，反而赢得谈判",
+    "description": "",
+    "format": "",
+    "sources": [],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book16-strategy-of-conflict/2026-12-01-book16-strategy-of-conflict.mp3",
+    "bytes": 6548394,
+    "duration": 817.4,
+    "chapters": [
+      {
+        "title": "为什么更重的惩罚，反而管不住人",
+        "startTime": 0.0,
+        "endTime": 136.01
+      },
+      {
+        "title": "焦点：没法商量时，怎么想到一块去",
+        "startTime": 136.01,
+        "endTime": 281.49
+      },
+      {
+        "title": "承诺：把方向盘扔出窗外的力量",
+        "startTime": 281.49,
+        "endTime": 389.02
+      },
+      {
+        "title": "可信威胁、强制与许诺",
+        "startTime": 389.02,
+        "endTime": 491.99
+      },
+      {
+        "title": "用概率拆惩罚，以及悬崖边的边缘政策",
+        "startTime": 491.99,
+        "endTime": 596.27
+      },
+      {
+        "title": "谁都不想打，为什么还是开了枪",
+        "startTime": 596.27,
+        "endTime": 711.9
+      },
+      {
+        "title": "沟通的悖论与原书读法",
+        "startTime": 711.9,
+        "endTime": 817.45
+      }
+    ],
+    "published_at": "2026-12-02T04:58:53+00:00"
   }
 ]

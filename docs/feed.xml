@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 04:48:39 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 04:58:53 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -240,6 +240,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book02-how-to-solve-it.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜16《冲突的战略》：为什么自断后路，反而赢得谈判</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book16-strategy-of-conflict</link>
+<description></description>
+<content:encoded><![CDATA[<p>章节</p><ul><li>00:00:00 为什么更重的惩罚，反而管不住人</li><li>00:02:16 焦点：没法商量时，怎么想到一块去</li><li>00:04:41 承诺：把方向盘扔出窗外的力量</li><li>00:06:29 可信威胁、强制与许诺</li><li>00:08:11 用概率拆惩罚，以及悬崖边的边缘政策</li><li>00:09:56 谁都不想打，为什么还是开了枪</li><li>00:11:51 沟通的悖论与原书读法</li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book16-strategy-of-conflict</guid>
+<pubDate>Wed, 02 Dec 2026 04:58:53 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book16-strategy-of-conflict/2026-12-01-book16-strategy-of-conflict.mp3" length="6548394" type="audio/mpeg"/>
+<itunes:duration>00:13:37</itunes:duration>
+<itunes:episode>17</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book16-strategy-of-conflict.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
