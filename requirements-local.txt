@@ -1,0 +1,7 @@
+# 本地配音模式（tools/local_publish.py）的依赖。
+# 先按自己的平台装好 PyTorch（NVIDIA 显卡选带 CUDA 的版本）：https://pytorch.org/get-started/locally/
+# 再：pip install -r requirements-local.txt ；另需系统里有 ffmpeg。
+qwen-tts
+soundfile
+mutagen
+edge-tts

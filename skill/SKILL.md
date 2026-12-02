@@ -5,14 +5,24 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
 
 # Notion 无限电台：生产新集
 
-你负责把用户 Notion 知识库里的笔记改写成适合收听的中文双人播客脚本，写进电台仓库。推送后，GitHub Actions 合成音频，发布 RSS 和网页播放器。你只写脚本和状态文件，不在本地合成音频。
+你负责把用户 Notion 知识库里的笔记改写成适合收听的中文双人播客脚本，写进电台仓库并发布。
+
+这份说明不绑定某个 agent：任何能读写文件、运行命令、读取 Notion 的 agent（Claude Code、Codex、自己写的脚本 agent 等）都可以照着跑。入口就是在仓库根目录对它说“按 skill/SKILL.md 跑一次”。
+
+有两种发布模式，第 7 步再分开：
+
+- **云端配音（默认）**：你只写脚本和状态文件并推送，GitHub Actions 在 Kaggle 免费 GPU 上配音，再发布 RSS 和网页播放器。
+- **本地配音**：你在本机运行 `python3 tools/local_publish.py`，用本机 GPU 配音，把成品 MP3 传到 GitHub Release 并推送；Actions 看到 `episodes/<id>/audio.json` 就跳过配音，只发布。用户说“本地配音”“在我电脑上配音”，或者运行环境里有 GPU 并装好了 `requirements-local.txt` 时用这个模式。
 
 **听众是谁**：写这些笔记的工程师本人。他熟悉内容，想在通勤、走路时把笔记“听一遍”。所以稿子要忠于笔记的内容和深度，不能讲浅，也不能编；同时要像两个懂行的人在聊，而不是念笔记。
 
 ## 前提
 
-- 电台仓库（含 `podcast.json`、`tools/render.py`、`.github/workflows/publish.yml`）已克隆到当前工作目录，且你有推送权限。不在仓库里时，先问用户仓库地址并克隆。
-- Notion 连接器可用。**只读 Notion，绝不修改。**
+- 电台仓库（含 `podcast.json`、`tools/render.py`、`.github/workflows/publish.yml`）已克隆到当前工作目录，且你有推送权限（例如只授权这个仓库、Contents 读写的 fine-grained token）。不在仓库里时，先问用户仓库地址并克隆。
+- 能读 Notion，两种方式任选其一。**只读 Notion，绝不修改。**
+  - **Notion MCP**（Notion 官方托管的 MCP 服务）：用其中的 `notion-fetch`、`notion-search` 工具，下文第 2 步按这个写。
+  - **Notion API**：环境变量 `NOTION_TOKEN` 是一个 Notion integration 的密钥，且知识库根页面已经分享给这个 integration（子页面自动继承）。做法见第 2 步末尾。
+- 本地配音模式另需：`ffmpeg`、`pip install -r requirements-local.txt`，上传 Release 用 `gh` CLI 或环境变量 `GH_TOKEN`。硬件要求见 README。
 - 关键文件：
   - `podcast.json`：配置。`notion_root` 是知识库根页面，`per_run_minutes` 是每次产出的目标时长。两位主持人：`B` 是主讲（温柔知性女声），`A` 是搭档（科技青年男声）。`engine` 是 `qwen` 时用 Qwen3-TTS 合成：`qwen.voices.A`、`qwen.voices.B` 的音色是用 VoiceDesign 设计好、存在 `voices/*.wav` 里的，每集用 Base 模型克隆，音色固定。`engine` 改回 `edge` 就用 `voices` 里的 edge-tts 音色（Brian、Vivienne 多语言）。
   - `state/notion-index.json`：你维护的状态，结构见下文。
@@ -34,6 +44,13 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
    - **有更新**：状态里的 `last_edited` 早于当前时间，且距上次制作后有实质修改。
    - **未制作**：在状态里，但 `episodes` 为空。
 4. 把扫描结果（新页面、新时间戳）写回 `state.pages`。
+
+**没有 Notion MCP、改用 Notion API 时**（请求头 `Authorization: Bearer $NOTION_TOKEN`、`Notion-Version: 2022-06-28`）：
+
+- 页面 id 是 URL 末尾的 32 位十六进制串。
+- 列子页面：`GET https://api.notion.com/v1/blocks/{id}/children?page_size=100`，按 `next_cursor` 翻页，取 `type` 为 `child_page` 的块（`child_page.title` 是标题）。根页面下是分类页，分类页下是笔记页。
+- 最后编辑时间：`GET https://api.notion.com/v1/pages/{id}` 的 `last_edited_time`，用它代替上面第 2 步的搜索。
+- 读全文（第 4 步选料用）：递归读 `blocks/{id}/children`，把各块的 `rich_text[].plain_text` 按顺序拼起来，代码块、表格、列表都要保留内容。
 
 ### 3. 选题
 
@@ -86,7 +103,7 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
 
 #### 第四步：独立评审，再改写
 
-初稿写完，**启动一个子 agent 做评审**（它看不到你写稿时的思路，才算独立）。给它：初稿、大纲、原文的 Notion 链接，以及下面的评分表。让它逐项打一到五分，引用原句给出修改意见，最后列出“必须改”的前十条。评审结果存为 `work/review.md`。
+初稿写完，**交给一个独立的评审者**：支持子 agent 就启动子 agent，不支持就另起一次全新的模型调用，不带你写稿时的上下文（它看不到你的思路，才算独立）。给它：初稿、大纲、原文的 Notion 链接，以及下面的评分表。让它逐项打一到五分，引用原句给出修改意见，最后列出“必须改”的前十条。评审结果存为 `work/review.md`。
 
 评分表：
 
@@ -167,14 +184,19 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
 ### 7. 提交与汇报
 
 1. 用 `python3 -c "import json,sys;[json.load(open(p)) for p in sys.argv[1:]]" episodes/*/episode.json state/notion-index.json` 校验 JSON。
-2. 提交并推送：`git add episodes state && git commit -m "新增 N 集：<标题们>" && git pull --rebase && git push`。
-3. 推送会触发 Actions 渲染。能用 `gh run watch` 就等它跑完，确认成功；失败时读 `gh run view --log-failed`，修好再推。
-4. 用一小段话向用户汇报：做了哪几集（标题、预计时长），知识库还剩多少页没做，网页播放器地址（`site_url`）。
+2. 按模式发布：
+   - **云端配音**：`git add episodes state && git commit -m "新增 N 集：<标题们>" && git pull --rebase && git push`。推送会触发 Actions 在 Kaggle 上配音。
+   - **本地配音**：`python3 tools/local_publish.py`。它会给所有还没发布的集逐句配音（和云端同一个 Qwen3-TTS 模型、同一对克隆音色），拼接成带章节的 MP3，上传到 Release `ep-<id>`，写 `episodes/<id>/audio.json`，再把 `episodes`、`state` 提交并推送。中途断了直接重跑，已合成的句子会跳过。想先试听不上传，加 `--no-upload`，成品在 `build/<id>.mp3`；想自己提交，加 `--no-push`。
+3. 推送会触发 Actions 发布（本地模式下只登记，几分钟就完）。有 `gh` 就用 `gh run watch` 等它跑完、确认成功；失败时读 `gh run view --log-failed`，修好再推。没有 `gh` 时，告诉用户去仓库的 Actions 页面看结果。
+4. 用一小段话向用户汇报：做了哪几集（标题、预计时长），用的哪种配音模式，知识库还剩多少页没做，网页播放器地址（`site_url`）。
 
 ## 用户可以临时指定
 
 - “做 3 集”“做 2 小时”：覆盖 `per_run_minutes`。
 - “做某某笔记”“只做 Go 分类”：直接按指定选题，跳过优先级。
+- “本地配音”“在我电脑上配音”：第 7 步走本地模式。没有 GPU、又急着要，可以 `--engine edge` 用 edge-tts（不用 GPU，但音色是 `voices` 里的 Brian、Vivienne，和 Qwen 的两位主持人不一样，要先告诉用户）。
 - “只要稿子，先不配音”：照常走完四步和朗读适配，把 `episode.json` 和 `work/` 下的文件交给用户，不提交、不推送。
 - “换某个主持人的声音”：Qwen 引擎下，用 VoiceDesign 写一段音色描述，生成试听（`samples/voicedesign/voices.json` 改描述后推送，会触发试听工作流），选中的那段转成 24kHz 单声道 wav 放到 `voices/`，再改 `podcast.json` 里对应 `qwen.voices` 项的 `ref_audio`、`ref_text`（试听那句台词原文）和 `design_instruct`。edge 引擎下：改 `voices` 里对应项的 `voice`，同时设置 `rate` 和 `pitch`：女声音高 `-2Hz`、男声 `-4Hz` 能去掉电子味；多语言音色说中文时原速偏慢，用 `+16%` 左右。只影响之后渲染的集。
-- “重做某一集”：改写对应的 `episode.json`，同时从 `docs/episodes.json` 删掉这一集的条目、删掉 `docs/chapters/<id>.json`，再提交。Actions 会用同一个 id 重新渲染并覆盖原音频。
+- “重做某一集”：
+  - 云端配音：改写对应的 `episode.json`，同时从 `docs/episodes.json` 删掉这一集的条目、删掉 `docs/chapters/<id>.json`，如果有 `episodes/<id>/audio.json` 也删掉，再提交。Actions 会用同一个 id 重新渲染并覆盖原音频。
+  - 本地配音：改写 `episode.json` 后运行 `python3 tools/local_publish.py --only <id>`，不用动 `docs/`。它会覆盖 Release 里的音频、更新 `audio.json`，Actions 发现音频变了会重新登记。
