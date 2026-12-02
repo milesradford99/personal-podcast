@@ -10,7 +10,7 @@
     "模块七 人机边界与价值锚点（12本）"
   ],
   "rotation": {
-    "last_module_index": 3
+    "last_module_index": 4
   },
   "pages": {
     "418d45e5266780a8bf98dc6a15ab0c73": {
@@ -482,8 +482,14 @@
       "title": "56 论语新解",
       "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
       "url": "https://app.notion.com/p/419d45e52667817dbcd7fa2aeb25cf17",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-16T05:09:11Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book56-lunyu",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-16T05:09:11Z"
+        }
+      ]
     },
     "419d45e526678148ad66d77b2802a27d": {
       "num": 57,

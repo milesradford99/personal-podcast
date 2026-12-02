@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book56-lunyu/2026-12-01-book56-lunyu.mp3",
+  "bytes": 5874390,
+  "duration": 733.3,
+  "chapters": [
+    {
+      "title": "开场：那个认领“丧家之狗”的失败者",
+      "startTime": 0.0,
+      "endTime": 120.39
+    },
+    {
+      "title": "为己之学：没人点赞的时候，凭什么站得住",
+      "startTime": 120.39,
+      "endTime": 219.69
+    },
+    {
+      "title": "仁、礼与君子：不是概念书，是对活人说的话",
+      "startTime": 219.69,
+      "endTime": 361.97
+    },
+    {
+      "title": "命与现场：在陈绝粮、沂水春风与痛哭颜回",
+      "startTime": 361.97,
+      "endTime": 536.63
+    },
+    {
+      "title": "很多“孔子说”，孔子其实没那么说",
+      "startTime": 536.63,
+      "endTime": 635.1
+    },
+    {
+      "title": "带着批评读，以及为什么摘要替代不了背几章",
+      "startTime": 635.1,
+      "endTime": 733.28
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "10655f46dac98c433e16745a5782690577359f025c83c4aaac9f3b132f4e3001",
+  "rendered_at": "2026-12-02T03:57:03+00:00"
+}
