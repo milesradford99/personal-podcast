@@ -79,6 +79,14 @@ async def tts_edge(text, voice, rate, pitch, out_mp3):
 
 
 QWEN_DIR = ROOT / "build" / "qwen" / "out"
+# 同一个人连续的话合并合成的字数上限。原来 150，长句里音色会慢慢漂；降到 90。
+MERGE_MAX = 90
+
+
+def qwen_sampling():
+    """Qwen3-TTS 采样参数，podcast.json 的 qwen.sampling 可覆盖。
+    库默认 temperature 0.9，每句都是一次随机抽样，偶尔抽成另一个人的声音；默认调低到 0.7。"""
+    return {"temperature": 0.7, "subtalker_temperature": 0.7, **CONFIG.get("qwen", {}).get("sampling", {})}
 
 
 async def synth_line(i, line, voices, tmp, backend, sem, ep_id=None):
@@ -112,7 +120,7 @@ def merge_turns(ep):
             if (prev and prev[0] == ci and prev[1]["speaker"] == line["speaker"]
                     and "gap" not in line and "rate" not in line and "pitch" not in line
                     and "rate" not in prev[1] and "pitch" not in prev[1]
-                    and len(prev[1]["text"]) + len(text) <= 150):
+                    and len(prev[1]["text"]) + len(text) <= MERGE_MAX):
                 prev[1]["text"] += text
             else:
                 flat.append((ci, dict(line, text=text)))
@@ -129,6 +137,8 @@ def lint(ep):
                 out.append(f"阿拉伯数字「{m}」：{t[:20]}")
             for m in re.findall(r"(?<![A-Za-z])[A-Za-z](?![A-Za-z0-9-])", t):
                 out.append(f"单个字母「{m}」：{t[:20]}")
+            if re.match(r"^[\s\"“'‘（(]*[A-Za-z]", t):
+                out.append(f"英文开头（Qwen 克隆在这种句子上容易变声，前面加几个中文字）：{t[:20]}")
             if len(t) > 80:
                 out.append(f"句子太长（{len(t)} 字）：{t[:20]}")
     return out

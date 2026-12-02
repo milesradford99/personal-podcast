@@ -28,6 +28,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render  # noqa: E402
+import voice_check  # noqa: E402
 
 ROOT = render.ROOT
 QW = render.CONFIG.get("qwen", {})
@@ -93,7 +94,31 @@ def collect_qwen_jobs(eps):
     return jobs
 
 
-def synth_mlx(eps, model_id):
+def make_checker(check):
+    """合成后的音色检查（tools/voice_check.py）：整句跑成别人的声音就换种子重合成。--no-check 或 qwen.voice_check.enabled=false 关掉。"""
+    if not check or not QW.get("voice_check", {}).get("enabled", True):
+        return None
+    return voice_check.VoiceChecker({k: ROOT / v["ref_audio"] for k, v in QW["voices"].items()})
+
+
+def checked(gen, checker, wav, voice, seed, redo):
+    w, sr, tries, ok = voice_check.synth_checked(gen, checker, voice, seed,
+                                                 retries=QW.get("voice_check", {}).get("retries", 3))
+    if len(tries) > 1:
+        redo.append((wav.stem, voice, tries, ok))
+        print(f"  {wav.stem} 音色不像，重合成 {len(tries) - 1} 次，相似度 {tries}"
+              f"{'' if ok else '，仍不达标，留最像的一次'}", flush=True)
+    return w, sr
+
+
+def report_redo(redo):
+    if redo:
+        bad = [r for r in redo if not r[3]]
+        print(f"音色检查：{len(redo)} 句重合成过，{len(bad)} 句仍不达标"
+              + ("：" + "，".join(r[0] for r in bad) + "（建议试听，或改写这几句后再跑）" if bad else ""), flush=True)
+
+
+def synth_mlx(eps, model_id, check=True):
     """Apple 芯片用 MLX（mlx-audio）逐句合成到 build/qwen/out/<id>/t0000.wav …，支持断点续跑。"""
     import wave
     import numpy as np
@@ -114,24 +139,32 @@ def synth_mlx(eps, model_id):
         k: (load_audio(str(ROOT / v["ref_audio"]), sample_rate=sr), v["ref_text"])
         for k, v in QW["voices"].items()
     }
+    checker = make_checker(check)
+    sampling = render.qwen_sampling()
+    redo = []
     print(f"加载用时 {time.time() - t0:.0f} 秒，共 {len(jobs)} 句要合成", flush=True)
 
     t1, audio_s = time.time(), 0.0
     for n, (wav, txt, voice, text) in enumerate(jobs):
-        mx.random.seed(1234 + n)
         cap = min(2048, len(text) * 6 + 60)
         ref_audio, ref_text = refs[voice]
-        chunks = []
-        for r in model.generate(
-            text=text,
-            lang_code="chinese",
-            ref_audio=ref_audio,
-            ref_text=ref_text,
-            max_tokens=cap,
-            split_pattern="",
-        ):
-            chunks.append(np.array(r.audio, dtype=np.float32))
-        audio = np.concatenate(chunks) if chunks else np.zeros(1, dtype=np.float32)
+
+        def gen(seed, text=text, cap=cap, ref_audio=ref_audio, ref_text=ref_text):
+            mx.random.seed(seed)
+            chunks = []
+            for r in model.generate(
+                text=text,
+                lang_code=voice_check.pick_language(text).lower(),
+                ref_audio=ref_audio,
+                ref_text=ref_text,
+                max_tokens=cap,
+                split_pattern="",
+                temperature=sampling["temperature"],
+            ):
+                chunks.append(np.array(r.audio, dtype=np.float32))
+            return (np.concatenate(chunks) if chunks else np.zeros(1, dtype=np.float32)), sr
+
+        audio, _ = checked(gen, checker, wav, voice, 1234 + n, redo)
         pcm = np.clip(audio, -1.0, 1.0)
         pcm16 = (pcm * 32767.0).astype(np.int16)
         with wave.open(str(wav), "wb") as wf:
@@ -146,9 +179,10 @@ def synth_mlx(eps, model_id):
             print(f"  {n + 1}/{len(jobs)} 句，音频 {audio_s:.0f} 秒，用时 {spent:.0f} 秒"
                   f"（{spent / max(audio_s, 1):.1f} 倍于音频）", flush=True)
         mx.clear_cache()
+    report_redo(redo)
 
 
-def synth_qwen(eps, model_id, device, dtype):
+def synth_qwen(eps, model_id, device, dtype, check=True):
     """逐句合成到 build/qwen/out/<id>/t0000.wav …，和 Kaggle 取回的格式相同，render.py 直接拼接。
     每句旁边存一份文本，再跑时文本没变的句子直接跳过（中断后可以续跑）。"""
     os.environ.setdefault("PYTORCH_ENABLE_MPS_FALLBACK", "1")
@@ -167,22 +201,31 @@ def synth_qwen(eps, model_id, device, dtype):
     model = Qwen3TTSModel.from_pretrained(model_id, device_map=device, dtype=dt)
     prompts = {k: model.create_voice_clone_prompt(ref_audio=str(ROOT / v["ref_audio"]), ref_text=v["ref_text"])[0]
                for k, v in QW["voices"].items()}
+    checker = make_checker(check)
+    sampling = render.qwen_sampling()
+    redo = []
     print(f"加载用时 {time.time() - t0:.0f} 秒，共 {len(jobs)} 句要合成", flush=True)
 
     t1, audio_s = time.time(), 0.0
     for n, (wav, txt, voice, text) in enumerate(jobs):
-        torch.manual_seed(1234 + n)
         # 中文约每秒 4 字、每秒 12 个 token，给两倍余量，防止某句不收尾一直生成
         cap = min(2048, len(text) * 6 + 60)
-        wavs, sr = model.generate_voice_clone(text=[text], language="Chinese",
-                                              voice_clone_prompt=[prompts[voice]], max_new_tokens=cap)
-        sf.write(str(wav), wavs[0], sr)
+
+        def gen(seed, text=text, voice=voice, cap=cap):
+            torch.manual_seed(seed)
+            wavs, sr = model.generate_voice_clone(text=[text], language=voice_check.pick_language(text),
+                                                  voice_clone_prompt=[prompts[voice]], max_new_tokens=cap, **sampling)
+            return wavs[0], sr
+
+        w, sr = checked(gen, checker, wav, voice, 1234 + n, redo)
+        sf.write(str(wav), w, sr)
         txt.write_text(voice + "|" + text, encoding="utf-8")
-        audio_s += len(wavs[0]) / sr
+        audio_s += len(w) / sr
         if n % 20 == 0 or n == len(jobs) - 1:
             spent = time.time() - t1
             print(f"  {n + 1}/{len(jobs)} 句，音频 {audio_s:.0f} 秒，用时 {spent:.0f} 秒"
                   f"（{spent / max(audio_s, 1):.1f} 倍于音频）", flush=True)
+    report_redo(redo)
     if device.startswith("cuda"):
         torch.cuda.empty_cache()
 
@@ -216,6 +259,7 @@ def main():
     ap.add_argument("--model", default=None, help="Qwen/MLX 模型，默认看 podcast.json")
     ap.add_argument("--device", default=None, help="cuda:0 / mps / cpu，默认自动")
     ap.add_argument("--dtype", default=None, choices=["bfloat16", "float16", "float32"])
+    ap.add_argument("--no-check", action="store_true", help="不做合成后的音色检查（没装 sherpa-onnx 时用）")
     ap.add_argument("--no-upload", action="store_true", help="只生成 build/<id>.mp3，不上传、不提交")
     ap.add_argument("--no-push", action="store_true", help="上传并写 audio.json，但不提交推送")
     args = ap.parse_args()
@@ -233,10 +277,10 @@ def main():
     model_used = None
     if engine == "qwen":
         model_used = args.model or QW["model"]
-        synth_qwen(eps, model_used, args.device, args.dtype)
+        synth_qwen(eps, model_used, args.device, args.dtype, check=not args.no_check)
     elif engine == "mlx":
         model_used = args.model or QW.get("mlx_model", "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit")
-        synth_mlx(eps, model_used)
+        synth_mlx(eps, model_used, check=not args.no_check)
     backend = {"qwen": "files", "mlx": "files", "edge": "edge", "dummy": "dummy"}[engine]
 
     for ep in eps:
