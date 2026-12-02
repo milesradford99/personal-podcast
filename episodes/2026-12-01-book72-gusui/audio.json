@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book72-gusui/2026-12-01-book72-gusui.mp3",
+  "bytes": 3944156,
+  "duration": 492.2,
+  "chapters": [
+    {
+      "title": "这首诗让你想活，还是让你想躺下？",
+      "startTime": 0.0,
+      "endTime": 64.35
+    },
+    {
+      "title": "感发、力与诚：这首诗有没有生命",
+      "startTime": 64.35,
+      "endTime": 159.15
+    },
+    {
+      "title": "一个字、声音，还有把大诗人并排比",
+      "startTime": 159.15,
+      "endTime": 284.57
+    },
+    {
+      "title": "以悲观之心情，过乐观之生活",
+      "startTime": 284.57,
+      "endTime": 369.23
+    },
+    {
+      "title": "现场试一试：照他的办法读一首诗",
+      "startTime": 369.23,
+      "endTime": 427.66
+    },
+    {
+      "title": "带着保留读与阅读建议",
+      "startTime": 427.66,
+      "endTime": 492.25
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "00c77c2c7d85165ed2395a4c80d61df56163191677fc65f77ac035e979e5bbaa",
+  "rendered_at": "2026-12-02T05:27:59+00:00"
+}

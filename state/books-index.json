@@ -10,7 +10,7 @@
     "模块七 人机边界与价值锚点（12本）"
   ],
   "rotation": {
-    "last_module_index": 4
+    "last_module_index": 5
   },
   "pages": {
     "418d45e5266780a8bf98dc6a15ab0c73": {
@@ -632,8 +632,10 @@
       "title": "72 顾随诗词讲记",
       "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
       "url": "https://app.notion.com/p/419d45e52667818a9e88c4377f3ce2a6",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-16T05:26:08.416Z",
+      "episodes": [
+        "2026-12-01-book72-gusui"
+      ]
     },
     "419d45e52667817c8c7ceb0b6751c703": {
       "num": 73,
