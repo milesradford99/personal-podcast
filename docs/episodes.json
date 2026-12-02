@@ -1102,5 +1102,49 @@
       }
     ],
     "published_at": "2026-12-02T05:28:29+00:00"
+  },
+  {
+    "id": "2026-12-01-book90-what-computers-cant-do",
+    "seq": 22,
+    "title": "100本书｜90《计算机不能做什么》：五十年后，大模型绕过德雷福斯的刀了吗？",
+    "description": "",
+    "format": "",
+    "sources": [],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book90-what-computers-cant-do/2026-12-01-book90-what-computers-cant-do.mp3",
+    "bytes": 4784664,
+    "duration": 597.2,
+    "chapters": [
+      {
+        "title": "像想登月的人爬上了一棵树",
+        "startTime": 0.0,
+        "endTime": 95.77
+      },
+      {
+        "title": "拆穿符号主义的执念与常识死胡同",
+        "startTime": 95.77,
+        "endTime": 235.24
+      },
+      {
+        "title": "人类智能靠什么：身体、处境与关切",
+        "startTime": 235.24,
+        "endTime": 309.29
+      },
+      {
+        "title": "技能五阶段：专家根本不按规则办事",
+        "startTime": 309.29,
+        "endTime": 409.08
+      },
+      {
+        "title": "五十年后的复盘：大模型绕过他了吗？",
+        "startTime": 409.08,
+        "endTime": 524.81
+      },
+      {
+        "title": "阅读准备与局限",
+        "startTime": 524.81,
+        "endTime": 597.21
+      }
+    ],
+    "published_at": "2026-12-02T05:36:34+00:00"
   }
 ]

@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 05:28:29 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 05:36:34 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -310,6 +310,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book72-gusui.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜90《计算机不能做什么》：五十年后，大模型绕过德雷福斯的刀了吗？</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book90-what-computers-cant-do</link>
+<description></description>
+<content:encoded><![CDATA[<p>章节</p><ul><li>00:00:00 像想登月的人爬上了一棵树</li><li>00:01:35 拆穿符号主义的执念与常识死胡同</li><li>00:03:55 人类智能靠什么：身体、处境与关切</li><li>00:05:09 技能五阶段：专家根本不按规则办事</li><li>00:06:49 五十年后的复盘：大模型绕过他了吗？</li><li>00:08:44 阅读准备与局限</li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book90-what-computers-cant-do</guid>
+<pubDate>Wed, 02 Dec 2026 05:36:34 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book90-what-computers-cant-do/2026-12-01-book90-what-computers-cant-do.mp3" length="4784664" type="audio/mpeg"/>
+<itunes:duration>00:09:57</itunes:duration>
+<itunes:episode>22</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book90-what-computers-cant-do.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
