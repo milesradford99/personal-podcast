@@ -10,7 +10,7 @@
     "模块七 人机边界与价值锚点（12本）"
   ],
   "rotation": {
-    "last_module_index": 5
+    "last_module_index": 6
   },
   "pages": {
     "418d45e5266780a8bf98dc6a15ab0c73": {
@@ -784,8 +784,10 @@
       "title": "90 计算机不能做什么：人工智能的极限",
       "module": "模块七 人机边界与价值锚点（12本）",
       "url": "https://app.notion.com/p/419d45e5266781acaed1dff88a324d86",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-24T08:47:25.875Z",
+      "episodes": [
+        "2026-12-01-book90-what-computers-cant-do"
+      ]
     },
     "419d45e52667819bbfd4c9c4eafb610c": {
       "num": 91,
