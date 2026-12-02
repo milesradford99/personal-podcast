@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 05:06:59 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 05:14:10 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -268,6 +268,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book29-hanfeizi.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜45《私人生活的变革》：五十年里，中国家庭的重心是怎么移位的</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book45-private-life</link>
+<description></description>
+<content:encoded><![CDATA[<p>章节</p><ul><li>00:00:00 家里那些吵不完的账，根都在这儿</li><li>00:01:17 从大炕到独立卧室：家庭轴心的九十度转弯</li><li>00:02:48 彩礼、早分家、少生与孝道的滑坡</li><li>00:04:37 国家与市场：把个人解放了两次</li><li>00:05:46 “无公德的个人”与今天的“新家庭主义”</li><li>00:07:10 带着保留读：局限、读法与回望</li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book45-private-life</guid>
+<pubDate>Wed, 02 Dec 2026 05:14:10 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book45-private-life/2026-12-01-book45-private-life.mp3" length="4065088" type="audio/mpeg"/>
+<itunes:duration>00:08:27</itunes:duration>
+<itunes:episode>19</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book45-private-life.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

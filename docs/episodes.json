@@ -970,5 +970,49 @@
       }
     ],
     "published_at": "2026-12-02T05:06:59+00:00"
+  },
+  {
+    "id": "2026-12-01-book45-private-life",
+    "seq": 19,
+    "title": "100本书｜45《私人生活的变革》：五十年里，中国家庭的重心是怎么移位的",
+    "description": "",
+    "format": "",
+    "sources": [],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book45-private-life/2026-12-01-book45-private-life.mp3",
+    "bytes": 4065088,
+    "duration": 507.3,
+    "chapters": [
+      {
+        "title": "家里那些吵不完的账，根都在这儿",
+        "startTime": 0.0,
+        "endTime": 77.76
+      },
+      {
+        "title": "从大炕到独立卧室：家庭轴心的九十度转弯",
+        "startTime": 77.76,
+        "endTime": 168.83
+      },
+      {
+        "title": "彩礼、早分家、少生与孝道的滑坡",
+        "startTime": 168.83,
+        "endTime": 277.81
+      },
+      {
+        "title": "国家与市场：把个人解放了两次",
+        "startTime": 277.81,
+        "endTime": 346.56
+      },
+      {
+        "title": "“无公德的个人”与今天的“新家庭主义”",
+        "startTime": 346.56,
+        "endTime": 430.96
+      },
+      {
+        "title": "带着保留读：局限、读法与回望",
+        "startTime": 430.96,
+        "endTime": 507.33
+      }
+    ],
+    "published_at": "2026-12-02T05:14:10+00:00"
   }
 ]
