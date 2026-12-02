@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 01:23:56 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 02:29:22 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -133,11 +133,11 @@
 <title>100本书｜01《逻辑学导论》：把“说得通”和“推得出”彻底分开</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book01-intro-logic</link>
 <description>一百本书系列第一期，精读欧文·科匹等著《逻辑学导论》。从前提全假却完全有效的论证切入，拆解语词分歧、四大类非形式谬误、三段论与条件推理的常见陷阱，以及密尔五法和科学假说的评估尺子。</description>
-<content:encoded><![CDATA[<p>一百本书系列第一期，精读欧文·科匹等著《逻辑学导论》。从前提全假却完全有效的论证切入，拆解语词分歧、四大类非形式谬误、三段论与条件推理的常见陷阱，以及密尔五法和科学假说的评估尺子。</p><p>章节</p><ul><li>00:00:00 开场：前提全假，为什么推理依然有效</li><li>00:03:30 先别急着吵架：语词分歧与定义陷阱</li><li>00:05:51 日常论证的照妖镜：四大类非形式谬误</li><li>00:09:39 古典三段论：为什么猫狗都是哺乳动物推不出猫是狗</li><li>00:12:10 现代符号逻辑：真值表、条件推理与关系难题</li><li>00:14:36 走出纯演绎：类比、密尔五法与海王星</li><li>00:17:28 收尾：本书的边界，以及为什么必须亲手做题</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/418d45e5266780a8bf98dc6a15ab0c73">01 逻辑学导论</a></li></ul>]]></content:encoded>
+<content:encoded><![CDATA[<p>一百本书系列第一期，精读欧文·科匹等著《逻辑学导论》。从前提全假却完全有效的论证切入，拆解语词分歧、四大类非形式谬误、三段论与条件推理的常见陷阱，以及密尔五法和科学假说的评估尺子。</p><p>章节</p><ul><li>00:00:00 开场：前提全假，为什么推理依然有效</li><li>00:03:20 先别急着吵架：语词分歧与定义陷阱</li><li>00:05:31 日常论证的照妖镜：四大类非形式谬误</li><li>00:09:11 古典三段论：为什么猫狗都是哺乳动物推不出猫是狗</li><li>00:11:35 现代符号逻辑：真值表、条件推理与关系难题</li><li>00:13:54 走出纯演绎：类比、密尔五法与海王星</li><li>00:16:34 收尾：本书的边界，以及为什么必须亲手做题</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/418d45e5266780a8bf98dc6a15ab0c73">01 逻辑学导论</a></li></ul>]]></content:encoded>
 <guid isPermaLink="false">2026-12-01-book01-intro-logic</guid>
-<pubDate>Wed, 02 Dec 2026 01:23:56 +0000</pubDate>
-<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book01-intro-logic/2026-12-01-book01-intro-logic.mp3" length="9411875" type="audio/mpeg"/>
-<itunes:duration>00:19:35</itunes:duration>
+<pubDate>Wed, 02 Dec 2026 02:29:22 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book01-intro-logic/2026-12-01-book01-intro-logic.mp3" length="8946012" type="audio/mpeg"/>
+<itunes:duration>00:18:36</itunes:duration>
 <itunes:episode>9</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
