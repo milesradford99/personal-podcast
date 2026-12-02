@@ -26,6 +26,7 @@
   "engine": "qwen",
   "qwen": {
     "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+    "mlx_model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
     "note": "音色用 VoiceDesign 设计一次，把那段试听存成 voices/*.wav；之后每集都用 Base 模型克隆它，保证每句、每集音色一致。",
     "voices": {
       "A": {

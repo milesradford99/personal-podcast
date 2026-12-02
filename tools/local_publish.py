@@ -9,6 +9,7 @@
   python tools/local_publish.py --only <id>        # 只做这一集（已发布的也行，用来重做）
   python tools/local_publish.py --no-upload        # 只在 build/<id>.mp3 生成成品试听，不上传、不提交
   python tools/local_publish.py --no-push          # 上传并写 audio.json，但不 git 提交推送
+  python tools/local_publish.py --engine mlx       # Apple 芯片用 MLX 本地配音（mlx-audio）
   python tools/local_publish.py --engine edge      # 不用 GPU，改用 edge-tts（音色和 Qwen 不同）
   python tools/local_publish.py --engine dummy --no-upload   # 不下载模型，用静音跑通流程
 
@@ -73,15 +74,7 @@ def pick_device(device, dtype):
     return device, getattr(torch, dtype)
 
 
-def synth_qwen(eps, model_id, device, dtype):
-    """逐句合成到 build/qwen/out/<id>/t0000.wav …，和 Kaggle 取回的格式相同，render.py 直接拼接。
-    每句旁边存一份文本，再跑时文本没变的句子直接跳过（中断后可以续跑）。"""
-    os.environ.setdefault("PYTORCH_ENABLE_MPS_FALLBACK", "1")
-    import soundfile as sf
-    import torch
-    from qwen_tts import Qwen3TTSModel
-
-    device, dt = pick_device(device, dtype)
+def collect_qwen_jobs(eps):
     jobs = []
     for ep in eps:
         out = render.QWEN_DIR / ep["id"]
@@ -97,6 +90,74 @@ def synth_qwen(eps, model_id, device, dtype):
         for p in out.glob("t*.*"):
             if int(p.stem[1:]) >= n:
                 p.unlink()
+    return jobs
+
+
+def synth_mlx(eps, model_id):
+    """Apple 芯片用 MLX（mlx-audio）逐句合成到 build/qwen/out/<id>/t0000.wav …，支持断点续跑。"""
+    import wave
+    import numpy as np
+    import mlx.core as mx
+    from mlx_audio.tts.utils import load_model
+    from mlx_audio.utils import load_audio
+
+    jobs = collect_qwen_jobs(eps)
+    if not jobs:
+        print("所有句子都已合成过，跳过 MLX。")
+        return
+
+    t0 = time.time()
+    print(f"加载 {model_id}（MLX）…", flush=True)
+    model = load_model(model_id)
+    sr = model.sample_rate
+    refs = {
+        k: (load_audio(str(ROOT / v["ref_audio"]), sample_rate=sr), v["ref_text"])
+        for k, v in QW["voices"].items()
+    }
+    print(f"加载用时 {time.time() - t0:.0f} 秒，共 {len(jobs)} 句要合成", flush=True)
+
+    t1, audio_s = time.time(), 0.0
+    for n, (wav, txt, voice, text) in enumerate(jobs):
+        mx.random.seed(1234 + n)
+        cap = min(2048, len(text) * 6 + 60)
+        ref_audio, ref_text = refs[voice]
+        chunks = []
+        for r in model.generate(
+            text=text,
+            lang_code="chinese",
+            ref_audio=ref_audio,
+            ref_text=ref_text,
+            max_tokens=cap,
+            split_pattern="",
+        ):
+            chunks.append(np.array(r.audio, dtype=np.float32))
+        audio = np.concatenate(chunks) if chunks else np.zeros(1, dtype=np.float32)
+        pcm = np.clip(audio, -1.0, 1.0)
+        pcm16 = (pcm * 32767.0).astype(np.int16)
+        with wave.open(str(wav), "wb") as wf:
+            wf.setnchannels(1)
+            wf.setsampwidth(2)
+            wf.setframerate(sr)
+            wf.writeframes(pcm16.tobytes())
+        txt.write_text(voice + "|" + text, encoding="utf-8")
+        audio_s += len(pcm16) / sr
+        if n % 10 == 0 or n == len(jobs) - 1:
+            spent = time.time() - t1
+            print(f"  {n + 1}/{len(jobs)} 句，音频 {audio_s:.0f} 秒，用时 {spent:.0f} 秒"
+                  f"（{spent / max(audio_s, 1):.1f} 倍于音频）", flush=True)
+        mx.clear_cache()
+
+
+def synth_qwen(eps, model_id, device, dtype):
+    """逐句合成到 build/qwen/out/<id>/t0000.wav …，和 Kaggle 取回的格式相同，render.py 直接拼接。
+    每句旁边存一份文本，再跑时文本没变的句子直接跳过（中断后可以续跑）。"""
+    os.environ.setdefault("PYTORCH_ENABLE_MPS_FALLBACK", "1")
+    import soundfile as sf
+    import torch
+    from qwen_tts import Qwen3TTSModel
+
+    device, dt = pick_device(device, dtype)
+    jobs = collect_qwen_jobs(eps)
     if not jobs:
         print("所有句子都已合成过，跳过 Qwen。")
         return
@@ -150,9 +211,9 @@ def commit_and_push(eps):
 def main():
     ap = argparse.ArgumentParser(description="本地配音并发布")
     ap.add_argument("--only", help="只做这一集")
-    ap.add_argument("--engine", choices=["qwen", "edge", "dummy"], default=None,
+    ap.add_argument("--engine", choices=["qwen", "mlx", "edge", "dummy"], default=None,
                     help="默认看 podcast.json 的 engine")
-    ap.add_argument("--model", default=None, help="Qwen 模型，默认 podcast.json 的 qwen.model")
+    ap.add_argument("--model", default=None, help="Qwen/MLX 模型，默认看 podcast.json")
     ap.add_argument("--device", default=None, help="cuda:0 / mps / cpu，默认自动")
     ap.add_argument("--dtype", default=None, choices=["bfloat16", "float16", "float32"])
     ap.add_argument("--no-upload", action="store_true", help="只生成 build/<id>.mp3，不上传、不提交")
@@ -169,9 +230,14 @@ def main():
         for w in render.lint(ep):
             print(f"  提醒 {ep['id']}：{w}")
 
+    model_used = None
     if engine == "qwen":
-        synth_qwen(eps, args.model or QW["model"], args.device, args.dtype)
-    backend = {"qwen": "files", "edge": "edge", "dummy": "dummy"}[engine]
+        model_used = args.model or QW["model"]
+        synth_qwen(eps, model_used, args.device, args.dtype)
+    elif engine == "mlx":
+        model_used = args.model or QW.get("mlx_model", "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit")
+        synth_mlx(eps, model_used)
+    backend = {"qwen": "files", "mlx": "files", "edge": "edge", "dummy": "dummy"}[engine]
 
     for ep in eps:
         print(f"拼接 {ep['id']} …", flush=True)
@@ -181,7 +247,7 @@ def main():
             continue
         url = render.publish_release(ep, mp3)
         audio = {"url": url, "bytes": mp3.stat().st_size, "duration": round(total, 1), "chapters": chapters,
-                 "engine": engine, "model": (args.model or QW.get("model")) if engine == "qwen" else None,
+                 "engine": engine, "model": model_used,
                  "script_sha256": script_sha(ep["id"]),
                  "rendered_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         (render.EPISODES_DIR / ep["id"] / "audio.json").write_text(

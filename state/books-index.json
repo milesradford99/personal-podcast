@@ -1,0 +1,823 @@
+{
+  "root_url": "https://app.notion.com/p/418d45e526678020b0e0ce2d0d1e504c",
+  "modules": [
+    "模块一 破妄与祛魅（14本）",
+    "模块二 系统、博弈与全球结构（13本）",
+    "模块三 中国土壤：历史周期与制度肌理（16本）",
+    "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+    "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+    "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+    "模块七 人机边界与价值锚点（12本）"
+  ],
+  "rotation": {
+    "last_module_index": 0
+  },
+  "pages": {
+    "418d45e5266780a8bf98dc6a15ab0c73": {
+      "num": 1,
+      "title": "01 逻辑学导论",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/418d45e5266780a8bf98dc6a15ab0c73",
+      "last_edited": "2026-11-24T12:56:45Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book01-intro-logic",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-24T12:56:45Z"
+        }
+      ]
+    },
+    "418d45e52667815eaa3df9a6f11b03cd": {
+      "num": 2,
+      "title": "02 怎样解题",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/418d45e52667815eaa3df9a6f11b03cd",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781979e31d0238a17a609": {
+      "num": 3,
+      "title": "03 统计学",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e5266781979e31d0238a17a609",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667813da331f40b20e014d1": {
+      "num": 4,
+      "title": "04 概率论沉思录",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e52667813da331f40b20e014d1",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678184ba1ce7dc47ace249": {
+      "num": 5,
+      "title": "05 不确定状况下的判断：启发式和偏差",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e526678184ba1ce7dc47ace249",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678129b9ceecb9bfa9d2f9": {
+      "num": 6,
+      "title": "06 为什么：关于因果关系的新科学",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e526678129b9ceecb9bfa9d2f9",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667815ba3d7c998c64bb2e8": {
+      "num": 7,
+      "title": "07 新工具",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e52667815ba3d7c998c64bb2e8",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781618322dc494fc85357": {
+      "num": 8,
+      "title": "08 人类理解研究",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e5266781618322dc494fc85357",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781deafa6cbde187cc6df": {
+      "num": 9,
+      "title": "09 猜想与反驳：科学知识的增长",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e5266781deafa6cbde187cc6df",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781e2af3dedde4a5d8092": {
+      "num": 10,
+      "title": "10 科学革命的结构",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e5266781e2af3dedde4a5d8092",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667810c9cc0f6d0aa7a8af5": {
+      "num": 11,
+      "title": "11 公众舆论",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e52667810c9cc0f6d0aa7a8af5",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781d28344d8c8f5246b79": {
+      "num": 12,
+      "title": "12 社会学的想象力",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e5266781d28344d8c8f5246b79",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781a7b30bccb8aca4abed": {
+      "num": 13,
+      "title": "13 超预测",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e5266781a7b30bccb8aca4abed",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781a5af54d14534e85874": {
+      "num": 14,
+      "title": "14 坟·华盖集·而已集",
+      "module": "模块一 破妄与祛魅（14本）",
+      "url": "https://app.notion.com/p/419d45e5266781a5af54d14534e85874",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678181a473c4c2b879b70a": {
+      "num": 15,
+      "title": "15 芯片战争：世界最关键技术的争夺战",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e526678181a473c4c2b879b70a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667814bbc7bde8d2db74a0f": {
+      "num": 16,
+      "title": "16 冲突的战略",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e52667814bbc7bde8d2db74a0f",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781e38092d934356a2033": {
+      "num": 17,
+      "title": "17 合作的进化",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e5266781e38092d934356a2033",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667818daf2cc5fe40132ae5": {
+      "num": 18,
+      "title": "18 集体行动的逻辑",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e52667818daf2cc5fe40132ae5",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678142865ddc857c3c6e2a": {
+      "num": 19,
+      "title": "19 个人主义与经济秩序",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e526678142865ddc857c3c6e2a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667810d978df39bb74bc043": {
+      "num": 20,
+      "title": "20 企业、市场与法律",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e52667810d978df39bb74bc043",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667813f94e2ed6f63583cab": {
+      "num": 21,
+      "title": "21 制度、制度变迁与经济绩效",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e52667813f94e2ed6f63583cab",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667819e9e4ecdacd73497c1": {
+      "num": 22,
+      "title": "22 国家的视角",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e52667819e9e4ecdacd73497c1",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781de979cfcacacdcfd86": {
+      "num": 23,
+      "title": "23 退出、呼吁与忠诚",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e5266781de979cfcacacdcfd86",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678127bd3ae85b87355b99": {
+      "num": 24,
+      "title": "24 大转型：我们时代的政治与经济起源",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e526678127bd3ae85b87355b99",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667814fbd83c2319493ba8c": {
+      "num": 25,
+      "title": "25 崩盘：全球金融危机如何重塑世界",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e52667814fbd83c2319493ba8c",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678187bf1ce2214db916dd": {
+      "num": 26,
+      "title": "26 伯罗奔尼撒战争史",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e526678187bf1ce2214db916dd",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678189aceef7b3a3b43be2": {
+      "num": 27,
+      "title": "27 漫长的20世纪：金钱、权力与我们社会的根源",
+      "module": "模块二 系统、博弈与全球结构（13本）",
+      "url": "https://app.notion.com/p/419d45e526678189aceef7b3a3b43be2",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667815590e9dd9cde7a57eb": {
+      "num": 28,
+      "title": "28 资治通鉴",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e52667815590e9dd9cde7a57eb",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678195876cea80e9ec47ba": {
+      "num": 29,
+      "title": "29 韩非子",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e526678195876cea80e9ec47ba",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678105bb0dcbb5c4cf3984": {
+      "num": 30,
+      "title": "30 中国历代政治得失",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e526678105bb0dcbb5c4cf3984",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781a897a2f848af3b3ad8": {
+      "num": 31,
+      "title": "31 十六世纪明代中国之财政与税收",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e5266781a897a2f848af3b3ad8",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781a1b8a5f612a55fbd14": {
+      "num": 32,
+      "title": "32 叫魂：1768年中国妖术大恐慌",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e5266781a1b8a5f612a55fbd14",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667810e8015da8d9cf495d1": {
+      "num": 33,
+      "title": "33 清代地方政府",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e52667810e8015da8d9cf495d1",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781b2a0d0eb338c3d353c": {
+      "num": 34,
+      "title": "34 中国官僚政治研究",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e5266781b2a0d0eb338c3d353c",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781fcbd50cd0de72ed529": {
+      "num": 35,
+      "title": "35 兴盛与危机：论中国社会超稳定结构",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e5266781fcbd50cd0de72ed529",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667810298b0cbe32bdbcd66": {
+      "num": 36,
+      "title": "36 乡土中国 生育制度 乡土重建",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e52667810298b0cbe32bdbcd66",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667810f864bf82fd8e8c8c6": {
+      "num": 37,
+      "title": "37 文化、权力与国家：1900—1942年的华北农村",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e52667810f864bf82fd8e8c8c6",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678122934bfc8c46ea48a0": {
+      "num": 38,
+      "title": "38 士与中国文化",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e526678122934bfc8c46ea48a0",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781b7b131fbe21f663ee2": {
+      "num": 39,
+      "title": "39 以利为利：财政关系与地方政府行为",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e5266781b7b131fbe21f663ee2",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781698a48e6eee3642faf": {
+      "num": 40,
+      "title": "40 中国国家治理的制度逻辑：一个组织学研究",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e5266781698a48e6eee3642faf",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667811ab1b8ff7a05b24059": {
+      "num": 41,
+      "title": "41 转型中的地方政府：官员激励与治理",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e52667811ab1b8ff7a05b24059",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678199939ee6e9349f999d": {
+      "num": 42,
+      "title": "42 置身事内：中国政府与经济发展",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e526678199939ee6e9349f999d",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678168846ee79f79ab976c": {
+      "num": 43,
+      "title": "43 人地之间：中国增长模式下的城乡土地改革",
+      "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
+      "url": "https://app.notion.com/p/419d45e526678168846ee79f79ab976c",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667815e8242ce111838d2ad": {
+      "num": 44,
+      "title": "44 黄河边的中国：一个学者对乡村社会的观察与思考",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e52667815e8242ce111838d2ad",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781a59e93cb9f104523e7": {
+      "num": 45,
+      "title": "45 私人生活的变革：一个中国村庄里的爱情、家庭与亲密关系（1949—1999）",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781a59e93cb9f104523e7",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781178378dda19a8d7d99": {
+      "num": 46,
+      "title": "46 跨越边界的社区：北京“浙江村”的生活史",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781178378dda19a8d7d99",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678141ae55f2130e611cf6": {
+      "num": 47,
+      "title": "47 新乡土中国",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e526678141ae55f2130e611cf6",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667816c93f8ef4147b4a642": {
+      "num": 48,
+      "title": "48 中国女工：新兴打工者主体的形成",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e52667816c93f8ef4147b4a642",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781f9a06dc14e02381a06": {
+      "num": 49,
+      "title": "49 中国在梁庄",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781f9a06dc14e02381a06",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781958408c0ab5caeb0a7": {
+      "num": 50,
+      "title": "50 断裂：20世纪90年代以来的中国社会",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781958408c0ab5caeb0a7",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678195bfffe8e2aa09d3e6": {
+      "num": 51,
+      "title": "51 吾国教育病理",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e526678195bfffe8e2aa09d3e6",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678105a5d6f2fbcff5581b": {
+      "num": 52,
+      "title": "52 县中的孩子：中国县域教育生态",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e526678105a5d6f2fbcff5581b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667815caa67c15e1a9ede8b": {
+      "num": 53,
+      "title": "53 过渡劳动：平台经济下的外卖骑手",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e52667815caa67c15e1a9ede8b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781f3a8ebe31c1c46f0fa": {
+      "num": 54,
+      "title": "54 青苔不会消失",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781f3a8ebe31c1c46f0fa",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781f3b761cd6b6c53bbeb": {
+      "num": 55,
+      "title": "55 秋园",
+      "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781f3b761cd6b6c53bbeb",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667817dbcd7fa2aeb25cf17": {
+      "num": 56,
+      "title": "56 论语新解",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e52667817dbcd7fa2aeb25cf17",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678148ad66d77b2802a27d": {
+      "num": 57,
+      "title": "57 庄子今注今译",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e526678148ad66d77b2802a27d",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667812fbcd6f0c16abe2e25": {
+      "num": 58,
+      "title": "58 传习录注疏",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e52667812fbcd6f0c16abe2e25",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678164aa9ef7b79a6026d1": {
+      "num": 59,
+      "title": "59 爱比克泰德论说集",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e526678164aa9ef7b79a6026d1",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781a5b42efa7690721933": {
+      "num": 60,
+      "title": "60 逃避自由",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e5266781a5b42efa7690721933",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781249450d18ed5ac7d55": {
+      "num": 61,
+      "title": "61 神经症与人的成长",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e5266781249450d18ed5ac7d55",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781268014e3eab16812e6": {
+      "num": 62,
+      "title": "62 存在主义心理治疗",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e5266781268014e3eab16812e6",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781aa8bfbe1abcb9958be": {
+      "num": 63,
+      "title": "63 浪漫的谎言与小说的真实",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e5266781aa8bfbe1abcb9958be",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781ab9c3bc1a106894a89": {
+      "num": 64,
+      "title": "64 日常生活中的自我呈现",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e5266781ab9c3bc1a106894a89",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667815bbf24e342df816caf": {
+      "num": 65,
+      "title": "65 艾希曼在耶路撒冷：一份关于平庸的恶的报告",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e52667815bbf24e342df816caf",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678119afd0f68b06ce20ef": {
+      "num": 66,
+      "title": "66 被淹没与被拯救的",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e526678119afd0f68b06ce20ef",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667819a9de2d41c062e7c36": {
+      "num": 67,
+      "title": "67 地下室手记",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e52667819a9de2d41c062e7c36",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667818998e1d48f1319532e": {
+      "num": 68,
+      "title": "68 西西弗神话",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e52667818998e1d48f1319532e",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781be9212fe5ae0dcf4bd": {
+      "num": 69,
+      "title": "69 随想录",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e5266781be9212fe5ae0dcf4bd",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667810ebca2e9093798210f": {
+      "num": 70,
+      "title": "70 干校六记",
+      "module": "模块五 人格底盘：创伤、欲望、从众与自我整合（15本）",
+      "url": "https://app.notion.com/p/419d45e52667810ebca2e9093798210f",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678169a989e3bf8f894042": {
+      "num": 71,
+      "title": "71 杜甫诗选注",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e526678169a989e3bf8f894042",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667818a9e88c4377f3ce2a6": {
+      "num": 72,
+      "title": "72 顾随诗词讲记",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e52667818a9e88c4377f3ce2a6",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667817c8c7ceb0b6751c703": {
+      "num": 73,
+      "title": "73 红楼梦",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e52667817c8c7ceb0b6751c703",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781888b39f9cce6fce590": {
+      "num": 74,
+      "title": "74 野草",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e5266781888b39f9cce6fce590",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667811a9c08f796b6acaa7b": {
+      "num": 75,
+      "title": "75 湘行散记（附湘行书简）",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e52667811a9c08f796b6acaa7b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678160a157d5bb1ce61b6d": {
+      "num": 76,
+      "title": "76 传奇",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e526678160a157d5bb1ce61b6d",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781f4aee9eef5b3448bff": {
+      "num": 77,
+      "title": "77 棋王 树王 孩子王",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e5266781f4aee9eef5b3448bff",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781bda274e4c7b3950bfd": {
+      "num": 78,
+      "title": "78 繁花",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e5266781bda274e4c7b3950bfd",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781c596c3e6bd4ce5a895": {
+      "num": 79,
+      "title": "79 追忆似水年华",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e5266781c596c3e6bd4ce5a895",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781bd896cd27c4db2f869": {
+      "num": 80,
+      "title": "80 战争与和平",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e5266781bd896cd27c4db2f869",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667816da2c0c1cc3c894576": {
+      "num": 81,
+      "title": "81 城堡",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e52667816da2c0c1cc3c894576",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781edb8eac0df406410f8": {
+      "num": 82,
+      "title": "82 小径分岔的花园",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e5266781edb8eac0df406410f8",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781e48c6fcab3e3ede6f5": {
+      "num": 83,
+      "title": "83 杜伊诺哀歌",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e5266781e48c6fcab3e3ede6f5",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781f68291e0608fbd9183": {
+      "num": 84,
+      "title": "84 艺术与错觉：图画再现的心理学研究",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e5266781f68291e0608fbd9183",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781ac982df5bc853a40dc": {
+      "num": 85,
+      "title": "85 美学散步",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e5266781ac982df5bc853a40dc",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781428b2ac14e1e5a227a": {
+      "num": 86,
+      "title": "86 雕刻时光",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e5266781428b2ac14e1e5a227a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667817ab307e93424e6dc93": {
+      "num": 87,
+      "title": "87 陶庵梦忆 西湖梦寻",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e52667817ab307e93424e6dc93",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667819891ede17c4cab9622": {
+      "num": 88,
+      "title": "88 古典风格：海顿、莫扎特、贝多芬",
+      "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
+      "url": "https://app.notion.com/p/419d45e52667819891ede17c4cab9622",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781cfbb0cf8c43d6dda3b": {
+      "num": 89,
+      "title": "89 哥德尔、艾舍尔、巴赫：集异璧之大成",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781cfbb0cf8c43d6dda3b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781acaed1dff88a324d86": {
+      "num": 90,
+      "title": "90 计算机不能做什么：人工智能的极限",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781acaed1dff88a324d86",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667819bbfd4c9c4eafb610c": {
+      "num": 91,
+      "title": "91 哲学研究",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e52667819bbfd4c9c4eafb610c",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678133b787e88370885fad": {
+      "num": 92,
+      "title": "92 个人知识：迈向后批判哲学",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e526678133b787e88370885fad",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667810f9373f0689a71603e": {
+      "num": 93,
+      "title": "93 演讲与论文集（重点读技术的追问）",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e52667810f9373f0689a71603e",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781d5987dc44fbc163310": {
+      "num": 94,
+      "title": "94 理解媒介：论人的延伸",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781d5987dc44fbc163310",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781b581bff5a287c5a52c": {
+      "num": 95,
+      "title": "95 道德形而上学奠基",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781b581bff5a287c5a52c",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781c4896fe4ea61a7947f": {
+      "num": 96,
+      "title": "96 人的境况",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781c4896fe4ea61a7947f",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781f9bb88f0a290781a87": {
+      "num": 97,
+      "title": "97 卡拉马佐夫兄弟",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781f9bb88f0a290781a87",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781529130ca94c0e09f01": {
+      "num": 98,
+      "title": "98 摩托车修理店的未来工作哲学",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781529130ca94c0e09f01",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781dc86d1e8e0a8d482dc": {
+      "num": 99,
+      "title": "99 何为良好生活：行之于途而应于心",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781dc86d1e8e0a8d482dc",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781c69165ca27be085fa9": {
+      "num": 100,
+      "title": "100 呼吸",
+      "module": "模块七 人机边界与价值锚点（12本）",
+      "url": "https://app.notion.com/p/419d45e5266781c69165ca27be085fa9",
+      "last_edited": null,
+      "episodes": []
+    }
+  }
+}
