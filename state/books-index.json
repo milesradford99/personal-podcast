@@ -10,7 +10,7 @@
     "模块七 人机边界与价值锚点（12本）"
   ],
   "rotation": {
-    "last_module_index": 2
+    "last_module_index": 3
   },
   "pages": {
     "418d45e5266780a8bf98dc6a15ab0c73": {
@@ -380,8 +380,14 @@
       "title": "44 黄河边的中国：一个学者对乡村社会的观察与思考",
       "module": "模块四 当代中国现场：基层、城乡与个体命运（12本）",
       "url": "https://app.notion.com/p/419d45e52667815e8242ce111838d2ad",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-16T00:57:32Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book44-yellow-river",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-16T00:57:32Z"
+        }
+      ]
     },
     "419d45e5266781a59e93cb9f104523e7": {
       "num": 45,
