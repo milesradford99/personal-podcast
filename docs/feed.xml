@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 03:35:47 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 03:46:12 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -170,6 +170,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book28-zizhi-tongjian.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜44《黄河边的中国》：一个数字是怎么算出来的</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book44-yellow-river</link>
+<description>一九九六年，上海学者曹锦清靠亲友关系走进河南农村，一路走一路问，写下几十万字日记。从拆开一户农家的真实收支、追问虚高的统计数字，到“吃饭财政”“善分不善合”和知识分子在现场的自我修正，看一套不被表面数字糊弄的笨功夫。</description>
+<content:encoded><![CDATA[<p>一九九六年，上海学者曹锦清靠亲友关系走进河南农村，一路走一路问，写下几十万字日记。从拆开一户农家的真实收支、追问虚高的统计数字，到“吃饭财政”“善分不善合”和知识分子在现场的自我修正，看一套不被表面数字糊弄的笨功夫。</p><p>章节</p><ul><li>00:00:00 开场：别问总数，拆开一笔笔算</li><li>00:01:32 怎么进入现场：熟人社会里，没有关系只能看样板</li><li>00:03:17 数字出官，官出数字：一笔账怎么一层层变虚</li><li>00:04:32 卡在中间的现场：农民负担、吃饭财政与干群两分</li><li>00:06:40 善分不善合，以及把困惑留在纸面上的日记</li><li>00:09:11 后来怎样了，以及带着局限读现场</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e52667815e8242ce111838d2ad">44 黄河边的中国：一个学者对乡村社会的观察与思考</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book44-yellow-river</guid>
+<pubDate>Wed, 02 Dec 2026 03:46:12 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book44-yellow-river/2026-12-01-book44-yellow-river.mp3" length="5495125" type="audio/mpeg"/>
+<itunes:duration>00:11:25</itunes:duration>
+<itunes:episode>12</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book44-yellow-river.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
