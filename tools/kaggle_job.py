@@ -8,13 +8,15 @@ import argparse, base64, json, os, subprocess, sys, tarfile, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render
+import voice_check
 
 ROOT = render.ROOT
 QW = render.CONFIG["qwen"]
 
 
 def turns_for(ep, voices):
-    return [{"text": line["text"], "voice": line["speaker"] if line["speaker"] in voices else next(iter(voices))}
+    return [{"text": line["text"], "voice": line["speaker"] if line["speaker"] in voices else next(iter(voices)),
+             "lang": voice_check.pick_language(line["text"])}
             for _, line in render.merge_turns(ep)]
 
 
@@ -80,6 +82,8 @@ def main():
         return
     jobs = {"model": QW["model"], "refs": ref_payload(),
             "dtype": QW.get("dtype", "float32"), "batch": QW.get("batch", 8), "batch_chars": QW.get("batch_chars", 320),
+            "sampling": render.qwen_sampling(), "check": QW.get("voice_check", {}),
+            "voice_check_py": (Path(__file__).parent / "voice_check.py").read_text(encoding="utf-8"),
             "episodes": [{"id": ep["id"], "turns": turns_for(ep, v)[:args.max_turns]} for ep, v in eps]}
     user = kaggle_user()
     slug = f"{user}/podcast-qwen-tts"
@@ -118,6 +122,10 @@ def main():
     with tarfile.open(dl / "out.tar") as tf:
         tf.extractall(ROOT / "build" / "qwen")
     print((ROOT / "build" / "qwen" / "out" / "stats.txt").read_text(encoding="utf-8"))
+    qc = ROOT / "build" / "qwen" / "out" / "qc.json"
+    if qc.exists():
+        for q in json.loads(qc.read_text(encoding="utf-8")):
+            print(f"音色重合成 {q['id']} t{q['turn']:04d} {q['voice']} {q['tries']}{'' if q['ok'] else ' 仍不达标'}：{q['text']}")
     print("Kaggle GPU 额度：", kaggle("quota", check=False).strip(), flush=True)
 
 

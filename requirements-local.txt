@@ -5,3 +5,5 @@ qwen-tts
 soundfile
 mutagen
 edge-tts
+sherpa-onnx  # 合成后的音色检查（tools/voice_check.py），不装就加 --no-check
+numpy
