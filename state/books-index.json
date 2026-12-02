@@ -10,7 +10,7 @@
     "模块七 人机边界与价值锚点（12本）"
   ],
   "rotation": {
-    "last_module_index": 1
+    "last_module_index": 2
   },
   "pages": {
     "418d45e5266780a8bf98dc6a15ab0c73": {
@@ -246,8 +246,14 @@
       "title": "28 资治通鉴",
       "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
       "url": "https://app.notion.com/p/419d45e52667815590e9dd9cde7a57eb",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-16T00:45:47Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book28-zizhi-tongjian",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-16T00:45:47Z"
+        }
+      ]
     },
     "419d45e526678195876cea80e9ec47ba": {
       "num": 29,

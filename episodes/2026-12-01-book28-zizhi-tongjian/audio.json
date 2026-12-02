@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book28-zizhi-tongjian/2026-12-01-book28-zizhi-tongjian.mp3",
+  "bytes": 7101019,
+  "duration": 886.5,
+  "chapters": [
+    {
+      "title": "开场：第一件事为什么是三家分晋",
+      "startTime": 0.0,
+      "endTime": 150.99
+    },
+    {
+      "title": "总纲与臣光曰：规则、才德与信用",
+      "startTime": 150.99,
+      "endTime": 336.93
+    },
+    {
+      "title": "交接班与功臣：位置本身就是罪",
+      "startTime": 336.93,
+      "endTime": 488.66
+    },
+    {
+      "title": "纳谏的代价与好人改制的灾难",
+      "startTime": 488.66,
+      "endTime": 635.85
+    },
+    {
+      "title": "顶层的盲区，以及为什么 AI 摘要替代不了编年体",
+      "startTime": 635.85,
+      "endTime": 775.69
+    },
+    {
+      "title": "带着警觉读，以及留给自己的几个问题",
+      "startTime": 775.69,
+      "endTime": 886.46
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "b7ea6b8f677129af474fc06c7d0e228b99550b6dea65734b5be82310891d7c20",
+  "rendered_at": "2026-12-02T03:34:55+00:00"
+}
