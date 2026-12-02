@@ -10,7 +10,7 @@
     "模块七 人机边界与价值锚点（12本）"
   ],
   "rotation": {
-    "last_module_index": 0
+    "last_module_index": 1
   },
   "pages": {
     "418d45e5266780a8bf98dc6a15ab0c73": {
@@ -136,8 +136,14 @@
       "title": "15 芯片战争：世界最关键技术的争夺战",
       "module": "模块二 系统、博弈与全球结构（13本）",
       "url": "https://app.notion.com/p/419d45e526678181a473c4c2b879b70a",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-21T07:02:32Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book15-chip-war",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-21T07:02:32Z"
+        }
+      ]
     },
     "419d45e52667814bbc7bde8d2db74a0f": {
       "num": 16,

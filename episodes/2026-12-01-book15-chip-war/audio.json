@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book15-chip-war/2026-12-01-book15-chip-war.mp3",
+  "bytes": 8067777,
+  "duration": 1007.2,
+  "chapters": [
+    {
+      "title": "开场：汽车缺芯与“管到第三方”的悖论",
+      "startTime": 0.0,
+      "endTime": 90.6
+    },
+    {
+      "title": "一条谁也单干不了的链：从倒过来的显微镜到极紫外光刻",
+      "startTime": 90.6,
+      "endTime": 331.88
+    },
+    {
+      "title": "照抄为什么追不上，补贴为什么救不活：苏联与日本的两堂课",
+      "startTime": 331.88,
+      "endTime": 536.01
+    },
+    {
+      "title": "台积电改写规则：设计制造分家与英特尔掉队",
+      "startTime": 536.01,
+      "endTime": 677.35
+    },
+    {
+      "title": "卡点亮剑：中国的追赶、芯片之扼与台湾困境",
+      "startTime": 677.35,
+      "endTime": 863.32
+    },
+    {
+      "title": "收尾：带走三件随身工具，以及怎么读原书",
+      "startTime": 863.32,
+      "endTime": 1007.16
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "b1192a3a42900c3bbc9b5f057aaf39a540bab8241e2924379ce0bffe6bfe52a3",
+  "rendered_at": "2026-12-02T03:09:26+00:00"
+}
