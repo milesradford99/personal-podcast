@@ -6,17 +6,25 @@
   python tools/render.py --publish       # 渲染后上传到 GitHub Release，并更新 docs/
   python tools/render.py --tts dummy     # 不联网，用静音代替语音（测试管线用）
 
-依赖：ffmpeg、edge-tts、mutagen；--publish 还需要 gh CLI（GitHub Actions 里自带）。
+本地已配好音的集（episodes/<id>/audio.json，由 tools/local_publish.py 写入）不再合成，
+直接按其中的 Release 地址、时长和章节登记到 docs/。
+
+依赖：ffmpeg、edge-tts、mutagen；--publish 还需要 gh CLI（GitHub Actions 里自带），
+或者环境变量 GH_TOKEN / GITHUB_TOKEN（没有 gh 时直接调 GitHub API）。
 """
 import argparse
 import asyncio
 import email.utils
+import hashlib
 import json
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.error
+import urllib.parse
+import urllib.request
 import wave
 from datetime import datetime, timezone
 from pathlib import Path
@@ -215,16 +223,52 @@ def save_index(items):
 
 
 def publish_release(ep, mp3):
+    """把 MP3 传到 Release ep-<id>（已存在就覆盖同名附件），返回下载地址。"""
     tag = f"ep-{ep['id']}"
     repo = CONFIG["repo"]
-    exists = subprocess.run(["gh", "release", "view", tag, "--repo", repo],
-                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
-    if exists:
-        run(["gh", "release", "upload", tag, str(mp3), "--clobber", "--repo", repo])
+    if shutil.which("gh"):
+        exists = subprocess.run(["gh", "release", "view", tag, "--repo", repo],
+                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
+        if exists:
+            run(["gh", "release", "upload", tag, str(mp3), "--clobber", "--repo", repo])
+        else:
+            run(["gh", "release", "create", tag, str(mp3), "--repo", repo,
+                 "--title", ep["title"], "--notes", ep.get("description", "")])
     else:
-        run(["gh", "release", "create", tag, str(mp3), "--repo", repo,
-             "--title", ep["title"], "--notes", ep.get("description", "")])
+        _publish_release_api(repo, tag, ep, mp3)
     return f"https://github.com/{repo}/releases/download/{tag}/{mp3.name}"
+
+
+def _gh_api(method, url, token, data=None, content_type="application/json"):
+    if data is not None and content_type == "application/json":
+        data = json.dumps(data).encode("utf-8")
+    req = urllib.request.Request(url, data=data, method=method, headers={
+        "Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28", "Content-Type": content_type})
+    with urllib.request.urlopen(req, timeout=600) as r:
+        body = r.read()
+        return json.loads(body) if body else None
+
+
+def _publish_release_api(repo, tag, ep, mp3):
+    """没有 gh CLI 时用 GitHub REST API 上传（需要 GH_TOKEN 或 GITHUB_TOKEN，权限 Contents 读写）。"""
+    import os
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if not token:
+        sys.exit("上传 Release 需要 gh CLI，或者设置环境变量 GH_TOKEN（仓库 Contents 读写权限）")
+    api = f"https://api.github.com/repos/{repo}"
+    try:
+        rel = _gh_api("GET", f"{api}/releases/tags/{tag}", token)
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            raise
+        rel = _gh_api("POST", f"{api}/releases", token,
+                      {"tag_name": tag, "name": ep["title"], "body": ep.get("description", "")})
+    for a in rel.get("assets", []):
+        if a["name"] == mp3.name:
+            _gh_api("DELETE", f"{api}/releases/assets/{a['id']}", token)
+    upload = f"https://uploads.github.com/repos/{repo}/releases/{rel['id']}/assets?name={urllib.parse.quote(mp3.name)}"
+    _gh_api("POST", upload, token, mp3.read_bytes(), content_type="audio/mpeg")
 
 
 def _abs(url, site):
@@ -301,6 +345,39 @@ def build_feed(items):
     (DOCS / "feed.xml").write_text("\n".join(out) + "\n", encoding="utf-8")
 
 
+def prerendered(ep_id):
+    """本地模式写入的 episodes/<id>/audio.json：{url, bytes, duration, chapters, ...}"""
+    f = EPISODES_DIR / ep_id / "audio.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+
+
+def register(index, ep, url, size, total, chapters):
+    """写章节 JSON，把这一集登记（或更新）到 docs/episodes.json，返回新的列表。"""
+    (DOCS / "chapters").mkdir(parents=True, exist_ok=True)
+    (DOCS / "chapters" / f"{ep['id']}.json").write_text(
+        json.dumps({"version": "1.2.0", "chapters": chapters}, ensure_ascii=False, indent=2),
+        encoding="utf-8")
+    prev = next((it for it in index if it["id"] == ep["id"]), None)
+    index = [it for it in index if it["id"] != ep["id"]]
+    seq = ep.get("seq") or (prev or {}).get("seq") or (max([i["seq"] for i in index], default=0) + 1)
+    index.append({
+        "id": ep["id"],
+        "seq": seq,
+        "title": ep["title"],
+        "description": ep.get("description", ""),
+        "format": ep.get("format", ""),
+        "sources": ep.get("sources", []),
+        "url": url,
+        "bytes": size,
+        "duration": round(total, 1),
+        "chapters": chapters,
+        "published_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    })
+    index.sort(key=lambda x: x["seq"])
+    save_index(index)
+    return index
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--publish", action="store_true")
@@ -325,7 +402,9 @@ def main():
     if args.tts is None:
         args.tts = "files" if CONFIG.get("engine") == "qwen" else "edge"
     index = load_index()
-    done = {it["id"] for it in index}
+    # 本地重新配音过的集（audio.json 和已登记的音频对不上）也要重新登记
+    done = {it["id"] for it in index
+            if not (prerendered(it["id"]) and prerendered(it["id"])["bytes"] != it.get("bytes"))}
     todo = []
     for f in sorted(EPISODES_DIR.glob("*/episode.json")):
         ep = json.loads(f.read_text(encoding="utf-8"))
@@ -340,33 +419,22 @@ def main():
     if not todo:
         print("没有待渲染的集。")
     for ep in todo:
-        print(f"渲染 {ep['id']} …", flush=True)
-        for w in lint(ep):
-            print("  提醒：" + w)
-        mp3, total, chapters = asyncio.run(render_episode(ep, args.tts))
-        (DOCS / "chapters").mkdir(parents=True, exist_ok=True)
-        (DOCS / "chapters" / f"{ep['id']}.json").write_text(
-            json.dumps({"version": "1.2.0", "chapters": chapters}, ensure_ascii=False, indent=2),
-            encoding="utf-8")
-        url = publish_release(ep, mp3) if args.publish else mp3.name
-        prev = next((it for it in index if it["id"] == ep["id"]), None)
-        index = [it for it in index if it["id"] != ep["id"]]
-        seq = ep.get("seq") or (prev or {}).get("seq") or (max([i["seq"] for i in index], default=0) + 1)
-        index.append({
-            "id": ep["id"],
-            "seq": seq,
-            "title": ep["title"],
-            "description": ep.get("description", ""),
-            "format": ep.get("format", ""),
-            "sources": ep.get("sources", []),
-            "url": url,
-            "bytes": mp3.stat().st_size,
-            "duration": round(total, 1),
-            "chapters": chapters,
-            "published_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        })
-        index.sort(key=lambda x: x["seq"])
-        save_index(index)
+        pre = prerendered(ep["id"])
+        if pre:  # 本地已经配好音并上传了 Release，只登记，不合成
+            print(f"登记本地配好的 {ep['id']} …", flush=True)
+            url, size, total, chapters = pre["url"], pre["bytes"], pre["duration"], pre["chapters"]
+            sha = hashlib.sha256((EPISODES_DIR / ep["id"] / "episode.json").read_bytes()).hexdigest()
+            if pre.get("script_sha256") and pre["script_sha256"] != sha:
+                print("  提醒：配音之后 episode.json 又改过，音频是旧稿。要更新音频请在本地重新运行 local_publish.py --only "
+                      + ep["id"])
+        else:
+            print(f"渲染 {ep['id']} …", flush=True)
+            for w in lint(ep):
+                print("  提醒：" + w)
+            mp3, total, chapters = asyncio.run(render_episode(ep, args.tts))
+            url = publish_release(ep, mp3) if args.publish else mp3.name
+            size = mp3.stat().st_size
+        index = register(index, ep, url, size, total, chapters)
         print(f"  完成：{total / 60:.1f} 分钟，{len(chapters)} 章")
     build_feed(index)
 

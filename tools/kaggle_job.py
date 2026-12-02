@@ -33,7 +33,7 @@ def pending_episodes():
     eps = []
     for f in sorted(render.EPISODES_DIR.glob("*/episode.json")):
         ep = json.loads(f.read_text(encoding="utf-8"))
-        if ep["id"] not in done:
+        if ep["id"] not in done and not render.prerendered(ep["id"]):  # 本地已配好音的集跳过
             eps.append((ep, QW["voices"]))
     return eps
 
