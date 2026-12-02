@@ -926,5 +926,49 @@
       }
     ],
     "published_at": "2026-12-02T04:58:53+00:00"
+  },
+  {
+    "id": "2026-12-01-book29-hanfeizi",
+    "seq": 18,
+    "title": "100本书｜29《韩非子》：认得这把刀，不是为了握它",
+    "description": "",
+    "format": "",
+    "sources": [],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book29-hanfeizi/2026-12-01-book29-hanfeizi.mp3",
+    "bytes": 4635894,
+    "duration": 578.6,
+    "chapters": [
+      {
+        "title": "帝王术跟我有什么关系？",
+        "startTime": 0.0,
+        "endTime": 84.21
+      },
+      {
+        "title": "法、术、势：给平庸者设计的制度",
+        "startTime": 84.21,
+        "endTime": 174.01
+      },
+      {
+        "title": "二柄与形名参同：越权比失职更可怕",
+        "startTime": 174.01,
+        "endTime": 281.58
+      },
+      {
+        "title": "防身边人与藏好自己的喜好",
+        "startTime": 281.58,
+        "endTime": 360.32
+      },
+      {
+        "title": "《说难》：进言为什么这么危险",
+        "startTime": 360.32,
+        "endTime": 475.63
+      },
+      {
+        "title": "《五蠹》的警钟与整套体系的代价",
+        "startTime": 475.63,
+        "endTime": 578.61
+      }
+    ],
+    "published_at": "2026-12-02T05:06:59+00:00"
   }
 ]

@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 04:58:53 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 05:06:59 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -254,6 +254,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book16-strategy-of-conflict.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜29《韩非子》：认得这把刀，不是为了握它</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book29-hanfeizi</link>
+<description></description>
+<content:encoded><![CDATA[<p>章节</p><ul><li>00:00:00 帝王术跟我有什么关系？</li><li>00:01:24 法、术、势：给平庸者设计的制度</li><li>00:02:54 二柄与形名参同：越权比失职更可怕</li><li>00:04:41 防身边人与藏好自己的喜好</li><li>00:06:00 《说难》：进言为什么这么危险</li><li>00:07:55 《五蠹》的警钟与整套体系的代价</li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book29-hanfeizi</guid>
+<pubDate>Wed, 02 Dec 2026 05:06:59 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book29-hanfeizi/2026-12-01-book29-hanfeizi.mp3" length="4635894" type="audio/mpeg"/>
+<itunes:duration>00:09:38</itunes:duration>
+<itunes:episode>18</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book29-hanfeizi.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
