@@ -10,7 +10,7 @@
     "模块七 人机边界与价值锚点（12本）"
   ],
   "rotation": {
-    "last_module_index": 1
+    "last_module_index": 2
   },
   "pages": {
     "418d45e5266780a8bf98dc6a15ab0c73": {
@@ -264,8 +264,10 @@
       "title": "29 韩非子",
       "module": "模块三 中国土壤：历史周期与制度肌理（16本）",
       "url": "https://app.notion.com/p/419d45e526678195876cea80e9ec47ba",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-16T00:46:32.503Z",
+      "episodes": [
+        "2026-12-01-book29-hanfeizi"
+      ]
     },
     "419d45e526678105bb0dcbb5c4cf3984": {
       "num": 30,
