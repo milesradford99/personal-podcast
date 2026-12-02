@@ -733,5 +733,55 @@
       }
     ],
     "published_at": "2026-12-02T04:09:29+00:00"
+  },
+  {
+    "id": "2026-12-01-book71-dufu",
+    "seq": 14,
+    "title": "100本书｜71《杜甫诗选注》：一个字怎样承重，人在限制里怎么说话",
+    "description": "卸下“诗圣”牌位，跟着萧涤非《杜甫诗选注》细读《春望》《石壕吏》《月夜》《茅屋》《登高》和《秋兴八首》，看一个一辈子没做成什么事的凡人，怎样在最严的格律和无力的处境里，把看见的写准。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "71 杜甫诗选注",
+        "url": "https://app.notion.com/p/419d45e526678169a989e3bf8f894042",
+        "last_edited": "2026-11-16T05:25:09Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book71-dufu/2026-12-01-book71-dufu.mp3",
+    "bytes": 5476523,
+    "duration": 683.6,
+    "chapters": [
+      {
+        "title": "开场：别把他供成诗圣，先看一个字怎样承重",
+        "startTime": 0.0,
+        "endTime": 107.75
+      },
+      {
+        "title": "四个阶段的人生骨架，顺着读像一部传记",
+        "startTime": 107.75,
+        "endTime": 183.04
+      },
+      {
+        "title": "写别人和写亲人：留白、对面落笔和家常话",
+        "startTime": 183.04,
+        "endTime": 368.93
+      },
+      {
+        "title": "从漏雨的床到幼子饿死：他的大愿为什么不空",
+        "startTime": 368.93,
+        "endTime": 445.6
+      },
+      {
+        "title": "格律不是枷锁：《登高》与《秋兴八首》",
+        "startTime": 445.6,
+        "endTime": 604.02
+      },
+      {
+        "title": "和 AI 古风诗并排比一比：把看见的写准",
+        "startTime": 604.02,
+        "endTime": 683.6
+      }
+    ],
+    "published_at": "2026-12-02T04:12:16+00:00"
   }
 ]
