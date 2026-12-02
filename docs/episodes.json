@@ -1146,5 +1146,280 @@
       }
     ],
     "published_at": "2026-12-02T05:36:34+00:00"
+  },
+  {
+    "id": "2026-12-02-go-gmp",
+    "seq": 23,
+    "title": "Go GMP 调度：多出来的那张工作台",
+    "description": "Go 在少量线程上调度十几万个协程，关键是 P：本地队列、无锁分配、Handoff 都挂在它身上。讲连续栈、偷一半、Netpoller、十毫秒信号抢占，以及容器里 P 配多了为什么每一百毫秒抖一下。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "01-GMP协程调度与容器感知",
+        "url": "https://app.notion.com/p/423d45e5266781618c89c2fe67ecfbbf",
+        "last_edited": "2026-11-25T03:11:41Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-go-gmp/2026-12-02-go-gmp.mp3",
+    "bytes": 6179311,
+    "duration": 771.3,
+    "chapters": [
+      {
+        "title": "开场：每隔一百毫秒的一次抖动",
+        "startTime": 0.0,
+        "endTime": 43.04
+      },
+      {
+        "title": "为什么不直接用线程",
+        "startTime": 43.04,
+        "endTime": 128.98
+      },
+      {
+        "title": "GMP：为什么非要多一张工作台",
+        "startTime": 128.98,
+        "endTime": 214.75
+      },
+      {
+        "title": "一个协程的一生：放哪、找活、偷一半",
+        "startTime": 214.75,
+        "endTime": 282.13
+      },
+      {
+        "title": "同步的写法，为什么不卡线程",
+        "startTime": 282.13,
+        "endTime": 375.97
+      },
+      {
+        "title": "实战：控并发、防泄漏、对齐 GOMAXPROCS",
+        "startTime": 375.97,
+        "endTime": 519.09
+      },
+      {
+        "title": "排障：先抓堆栈，再看调度体检",
+        "startTime": 519.09,
+        "endTime": 591.66
+      },
+      {
+        "title": "进阶：死循环、工作台上的两样东西、g0 和一万个线程",
+        "startTime": 591.66,
+        "endTime": 725.26
+      },
+      {
+        "title": "收尾",
+        "startTime": 725.26,
+        "endTime": 771.32
+      }
+    ],
+    "published_at": "2026-12-02T08:06:37+00:00"
+  },
+  {
+    "id": "2026-12-02-hardware-hierarchy",
+    "seq": 24,
+    "title": "现代硬件层级：CPU 不愿意干等",
+    "description": "把一条指令放大成一秒，内存访问就是四分钟。从这条速度鸿沟出发，讲流水线和分支预测、六十四字节的缓存行与伪共享、x86 和 ARM 的内存模型、NUMA，以及大模型吐字为什么卡在显存带宽。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "01-计算机组成与现代硬件层级",
+        "url": "https://app.notion.com/p/423d45e52667810ca537e2174341c87b",
+        "last_edited": "2026-11-25T03:38:00Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-hardware-hierarchy/2026-12-02-hardware-hierarchy.mp3",
+    "bytes": 6057056,
+    "duration": 756.1,
+    "chapters": [
+      {
+        "title": "开场：两个互不相干的计数器",
+        "startTime": 0.0,
+        "endTime": 39.67
+      },
+      {
+        "title": "速度鸿沟：把一条指令放大成一秒",
+        "startTime": 39.67,
+        "endTime": 107.09
+      },
+      {
+        "title": "CPU 怎么跑一行代码：流水线、猜分支、乱序",
+        "startTime": 107.09,
+        "endTime": 233.46
+      },
+      {
+        "title": "坑一：一搬就是六十四字节",
+        "startTime": 233.46,
+        "endTime": 287.09
+      },
+      {
+        "title": "坑二：伪共享，没共享却在打乒乓",
+        "startTime": 287.09,
+        "endTime": 363.36
+      },
+      {
+        "title": "坑三：x86 和 ARM 的脾气不一样",
+        "startTime": 363.36,
+        "endTime": 420.48
+      },
+      {
+        "title": "NUMA：内存也有远近",
+        "startTime": 420.48,
+        "endTime": 460.84
+      },
+      {
+        "title": "GPU：算力在等显存",
+        "startTime": 460.84,
+        "endTime": 548.81
+      },
+      {
+        "title": "动手看看你的机器",
+        "startTime": 548.81,
+        "endTime": 587.39
+      },
+      {
+        "title": "进阶：写缓冲、字节序、一条指令算多个数",
+        "startTime": 587.39,
+        "endTime": 713.69
+      },
+      {
+        "title": "收尾",
+        "startTime": 713.69,
+        "endTime": 756.06
+      }
+    ],
+    "published_at": "2026-12-02T08:06:57+00:00"
+  },
+  {
+    "id": "2026-12-02-k8s-control-plane",
+    "seq": 25,
+    "title": "K8s 控制面与 Cilium：你敲下 apply 之后",
+    "description": "所有组件都盯着同一本账，把现实往期望上追：调度怎么选机器，HPA 和 KEDA 怎么扩容，发版那几秒的五百零二从哪来，Cilium 怎么把几万条 iptables 换成一次查表，八张 GPU 为什么会凑不齐。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "01-Kubernetes控制面调度器与Cilium网络",
+        "url": "https://app.notion.com/p/423d45e52667812b9f5ac0743138062c",
+        "last_edited": "2026-11-25T11:52:56Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-k8s-control-plane/2026-12-02-k8s-control-plane.mp3",
+    "bytes": 5673836,
+    "duration": 708.2,
+    "chapters": [
+      {
+        "title": "开场：发版那几秒的五百零二",
+        "startTime": 0.0,
+        "endTime": 53.76
+      },
+      {
+        "title": "一块白板：声明式与调谐循环",
+        "startTime": 53.76,
+        "endTime": 154.94
+      },
+      {
+        "title": "选机器：过滤和打分",
+        "startTime": 154.94,
+        "endTime": 195.88
+      },
+      {
+        "title": "扩缩容：HPA 和 KEDA",
+        "startTime": 195.88,
+        "endTime": 270.26
+      },
+      {
+        "title": "流量进出：Service 与 Gateway API",
+        "startTime": 270.26,
+        "endTime": 348.69
+      },
+      {
+        "title": "四个坑，和那几秒的五百零二",
+        "startTime": 348.69,
+        "endTime": 502.06
+      },
+      {
+        "title": "Cilium：从一条条比对到一次查表",
+        "startTime": 502.06,
+        "endTime": 590.83
+      },
+      {
+        "title": "GPU 调度：凑不齐的八张卡",
+        "startTime": 590.83,
+        "endTime": 658.53
+      },
+      {
+        "title": "收尾",
+        "startTime": 658.53,
+        "endTime": 708.21
+      }
+    ],
+    "published_at": "2026-12-02T08:07:15+00:00"
+  },
+  {
+    "id": "2026-12-02-network-stack",
+    "seq": 26,
+    "title": "网络协议栈：一本 RTT 账和四十毫秒的台阶",
+    "description": "从三次握手到 QUIC 零 RTT，每一代协议都在划掉往返次数、对付队头阻塞。顺带拆开线上几个怪现象：端口耗尽、CLOSE WAIT、跑不满的专线、四十毫秒台阶和全连接队列溢出。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "01-网络协议栈与现代演进",
+        "url": "https://app.notion.com/p/423d45e52667817e9a2add19ae3ebf76",
+        "last_edited": "2026-11-25T03:58:47Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-network-stack/2026-12-02-network-stack.mp3",
+    "bytes": 7287223,
+    "duration": 909.7,
+    "chapters": [
+      {
+        "title": "开场：卡在四十毫秒的整数倍",
+        "startTime": 0.0,
+        "endTime": 50.81
+      },
+      {
+        "title": "分层，和一个一千五百字节的上限",
+        "startTime": 50.81,
+        "endTime": 103.14
+      },
+      {
+        "title": "三次握手，和一笔 RTT 账",
+        "startTime": 103.14,
+        "endTime": 163.48
+      },
+      {
+        "title": "挥手：TIME WAIT 和 CLOSE WAIT",
+        "startTime": 163.48,
+        "endTime": 221.25
+      },
+      {
+        "title": "丢包、窗口和一条装不满的专线",
+        "startTime": 221.25,
+        "endTime": 360.1
+      },
+      {
+        "title": "TLS 一点三：往返再少一次",
+        "startTime": 360.1,
+        "endTime": 471.59
+      },
+      {
+        "title": "HTTP 三代：一路在打队头阻塞",
+        "startTime": 471.59,
+        "endTime": 597.32
+      },
+      {
+        "title": "四个坑，和那四十毫秒",
+        "startTime": 597.32,
+        "endTime": 743.33
+      },
+      {
+        "title": "进阶：网卡、全连接队列、一个被删掉的参数",
+        "startTime": 743.33,
+        "endTime": 865.5
+      },
+      {
+        "title": "收尾",
+        "startTime": 865.5,
+        "endTime": 909.67
+      }
+    ],
+    "published_at": "2026-12-02T08:07:39+00:00"
   }
 ]

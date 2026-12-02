@@ -1,0 +1,55 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：卡在四十毫秒的整数倍",
+      "startTime": 0.0,
+      "endTime": 50.81
+    },
+    {
+      "title": "分层，和一个一千五百字节的上限",
+      "startTime": 50.81,
+      "endTime": 103.14
+    },
+    {
+      "title": "三次握手，和一笔 RTT 账",
+      "startTime": 103.14,
+      "endTime": 163.48
+    },
+    {
+      "title": "挥手：TIME WAIT 和 CLOSE WAIT",
+      "startTime": 163.48,
+      "endTime": 221.25
+    },
+    {
+      "title": "丢包、窗口和一条装不满的专线",
+      "startTime": 221.25,
+      "endTime": 360.1
+    },
+    {
+      "title": "TLS 一点三：往返再少一次",
+      "startTime": 360.1,
+      "endTime": 471.59
+    },
+    {
+      "title": "HTTP 三代：一路在打队头阻塞",
+      "startTime": 471.59,
+      "endTime": 597.32
+    },
+    {
+      "title": "四个坑，和那四十毫秒",
+      "startTime": 597.32,
+      "endTime": 743.33
+    },
+    {
+      "title": "进阶：网卡、全连接队列、一个被删掉的参数",
+      "startTime": 743.33,
+      "endTime": 865.5
+    },
+    {
+      "title": "收尾",
+      "startTime": 865.5,
+      "endTime": 909.67
+    }
+  ]
+}

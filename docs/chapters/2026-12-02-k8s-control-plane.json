@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：发版那几秒的五百零二",
+      "startTime": 0.0,
+      "endTime": 53.76
+    },
+    {
+      "title": "一块白板：声明式与调谐循环",
+      "startTime": 53.76,
+      "endTime": 154.94
+    },
+    {
+      "title": "选机器：过滤和打分",
+      "startTime": 154.94,
+      "endTime": 195.88
+    },
+    {
+      "title": "扩缩容：HPA 和 KEDA",
+      "startTime": 195.88,
+      "endTime": 270.26
+    },
+    {
+      "title": "流量进出：Service 与 Gateway API",
+      "startTime": 270.26,
+      "endTime": 348.69
+    },
+    {
+      "title": "四个坑，和那几秒的五百零二",
+      "startTime": 348.69,
+      "endTime": 502.06
+    },
+    {
+      "title": "Cilium：从一条条比对到一次查表",
+      "startTime": 502.06,
+      "endTime": 590.83
+    },
+    {
+      "title": "GPU 调度：凑不齐的八张卡",
+      "startTime": 590.83,
+      "endTime": 658.53
+    },
+    {
+      "title": "收尾",
+      "startTime": 658.53,
+      "endTime": 708.21
+    }
+  ]
+}

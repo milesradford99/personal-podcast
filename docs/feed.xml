@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 05:36:34 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 08:07:39 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -324,6 +324,62 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book90-what-computers-cant-do.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Go GMP 调度：多出来的那张工作台</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-02-go-gmp</link>
+<description>Go 在少量线程上调度十几万个协程，关键是 P：本地队列、无锁分配、Handoff 都挂在它身上。讲连续栈、偷一半、Netpoller、十毫秒信号抢占，以及容器里 P 配多了为什么每一百毫秒抖一下。</description>
+<content:encoded><![CDATA[<p>Go 在少量线程上调度十几万个协程，关键是 P：本地队列、无锁分配、Handoff 都挂在它身上。讲连续栈、偷一半、Netpoller、十毫秒信号抢占，以及容器里 P 配多了为什么每一百毫秒抖一下。</p><p>章节</p><ul><li>00:00:00 开场：每隔一百毫秒的一次抖动</li><li>00:00:43 为什么不直接用线程</li><li>00:02:08 GMP：为什么非要多一张工作台</li><li>00:03:34 一个协程的一生：放哪、找活、偷一半</li><li>00:04:42 同步的写法，为什么不卡线程</li><li>00:06:15 实战：控并发、防泄漏、对齐 GOMAXPROCS</li><li>00:08:39 排障：先抓堆栈，再看调度体检</li><li>00:09:51 进阶：死循环、工作台上的两样东西、g0 和一万个线程</li><li>00:12:05 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781618c89c2fe67ecfbbf">01-GMP协程调度与容器感知</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-02-go-gmp</guid>
+<pubDate>Wed, 02 Dec 2026 08:06:37 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-go-gmp/2026-12-02-go-gmp.mp3" length="6179311" type="audio/mpeg"/>
+<itunes:duration>00:12:51</itunes:duration>
+<itunes:episode>23</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-02-go-gmp.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>现代硬件层级：CPU 不愿意干等</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-02-hardware-hierarchy</link>
+<description>把一条指令放大成一秒，内存访问就是四分钟。从这条速度鸿沟出发，讲流水线和分支预测、六十四字节的缓存行与伪共享、x86 和 ARM 的内存模型、NUMA，以及大模型吐字为什么卡在显存带宽。</description>
+<content:encoded><![CDATA[<p>把一条指令放大成一秒，内存访问就是四分钟。从这条速度鸿沟出发，讲流水线和分支预测、六十四字节的缓存行与伪共享、x86 和 ARM 的内存模型、NUMA，以及大模型吐字为什么卡在显存带宽。</p><p>章节</p><ul><li>00:00:00 开场：两个互不相干的计数器</li><li>00:00:39 速度鸿沟：把一条指令放大成一秒</li><li>00:01:47 CPU 怎么跑一行代码：流水线、猜分支、乱序</li><li>00:03:53 坑一：一搬就是六十四字节</li><li>00:04:47 坑二：伪共享，没共享却在打乒乓</li><li>00:06:03 坑三：x86 和 ARM 的脾气不一样</li><li>00:07:00 NUMA：内存也有远近</li><li>00:07:40 GPU：算力在等显存</li><li>00:09:08 动手看看你的机器</li><li>00:09:47 进阶：写缓冲、字节序、一条指令算多个数</li><li>00:11:53 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e52667810ca537e2174341c87b">01-计算机组成与现代硬件层级</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-02-hardware-hierarchy</guid>
+<pubDate>Wed, 02 Dec 2026 08:06:57 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-hardware-hierarchy/2026-12-02-hardware-hierarchy.mp3" length="6057056" type="audio/mpeg"/>
+<itunes:duration>00:12:36</itunes:duration>
+<itunes:episode>24</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-02-hardware-hierarchy.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>K8s 控制面与 Cilium：你敲下 apply 之后</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-02-k8s-control-plane</link>
+<description>所有组件都盯着同一本账，把现实往期望上追：调度怎么选机器，HPA 和 KEDA 怎么扩容，发版那几秒的五百零二从哪来，Cilium 怎么把几万条 iptables 换成一次查表，八张 GPU 为什么会凑不齐。</description>
+<content:encoded><![CDATA[<p>所有组件都盯着同一本账，把现实往期望上追：调度怎么选机器，HPA 和 KEDA 怎么扩容，发版那几秒的五百零二从哪来，Cilium 怎么把几万条 iptables 换成一次查表，八张 GPU 为什么会凑不齐。</p><p>章节</p><ul><li>00:00:00 开场：发版那几秒的五百零二</li><li>00:00:53 一块白板：声明式与调谐循环</li><li>00:02:34 选机器：过滤和打分</li><li>00:03:15 扩缩容：HPA 和 KEDA</li><li>00:04:30 流量进出：Service 与 Gateway API</li><li>00:05:48 四个坑，和那几秒的五百零二</li><li>00:08:22 Cilium：从一条条比对到一次查表</li><li>00:09:50 GPU 调度：凑不齐的八张卡</li><li>00:10:58 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e52667812b9f5ac0743138062c">01-Kubernetes控制面调度器与Cilium网络</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-02-k8s-control-plane</guid>
+<pubDate>Wed, 02 Dec 2026 08:07:15 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-k8s-control-plane/2026-12-02-k8s-control-plane.mp3" length="5673836" type="audio/mpeg"/>
+<itunes:duration>00:11:48</itunes:duration>
+<itunes:episode>25</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-02-k8s-control-plane.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>网络协议栈：一本 RTT 账和四十毫秒的台阶</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-02-network-stack</link>
+<description>从三次握手到 QUIC 零 RTT，每一代协议都在划掉往返次数、对付队头阻塞。顺带拆开线上几个怪现象：端口耗尽、CLOSE WAIT、跑不满的专线、四十毫秒台阶和全连接队列溢出。</description>
+<content:encoded><![CDATA[<p>从三次握手到 QUIC 零 RTT，每一代协议都在划掉往返次数、对付队头阻塞。顺带拆开线上几个怪现象：端口耗尽、CLOSE WAIT、跑不满的专线、四十毫秒台阶和全连接队列溢出。</p><p>章节</p><ul><li>00:00:00 开场：卡在四十毫秒的整数倍</li><li>00:00:50 分层，和一个一千五百字节的上限</li><li>00:01:43 三次握手，和一笔 RTT 账</li><li>00:02:43 挥手：TIME WAIT 和 CLOSE WAIT</li><li>00:03:41 丢包、窗口和一条装不满的专线</li><li>00:06:00 TLS 一点三：往返再少一次</li><li>00:07:51 HTTP 三代：一路在打队头阻塞</li><li>00:09:57 四个坑，和那四十毫秒</li><li>00:12:23 进阶：网卡、全连接队列、一个被删掉的参数</li><li>00:14:25 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e52667817e9a2add19ae3ebf76">01-网络协议栈与现代演进</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-02-network-stack</guid>
+<pubDate>Wed, 02 Dec 2026 08:07:39 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-network-stack/2026-12-02-network-stack.mp3" length="7287223" type="audio/mpeg"/>
+<itunes:duration>00:15:09</itunes:duration>
+<itunes:episode>26</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-02-network-stack.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

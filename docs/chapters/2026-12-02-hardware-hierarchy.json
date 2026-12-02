@@ -1,0 +1,60 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：两个互不相干的计数器",
+      "startTime": 0.0,
+      "endTime": 39.67
+    },
+    {
+      "title": "速度鸿沟：把一条指令放大成一秒",
+      "startTime": 39.67,
+      "endTime": 107.09
+    },
+    {
+      "title": "CPU 怎么跑一行代码：流水线、猜分支、乱序",
+      "startTime": 107.09,
+      "endTime": 233.46
+    },
+    {
+      "title": "坑一：一搬就是六十四字节",
+      "startTime": 233.46,
+      "endTime": 287.09
+    },
+    {
+      "title": "坑二：伪共享，没共享却在打乒乓",
+      "startTime": 287.09,
+      "endTime": 363.36
+    },
+    {
+      "title": "坑三：x86 和 ARM 的脾气不一样",
+      "startTime": 363.36,
+      "endTime": 420.48
+    },
+    {
+      "title": "NUMA：内存也有远近",
+      "startTime": 420.48,
+      "endTime": 460.84
+    },
+    {
+      "title": "GPU：算力在等显存",
+      "startTime": 460.84,
+      "endTime": 548.81
+    },
+    {
+      "title": "动手看看你的机器",
+      "startTime": 548.81,
+      "endTime": 587.39
+    },
+    {
+      "title": "进阶：写缓冲、字节序、一条指令算多个数",
+      "startTime": 587.39,
+      "endTime": 713.69
+    },
+    {
+      "title": "收尾",
+      "startTime": 713.69,
+      "endTime": 756.06
+    }
+  ]
+}

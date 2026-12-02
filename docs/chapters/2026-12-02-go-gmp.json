@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：每隔一百毫秒的一次抖动",
+      "startTime": 0.0,
+      "endTime": 43.04
+    },
+    {
+      "title": "为什么不直接用线程",
+      "startTime": 43.04,
+      "endTime": 128.98
+    },
+    {
+      "title": "GMP：为什么非要多一张工作台",
+      "startTime": 128.98,
+      "endTime": 214.75
+    },
+    {
+      "title": "一个协程的一生：放哪、找活、偷一半",
+      "startTime": 214.75,
+      "endTime": 282.13
+    },
+    {
+      "title": "同步的写法，为什么不卡线程",
+      "startTime": 282.13,
+      "endTime": 375.97
+    },
+    {
+      "title": "实战：控并发、防泄漏、对齐 GOMAXPROCS",
+      "startTime": 375.97,
+      "endTime": 519.09
+    },
+    {
+      "title": "排障：先抓堆栈，再看调度体检",
+      "startTime": 519.09,
+      "endTime": 591.66
+    },
+    {
+      "title": "进阶：死循环、工作台上的两样东西、g0 和一万个线程",
+      "startTime": 591.66,
+      "endTime": 725.26
+    },
+    {
+      "title": "收尾",
+      "startTime": 725.26,
+      "endTime": 771.32
+    }
+  ]
+}
