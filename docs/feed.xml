@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 03:46:12 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 04:09:29 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -184,6 +184,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book44-yellow-river.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜56《论语新解》：一个一生不得志的人，凭什么站得住</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book56-lunyu</link>
+<description>撕掉纲常教条与心灵鸡汤的标签，跟着钱穆《论语新解》把孔子当成一个在乱世中不断碰壁的活人来读：从“丧家之狗”的坦然、为己之学与开篇三句递进，到仁、礼、命与在陈绝粮，看一套不依赖外部认可的自我价值系统。</description>
+<content:encoded><![CDATA[<p>撕掉纲常教条与心灵鸡汤的标签，跟着钱穆《论语新解》把孔子当成一个在乱世中不断碰壁的活人来读：从“丧家之狗”的坦然、为己之学与开篇三句递进，到仁、礼、命与在陈绝粮，看一套不依赖外部认可的自我价值系统。</p><p>章节</p><ul><li>00:00:00 开场：那个认领“丧家之狗”的失败者</li><li>00:02:00 为己之学：没人点赞的时候，凭什么站得住</li><li>00:03:39 仁、礼与君子：不是概念书，是对活人说的话</li><li>00:06:01 命与现场：在陈绝粮、沂水春风与痛哭颜回</li><li>00:08:56 很多“孔子说”，孔子其实没那么说</li><li>00:10:35 带着批评读，以及为什么摘要替代不了背几章</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e52667817dbcd7fa2aeb25cf17">56 论语新解</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book56-lunyu</guid>
+<pubDate>Wed, 02 Dec 2026 04:09:29 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book56-lunyu/2026-12-01-book56-lunyu.mp3" length="5874390" type="audio/mpeg"/>
+<itunes:duration>00:12:13</itunes:duration>
+<itunes:episode>13</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book56-lunyu.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
