@@ -10,7 +10,7 @@
     "模块七 人机边界与价值锚点（12本）"
   ],
   "rotation": {
-    "last_module_index": 4
+    "last_module_index": 5
   },
   "pages": {
     "418d45e5266780a8bf98dc6a15ab0c73": {
@@ -608,8 +608,14 @@
       "title": "71 杜甫诗选注",
       "module": "模块六 审美标尺：文学、诗、艺术与音乐（18本）",
       "url": "https://app.notion.com/p/419d45e526678169a989e3bf8f894042",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-16T05:25:09Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book71-dufu",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-16T05:25:09Z"
+        }
+      ]
     },
     "419d45e52667818a9e88c4377f3ce2a6": {
       "num": 72,
