@@ -833,5 +833,49 @@
       }
     ],
     "published_at": "2026-12-02T04:24:13+00:00"
+  },
+  {
+    "id": "2026-12-01-book02-how-to-solve-it",
+    "seq": 16,
+    "title": "100本书｜02《怎样解题》：卡住的时候，怎么逼自己拐出死胡同",
+    "description": "",
+    "format": "",
+    "sources": [],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book02-how-to-solve-it/2026-12-01-book02-how-to-solve-it.mp3",
+    "bytes": 6176855,
+    "duration": 771.0,
+    "chapters": [
+      {
+        "title": "为什么看懂证明，一做题还是不会",
+        "startTime": 0.0,
+        "endTime": 110.89
+      },
+      {
+        "title": "好提示的尺子：既不能太泛，也不能太细",
+        "startTime": 110.89,
+        "endTime": 195.09
+      },
+      {
+        "title": "现场还原：四步法怎么把死胡同拆松",
+        "startTime": 195.09,
+        "endTime": 366.58
+      },
+      {
+        "title": "卡死时的几把撬棍：放宽、倒推与一般化",
+        "startTime": 366.58,
+        "endTime": 592.53
+      },
+      {
+        "title": "最容易浪费的一步：“回顾”才是长本事的地方",
+        "startTime": 592.53,
+        "endTime": 653.06
+      },
+      {
+        "title": "边界与读法：游泳手册代替不了下水",
+        "startTime": 653.06,
+        "endTime": 771.04
+      }
+    ],
+    "published_at": "2026-12-02T04:48:39+00:00"
   }
 ]

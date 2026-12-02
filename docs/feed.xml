@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 04:24:13 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 04:48:39 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -226,6 +226,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book89-geb.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜02《怎样解题》：卡住的时候，怎么逼自己拐出死胡同</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book02-how-to-solve-it</link>
+<description></description>
+<content:encoded><![CDATA[<p>章节</p><ul><li>00:00:00 为什么看懂证明，一做题还是不会</li><li>00:01:50 好提示的尺子：既不能太泛，也不能太细</li><li>00:03:15 现场还原：四步法怎么把死胡同拆松</li><li>00:06:06 卡死时的几把撬棍：放宽、倒推与一般化</li><li>00:09:52 最容易浪费的一步：“回顾”才是长本事的地方</li><li>00:10:53 边界与读法：游泳手册代替不了下水</li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book02-how-to-solve-it</guid>
+<pubDate>Wed, 02 Dec 2026 04:48:39 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book02-how-to-solve-it/2026-12-01-book02-how-to-solve-it.mp3" length="6176855" type="audio/mpeg"/>
+<itunes:duration>00:12:51</itunes:duration>
+<itunes:episode>16</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book02-how-to-solve-it.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
