@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 05:21:59 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 05:28:29 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -296,6 +296,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book57-zhuangzi.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜72《顾随诗词讲记》：一句诗为什么打动你，怎么辨出文字里有没有“人”</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book72-gusui</link>
+<description></description>
+<content:encoded><![CDATA[<p>章节</p><ul><li>00:00:00 这首诗让你想活，还是让你想躺下？</li><li>00:01:04 感发、力与诚：这首诗有没有生命</li><li>00:02:39 一个字、声音，还有把大诗人并排比</li><li>00:04:44 以悲观之心情，过乐观之生活</li><li>00:06:09 现场试一试：照他的办法读一首诗</li><li>00:07:07 带着保留读与阅读建议</li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book72-gusui</guid>
+<pubDate>Wed, 02 Dec 2026 05:28:29 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book72-gusui/2026-12-01-book72-gusui.mp3" length="3944156" type="audio/mpeg"/>
+<itunes:duration>00:08:12</itunes:duration>
+<itunes:episode>21</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book72-gusui.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
