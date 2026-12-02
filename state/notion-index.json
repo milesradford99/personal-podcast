@@ -203,8 +203,14 @@
       "title": "01-存储引擎底层BPlusTree与LSMTree",
       "category": "04-数据库与存储引擎",
       "url": "https://app.notion.com/p/423d45e5266781cb86ced906b18fa351",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-25T04:15:36Z",
+      "episodes": [
+        {
+          "id": "2026-12-02-btree-lsm",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T04:15:36Z"
+        }
+      ]
     },
     "423d45e526678106b4efe78e528ff599": {
       "title": "02-MySQL8深度原理与高可用",
@@ -280,8 +286,14 @@
       "title": "03-分布式数据库与分布式事务",
       "category": "05-分布式系统与中间件",
       "url": "https://app.notion.com/p/423d45e5266781598b48d1c43f6f376f",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-25T05:02:12Z",
+      "episodes": [
+        {
+          "id": "2026-12-02-distributed-txn",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T05:02:12Z"
+        }
+      ]
     },
     "423d45e5266781b9b9d2f930adc83213": {
       "title": "04-消息队列架构与存算分离",
@@ -308,8 +320,14 @@
       "title": "01-数组链表与跳表",
       "category": "06-数据结构与算法",
       "url": "https://app.notion.com/p/423d45e5266781e7b541dcddc3e61c8f",
-      "last_edited": "2026-11-25T05:18:00Z",
-      "episodes": []
+      "last_edited": "2026-11-25T05:18:11Z",
+      "episodes": [
+        {
+          "id": "2026-12-02-array-skiplist",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T05:18:11Z"
+        }
+      ]
     },
     "423d45e5266781a9ab49d37ad1c1f40b": {
       "title": "02-栈队列与单调结构",
@@ -412,8 +430,14 @@
       "title": "02-短链系统设计",
       "category": "07-系统设计",
       "url": "https://app.notion.com/p/423d45e5266781b190a4c2b1630e584f",
-      "last_edited": "2026-11-25T06:21:00Z",
-      "episodes": []
+      "last_edited": "2026-11-25T06:21:22Z",
+      "episodes": [
+        {
+          "id": "2026-12-02-short-url",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T06:21:22Z"
+        }
+      ]
     },
     "423d45e52667812197d7d1b5e73d8de7": {
       "title": "03-分布式限流系统设计",
@@ -606,14 +630,19 @@
       "title": "01-Kubernetes控制面调度器与Cilium网络",
       "category": "10-云原生安全与工程交付",
       "url": "https://app.notion.com/p/423d45e52667812b9f5ac0743138062c",
-      "last_edited": "2026-11-25T11:52:56Z",
+      "last_edited": "2026-12-02T07:25:43Z",
       "episodes": [
         {
           "id": "2026-12-02-k8s-control-plane",
           "format": "双人精读",
           "made_from_edit": "2026-11-25T11:52:56Z"
         }
-      ]
+      ],
+      "reviewed_edit": {
+        "edit": "2026-12-02T07:25:43Z",
+        "checked": "2026-12-02",
+        "result": "正文与已制作的版本一致（仅图片块，如坑 2 的滚动发版示意图），不算实质修改，不重做"
+      }
     },
     "423d45e5266781bcacd4f5c425896e54": {
       "title": "02-现代密码学工程与零信任鉴权体系",
@@ -664,6 +693,6 @@
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "03-Go语言深度原理"
+    "last_category": "07-系统设计"
   }
 }
