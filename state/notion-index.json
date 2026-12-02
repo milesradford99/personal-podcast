@@ -39,7 +39,13 @@
       "category": "01-操作系统与计算机基础",
       "url": "https://app.notion.com/p/423d45e52667810ca537e2174341c87b",
       "last_edited": "2026-11-25T03:38:00Z",
-      "episodes": []
+      "episodes": [
+        {
+          "id": "2026-12-02-hardware-hierarchy",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T03:38:00Z"
+        }
+      ]
     },
     "423d45e5266781ef936cc9f8de7f0785": {
       "title": "02-操作系统启动与初始化",
@@ -101,8 +107,14 @@
       "title": "01-网络协议栈与现代演进",
       "category": "02-计算机网络与通信协议",
       "url": "https://app.notion.com/p/423d45e52667817e9a2add19ae3ebf76",
-      "last_edited": "2026-11-25T03:58:00Z",
-      "episodes": []
+      "last_edited": "2026-11-25T03:58:47Z",
+      "episodes": [
+        {
+          "id": "2026-12-02-network-stack",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T03:58:47Z"
+        }
+      ]
     },
     "423d45e526678129a6bde1d857e64637": {
       "title": "02-高性能网络编程与IO模型",
@@ -136,8 +148,14 @@
       "title": "01-GMP协程调度与容器感知",
       "category": "03-Go语言深度原理",
       "url": "https://app.notion.com/p/423d45e5266781618c89c2fe67ecfbbf",
-      "last_edited": "2026-11-25T03:11:00Z",
-      "episodes": []
+      "last_edited": "2026-11-25T03:11:41Z",
+      "episodes": [
+        {
+          "id": "2026-12-02-go-gmp",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T03:11:41Z"
+        }
+      ]
     },
     "423d45e5266781de80dbf4d93da5917f": {
       "title": "02-GC与内存分配机制",
@@ -588,8 +606,14 @@
       "title": "01-Kubernetes控制面调度器与Cilium网络",
       "category": "10-云原生安全与工程交付",
       "url": "https://app.notion.com/p/423d45e52667812b9f5ac0743138062c",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-25T11:52:56Z",
+      "episodes": [
+        {
+          "id": "2026-12-02-k8s-control-plane",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T11:52:56Z"
+        }
+      ]
     },
     "423d45e5266781bcacd4f5c425896e54": {
       "title": "02-现代密码学工程与零信任鉴权体系",
@@ -640,6 +664,6 @@
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "09-源码精读"
+    "last_category": "03-Go语言深度原理"
   }
 }
