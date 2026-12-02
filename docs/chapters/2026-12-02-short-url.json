@@ -1,0 +1,70 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：半小时就能写完？",
+      "startTime": 0.0,
+      "endTime": 44.8
+    },
+    {
+      "title": "先算体量",
+      "startTime": 44.8,
+      "endTime": 117.32
+    },
+    {
+      "title": "短码怎么生成",
+      "startTime": 117.32,
+      "endTime": 220.99
+    },
+    {
+      "title": "301 还是 302",
+      "startTime": 220.99,
+      "endTime": 292.13
+    },
+    {
+      "title": "一个大小写的坑",
+      "startTime": 292.13,
+      "endTime": 335.09
+    },
+    {
+      "title": "防穿透：两道门",
+      "startTime": 335.09,
+      "endTime": 394.85
+    },
+    {
+      "title": "坑一：递增的短码会泄密",
+      "startTime": 394.85,
+      "endTime": 464.23
+    },
+    {
+      "title": "坑二、坑三：复用和爆款",
+      "startTime": 464.23,
+      "endTime": 552.65
+    },
+    {
+      "title": "坑四：钓鱼和一条红线",
+      "startTime": 552.65,
+      "endTime": 603.48
+    },
+    {
+      "title": "点击统计为什么不能同步写",
+      "startTime": 603.48,
+      "endTime": 665.53
+    },
+    {
+      "title": "布隆过滤器删不掉怎么办",
+      "startTime": 665.53,
+      "endTime": 711.9
+    },
+    {
+      "title": "四层漏斗",
+      "startTime": 711.9,
+      "endTime": 812.27
+    },
+    {
+      "title": "收尾",
+      "startTime": 812.27,
+      "endTime": 851.93
+    }
+  ]
+}

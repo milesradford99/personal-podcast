@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 08:07:39 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 19:38:13 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -380,6 +380,62 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-02-network-stack.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>数组、链表与跳表：快慢线上的四分之一</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-02-array-skiplist</link>
+<description>同样是线性时间，数组遍历为什么比链表快十几倍？从六十四字节缓存行讲到切片扩容、RingBuffer、链表三个套路，再讲 Redis 和 LevelDB 为什么偏选跳表，而且晋升概率都定成四分之一。</description>
+<content:encoded><![CDATA[<p>同样是线性时间，数组遍历为什么比链表快十几倍？从六十四字节缓存行讲到切片扩容、RingBuffer、链表三个套路，再讲 Redis 和 LevelDB 为什么偏选跳表，而且晋升概率都定成四分之一。</p><p>章节</p><ul><li>00:00:00 开场：放着红黑树不用</li><li>00:00:34 一箱一箱搬的内存</li><li>00:01:30 扩容：为什么是翻倍</li><li>00:02:26 数组的三个技巧</li><li>00:04:08 RingBuffer：首尾相连的传送带</li><li>00:05:08 链表：拿到指针才值得</li><li>00:07:11 跳表：地铁的快慢线</li><li>00:09:09 四分之一的账</li><li>00:09:56 RingBuffer 的两个细节</li><li>00:10:46 跳表为什么好做无锁</li><li>00:11:29 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781e7b541dcddc3e61c8f">01-数组链表与跳表</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-02-array-skiplist</guid>
+<pubDate>Wed, 02 Dec 2026 19:37:07 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-array-skiplist/2026-12-02-array-skiplist.mp3" length="5815751" type="audio/mpeg"/>
+<itunes:duration>00:12:05</itunes:duration>
+<itunes:episode>27</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-02-array-skiplist.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>BPlusTree 与 LSM 树：整理的成本挪到什么时候</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-02-btree-lsm</link>
+<description>删了几百万条数据，范围查询为什么反而变慢？从磁盘爱顺序怕随机讲起：BPlusTree 写时整理，三层装下两千万行；LSM 树先追加再后台合并，换来高写吞吐，也换来墓碑、Write Stall 和写放大。再用读、写、空间三种放大把两派放在一起比。</description>
+<content:encoded><![CDATA[<p>删了几百万条数据，范围查询为什么反而变慢？从磁盘爱顺序怕随机讲起：BPlusTree 写时整理，三层装下两千万行；LSM 树先追加再后台合并，换来高写吞吐，也换来墓碑、Write Stall 和写放大。再用读、写、空间三种放大把两派放在一起比。</p><p>章节</p><ul><li>00:00:00 开场：删完数据反而变慢</li><li>00:00:41 磁盘的脾气</li><li>00:01:52 BPlusTree 为什么又矮又胖</li><li>00:03:07 页分裂：主键为什么别用随机 UUID</li><li>00:04:09 LSM 树的写路径</li><li>00:05:24 读的时候要多翻几处</li><li>00:06:19 回到开头：五百万个墓碑</li><li>00:07:04 怎么选</li><li>00:08:24 扛不住时的信号</li><li>00:09:19 三种放大，只能免两种</li><li>00:10:34 Compaction 的三种策略</li><li>00:11:28 大 Value 和哈希表</li><li>00:12:49 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781cb86ced906b18fa351">01-存储引擎底层BPlusTree与LSMTree</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-02-btree-lsm</guid>
+<pubDate>Wed, 02 Dec 2026 19:37:29 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-btree-lsm/2026-12-02-btree-lsm.mp3" length="6561441" type="audio/mpeg"/>
+<itunes:duration>00:13:39</itunes:duration>
+<itunes:episode>28</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-02-btree-lsm.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>分布式事务：隔着网线撤不回的那一步</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-02-distributed-txn</link>
+<description>拆库以后，订单库已经提交，下游却失败了，MySQL 没法隔着网线撤销。讲本地消息表、Saga、TCC、两阶段提交各自怎么补这道缝，分库分表和 TiDB 怎么选，空回滚与悬挂、自增主键写热点这些坑，以及 Percolator 和存算分离。</description>
+<content:encoded><![CDATA[<p>拆库以后，订单库已经提交，下游却失败了，MySQL 没法隔着网线撤销。讲本地消息表、Saga、TCC、两阶段提交各自怎么补这道缝，分库分表和 TiDB 怎么选，空回滚与悬挂、自增主键写热点这些坑，以及 Percolator 和存算分离。</p><p>章节</p><ul><li>00:00:00 开场：一笔再也没人解冻的钱</li><li>00:00:38 那道缝</li><li>00:01:23 第一套：本地消息表</li><li>00:02:37 第二套：Saga</li><li>00:03:22 第三套：TCC</li><li>00:04:05 第四套：两阶段提交</li><li>00:05:21 单库撑不住：分库分表还是分布式数据库</li><li>00:07:29 坑一：至少一次，所以要幂等</li><li>00:08:08 坑二：空回滚和悬挂</li><li>00:08:49 坑三、坑四：大事务和写热点</li><li>00:09:53 Percolator：没有协调者的两阶段提交</li><li>00:11:12 存算分离：一份数据不再存六遍</li><li>00:12:33 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781598b48d1c43f6f376f">03-分布式数据库与分布式事务</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-02-distributed-txn</guid>
+<pubDate>Wed, 02 Dec 2026 19:37:50 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-distributed-txn/2026-12-02-distributed-txn.mp3" length="6410680" type="audio/mpeg"/>
+<itunes:duration>00:13:20</itunes:duration>
+<itunes:episode>29</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-02-distributed-txn.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>短链系统：一切为了那一次跳转</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-02-short-url</link>
+<description>一张表加一个重定向，为什么撑不住线上？讲读写比一百比一的体量估算、号段发号器、301 和 302 的差别、布隆过滤器和空值缓存防穿透、Feistel 打散防猜测、爆款热 Key、异步点击统计，以及四层缓存漏斗。</description>
+<content:encoded><![CDATA[<p>一张表加一个重定向，为什么撑不住线上？讲读写比一百比一的体量估算、号段发号器、301 和 302 的差别、布隆过滤器和空值缓存防穿透、Feistel 打散防猜测、爆款热 Key、异步点击统计，以及四层缓存漏斗。</p><p>章节</p><ul><li>00:00:00 开场：半小时就能写完？</li><li>00:00:44 先算体量</li><li>00:01:57 短码怎么生成</li><li>00:03:40 301 还是 302</li><li>00:04:52 一个大小写的坑</li><li>00:05:35 防穿透：两道门</li><li>00:06:34 坑一：递增的短码会泄密</li><li>00:07:44 坑二、坑三：复用和爆款</li><li>00:09:12 坑四：钓鱼和一条红线</li><li>00:10:03 点击统计为什么不能同步写</li><li>00:11:05 布隆过滤器删不掉怎么办</li><li>00:11:51 四层漏斗</li><li>00:13:32 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781b190a4c2b1630e584f">02-短链系统设计</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-02-short-url</guid>
+<pubDate>Wed, 02 Dec 2026 19:38:13 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-short-url/2026-12-02-short-url.mp3" length="6824780" type="audio/mpeg"/>
+<itunes:duration>00:14:11</itunes:duration>
+<itunes:episode>30</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-02-short-url.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

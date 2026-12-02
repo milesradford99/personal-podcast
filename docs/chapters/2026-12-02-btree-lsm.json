@@ -1,0 +1,70 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：删完数据反而变慢",
+      "startTime": 0.0,
+      "endTime": 41.08
+    },
+    {
+      "title": "磁盘的脾气",
+      "startTime": 41.08,
+      "endTime": 112.7
+    },
+    {
+      "title": "BPlusTree 为什么又矮又胖",
+      "startTime": 112.7,
+      "endTime": 187.57
+    },
+    {
+      "title": "页分裂：主键为什么别用随机 UUID",
+      "startTime": 187.57,
+      "endTime": 249.96
+    },
+    {
+      "title": "LSM 树的写路径",
+      "startTime": 249.96,
+      "endTime": 324.19
+    },
+    {
+      "title": "读的时候要多翻几处",
+      "startTime": 324.19,
+      "endTime": 379.98
+    },
+    {
+      "title": "回到开头：五百万个墓碑",
+      "startTime": 379.98,
+      "endTime": 424.22
+    },
+    {
+      "title": "怎么选",
+      "startTime": 424.22,
+      "endTime": 504.1
+    },
+    {
+      "title": "扛不住时的信号",
+      "startTime": 504.1,
+      "endTime": 559.28
+    },
+    {
+      "title": "三种放大，只能免两种",
+      "startTime": 559.28,
+      "endTime": 634.02
+    },
+    {
+      "title": "Compaction 的三种策略",
+      "startTime": 634.02,
+      "endTime": 688.9
+    },
+    {
+      "title": "大 Value 和哈希表",
+      "startTime": 688.9,
+      "endTime": 769.92
+    },
+    {
+      "title": "收尾",
+      "startTime": 769.92,
+      "endTime": 819.02
+    }
+  ]
+}

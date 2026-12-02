@@ -1,0 +1,70 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：一笔再也没人解冻的钱",
+      "startTime": 0.0,
+      "endTime": 38.07
+    },
+    {
+      "title": "那道缝",
+      "startTime": 38.07,
+      "endTime": 83.4
+    },
+    {
+      "title": "第一套：本地消息表",
+      "startTime": 83.4,
+      "endTime": 157.46
+    },
+    {
+      "title": "第二套：Saga",
+      "startTime": 157.46,
+      "endTime": 202.0
+    },
+    {
+      "title": "第三套：TCC",
+      "startTime": 202.0,
+      "endTime": 245.04
+    },
+    {
+      "title": "第四套：两阶段提交",
+      "startTime": 245.04,
+      "endTime": 321.52
+    },
+    {
+      "title": "单库撑不住：分库分表还是分布式数据库",
+      "startTime": 321.52,
+      "endTime": 449.64
+    },
+    {
+      "title": "坑一：至少一次，所以要幂等",
+      "startTime": 449.64,
+      "endTime": 488.86
+    },
+    {
+      "title": "坑二：空回滚和悬挂",
+      "startTime": 488.86,
+      "endTime": 529.74
+    },
+    {
+      "title": "坑三、坑四：大事务和写热点",
+      "startTime": 529.74,
+      "endTime": 593.94
+    },
+    {
+      "title": "Percolator：没有协调者的两阶段提交",
+      "startTime": 593.94,
+      "endTime": 672.95
+    },
+    {
+      "title": "存算分离：一份数据不再存六遍",
+      "startTime": 672.95,
+      "endTime": 753.65
+    },
+    {
+      "title": "收尾",
+      "startTime": 753.65,
+      "endTime": 800.2
+    }
+  ]
+}

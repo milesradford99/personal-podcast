@@ -1421,5 +1421,335 @@
       }
     ],
     "published_at": "2026-12-02T08:07:39+00:00"
+  },
+  {
+    "id": "2026-12-02-array-skiplist",
+    "seq": 27,
+    "title": "数组、链表与跳表：快慢线上的四分之一",
+    "description": "同样是线性时间，数组遍历为什么比链表快十几倍？从六十四字节缓存行讲到切片扩容、RingBuffer、链表三个套路，再讲 Redis 和 LevelDB 为什么偏选跳表，而且晋升概率都定成四分之一。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "01-数组链表与跳表",
+        "url": "https://app.notion.com/p/423d45e5266781e7b541dcddc3e61c8f",
+        "last_edited": "2026-11-25T05:18:00Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-array-skiplist/2026-12-02-array-skiplist.mp3",
+    "bytes": 5815751,
+    "duration": 725.9,
+    "chapters": [
+      {
+        "title": "开场：放着红黑树不用",
+        "startTime": 0.0,
+        "endTime": 34.79
+      },
+      {
+        "title": "一箱一箱搬的内存",
+        "startTime": 34.79,
+        "endTime": 90.4
+      },
+      {
+        "title": "扩容：为什么是翻倍",
+        "startTime": 90.4,
+        "endTime": 146.52
+      },
+      {
+        "title": "数组的三个技巧",
+        "startTime": 146.52,
+        "endTime": 248.82
+      },
+      {
+        "title": "RingBuffer：首尾相连的传送带",
+        "startTime": 248.82,
+        "endTime": 308.3
+      },
+      {
+        "title": "链表：拿到指针才值得",
+        "startTime": 308.3,
+        "endTime": 431.8
+      },
+      {
+        "title": "跳表：地铁的快慢线",
+        "startTime": 431.8,
+        "endTime": 549.02
+      },
+      {
+        "title": "四分之一的账",
+        "startTime": 549.02,
+        "endTime": 596.9
+      },
+      {
+        "title": "RingBuffer 的两个细节",
+        "startTime": 596.9,
+        "endTime": 646.28
+      },
+      {
+        "title": "跳表为什么好做无锁",
+        "startTime": 646.28,
+        "endTime": 689.99
+      },
+      {
+        "title": "收尾",
+        "startTime": 689.99,
+        "endTime": 725.93
+      }
+    ],
+    "published_at": "2026-12-02T19:37:07+00:00"
+  },
+  {
+    "id": "2026-12-02-btree-lsm",
+    "seq": 28,
+    "title": "BPlusTree 与 LSM 树：整理的成本挪到什么时候",
+    "description": "删了几百万条数据，范围查询为什么反而变慢？从磁盘爱顺序怕随机讲起：BPlusTree 写时整理，三层装下两千万行；LSM 树先追加再后台合并，换来高写吞吐，也换来墓碑、Write Stall 和写放大。再用读、写、空间三种放大把两派放在一起比。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "01-存储引擎底层BPlusTree与LSMTree",
+        "url": "https://app.notion.com/p/423d45e5266781cb86ced906b18fa351",
+        "last_edited": "2026-11-25T04:15:36Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-btree-lsm/2026-12-02-btree-lsm.mp3",
+    "bytes": 6561441,
+    "duration": 819.0,
+    "chapters": [
+      {
+        "title": "开场：删完数据反而变慢",
+        "startTime": 0.0,
+        "endTime": 41.08
+      },
+      {
+        "title": "磁盘的脾气",
+        "startTime": 41.08,
+        "endTime": 112.7
+      },
+      {
+        "title": "BPlusTree 为什么又矮又胖",
+        "startTime": 112.7,
+        "endTime": 187.57
+      },
+      {
+        "title": "页分裂：主键为什么别用随机 UUID",
+        "startTime": 187.57,
+        "endTime": 249.96
+      },
+      {
+        "title": "LSM 树的写路径",
+        "startTime": 249.96,
+        "endTime": 324.19
+      },
+      {
+        "title": "读的时候要多翻几处",
+        "startTime": 324.19,
+        "endTime": 379.98
+      },
+      {
+        "title": "回到开头：五百万个墓碑",
+        "startTime": 379.98,
+        "endTime": 424.22
+      },
+      {
+        "title": "怎么选",
+        "startTime": 424.22,
+        "endTime": 504.1
+      },
+      {
+        "title": "扛不住时的信号",
+        "startTime": 504.1,
+        "endTime": 559.28
+      },
+      {
+        "title": "三种放大，只能免两种",
+        "startTime": 559.28,
+        "endTime": 634.02
+      },
+      {
+        "title": "Compaction 的三种策略",
+        "startTime": 634.02,
+        "endTime": 688.9
+      },
+      {
+        "title": "大 Value 和哈希表",
+        "startTime": 688.9,
+        "endTime": 769.92
+      },
+      {
+        "title": "收尾",
+        "startTime": 769.92,
+        "endTime": 819.02
+      }
+    ],
+    "published_at": "2026-12-02T19:37:29+00:00"
+  },
+  {
+    "id": "2026-12-02-distributed-txn",
+    "seq": 29,
+    "title": "分布式事务：隔着网线撤不回的那一步",
+    "description": "拆库以后，订单库已经提交，下游却失败了，MySQL 没法隔着网线撤销。讲本地消息表、Saga、TCC、两阶段提交各自怎么补这道缝，分库分表和 TiDB 怎么选，空回滚与悬挂、自增主键写热点这些坑，以及 Percolator 和存算分离。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "03-分布式数据库与分布式事务",
+        "url": "https://app.notion.com/p/423d45e5266781598b48d1c43f6f376f",
+        "last_edited": "2026-11-25T05:02:12Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-distributed-txn/2026-12-02-distributed-txn.mp3",
+    "bytes": 6410680,
+    "duration": 800.2,
+    "chapters": [
+      {
+        "title": "开场：一笔再也没人解冻的钱",
+        "startTime": 0.0,
+        "endTime": 38.07
+      },
+      {
+        "title": "那道缝",
+        "startTime": 38.07,
+        "endTime": 83.4
+      },
+      {
+        "title": "第一套：本地消息表",
+        "startTime": 83.4,
+        "endTime": 157.46
+      },
+      {
+        "title": "第二套：Saga",
+        "startTime": 157.46,
+        "endTime": 202.0
+      },
+      {
+        "title": "第三套：TCC",
+        "startTime": 202.0,
+        "endTime": 245.04
+      },
+      {
+        "title": "第四套：两阶段提交",
+        "startTime": 245.04,
+        "endTime": 321.52
+      },
+      {
+        "title": "单库撑不住：分库分表还是分布式数据库",
+        "startTime": 321.52,
+        "endTime": 449.64
+      },
+      {
+        "title": "坑一：至少一次，所以要幂等",
+        "startTime": 449.64,
+        "endTime": 488.86
+      },
+      {
+        "title": "坑二：空回滚和悬挂",
+        "startTime": 488.86,
+        "endTime": 529.74
+      },
+      {
+        "title": "坑三、坑四：大事务和写热点",
+        "startTime": 529.74,
+        "endTime": 593.94
+      },
+      {
+        "title": "Percolator：没有协调者的两阶段提交",
+        "startTime": 593.94,
+        "endTime": 672.95
+      },
+      {
+        "title": "存算分离：一份数据不再存六遍",
+        "startTime": 672.95,
+        "endTime": 753.65
+      },
+      {
+        "title": "收尾",
+        "startTime": 753.65,
+        "endTime": 800.2
+      }
+    ],
+    "published_at": "2026-12-02T19:37:50+00:00"
+  },
+  {
+    "id": "2026-12-02-short-url",
+    "seq": 30,
+    "title": "短链系统：一切为了那一次跳转",
+    "description": "一张表加一个重定向，为什么撑不住线上？讲读写比一百比一的体量估算、号段发号器、301 和 302 的差别、布隆过滤器和空值缓存防穿透、Feistel 打散防猜测、爆款热 Key、异步点击统计，以及四层缓存漏斗。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "02-短链系统设计",
+        "url": "https://app.notion.com/p/423d45e5266781b190a4c2b1630e584f",
+        "last_edited": "2026-11-25T06:21:22Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-02-short-url/2026-12-02-short-url.mp3",
+    "bytes": 6824780,
+    "duration": 851.9,
+    "chapters": [
+      {
+        "title": "开场：半小时就能写完？",
+        "startTime": 0.0,
+        "endTime": 44.8
+      },
+      {
+        "title": "先算体量",
+        "startTime": 44.8,
+        "endTime": 117.32
+      },
+      {
+        "title": "短码怎么生成",
+        "startTime": 117.32,
+        "endTime": 220.99
+      },
+      {
+        "title": "301 还是 302",
+        "startTime": 220.99,
+        "endTime": 292.13
+      },
+      {
+        "title": "一个大小写的坑",
+        "startTime": 292.13,
+        "endTime": 335.09
+      },
+      {
+        "title": "防穿透：两道门",
+        "startTime": 335.09,
+        "endTime": 394.85
+      },
+      {
+        "title": "坑一：递增的短码会泄密",
+        "startTime": 394.85,
+        "endTime": 464.23
+      },
+      {
+        "title": "坑二、坑三：复用和爆款",
+        "startTime": 464.23,
+        "endTime": 552.65
+      },
+      {
+        "title": "坑四：钓鱼和一条红线",
+        "startTime": 552.65,
+        "endTime": 603.48
+      },
+      {
+        "title": "点击统计为什么不能同步写",
+        "startTime": 603.48,
+        "endTime": 665.53
+      },
+      {
+        "title": "布隆过滤器删不掉怎么办",
+        "startTime": 665.53,
+        "endTime": 711.9
+      },
+      {
+        "title": "四层漏斗",
+        "startTime": 711.9,
+        "endTime": 812.27
+      },
+      {
+        "title": "收尾",
+        "startTime": 812.27,
+        "endTime": 851.93
+      }
+    ],
+    "published_at": "2026-12-02T19:38:13+00:00"
   }
 ]
