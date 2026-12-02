@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book89-geb/2026-12-01-book89-geb.mp3",
+  "bytes": 7085406,
+  "duration": 884.5,
+  "chapters": [
+    {
+      "title": "开场：拿了普利策奖，侯世达为什么反而郁闷",
+      "startTime": 0.0,
+      "endTime": 102.5
+    },
+    {
+      "title": "机方式、惠方式，和“意义就是同构”",
+      "startTime": 102.5,
+      "endTime": 243.52
+    },
+    {
+      "title": "怪圈：巴赫、艾舍尔，还有画纸外那只手",
+      "startTime": 243.52,
+      "endTime": 344.29
+    },
+    {
+      "title": "哥德尔不完备定理：自指怎样从后门溜回来",
+      "startTime": 344.29,
+      "endTime": 509.86
+    },
+    {
+      "title": "蚂蚁、自我符号，以及“形式即内容”的晕眩感",
+      "startTime": 509.86,
+      "endTime": 694.73
+    },
+    {
+      "title": "对着今天的大模型重读，以及书的软肋和读法",
+      "startTime": 694.73,
+      "endTime": 884.48
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "67e70531f10f748c363b42a21c5f4ca36601b94a62770c229fd81141dab87033",
+  "rendered_at": "2026-12-02T04:23:41+00:00"
+}

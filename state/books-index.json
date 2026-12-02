@@ -10,7 +10,7 @@
     "模块七 人机边界与价值锚点（12本）"
   ],
   "rotation": {
-    "last_module_index": 5
+    "last_module_index": 6
   },
   "pages": {
     "418d45e5266780a8bf98dc6a15ab0c73": {
@@ -758,8 +758,14 @@
       "title": "89 哥德尔、艾舍尔、巴赫：集异璧之大成",
       "module": "模块七 人机边界与价值锚点（12本）",
       "url": "https://app.notion.com/p/419d45e5266781cfbb0cf8c43d6dda3b",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-24T08:47:22Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book89-geb",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-24T08:47:22Z"
+        }
+      ]
     },
     "419d45e5266781acaed1dff88a324d86": {
       "num": 90,
