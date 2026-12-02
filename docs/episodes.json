@@ -783,5 +783,55 @@
       }
     ],
     "published_at": "2026-12-02T04:12:16+00:00"
+  },
+  {
+    "id": "2026-12-01-book89-geb",
+    "seq": 15,
+    "title": "100本书｜89《哥德尔、艾舍尔、巴赫》：一堆死符号，怎么涌现出“我”",
+    "description": "侯世达拿了普利策奖却郁闷几十年：这本七百多页的奇书不是跨界大杂烩，而是在追问一堆毫无意义的死物怎么涌现出“我”。从 MIU 谜题、怪圈、哥德尔自指到蚁群“马姨”与今天的大语言模型，聊透《集异璧》。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "89 哥德尔、艾舍尔、巴赫：集异璧之大成",
+        "url": "https://app.notion.com/p/419d45e5266781cfbb0cf8c43d6dda3b",
+        "last_edited": "2026-11-24T08:47:22Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book89-geb/2026-12-01-book89-geb.mp3",
+    "bytes": 7085406,
+    "duration": 884.5,
+    "chapters": [
+      {
+        "title": "开场：拿了普利策奖，侯世达为什么反而郁闷",
+        "startTime": 0.0,
+        "endTime": 102.5
+      },
+      {
+        "title": "机方式、惠方式，和“意义就是同构”",
+        "startTime": 102.5,
+        "endTime": 243.52
+      },
+      {
+        "title": "怪圈：巴赫、艾舍尔，还有画纸外那只手",
+        "startTime": 243.52,
+        "endTime": 344.29
+      },
+      {
+        "title": "哥德尔不完备定理：自指怎样从后门溜回来",
+        "startTime": 344.29,
+        "endTime": 509.86
+      },
+      {
+        "title": "蚂蚁、自我符号，以及“形式即内容”的晕眩感",
+        "startTime": 509.86,
+        "endTime": 694.73
+      },
+      {
+        "title": "对着今天的大模型重读，以及书的软肋和读法",
+        "startTime": 694.73,
+        "endTime": 884.48
+      }
+    ],
+    "published_at": "2026-12-02T04:24:13+00:00"
   }
 ]

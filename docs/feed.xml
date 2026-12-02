@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 04:12:16 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 04:24:13 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -212,6 +212,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book71-dufu.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜89《哥德尔、艾舍尔、巴赫》：一堆死符号，怎么涌现出“我”</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book89-geb</link>
+<description>侯世达拿了普利策奖却郁闷几十年：这本七百多页的奇书不是跨界大杂烩，而是在追问一堆毫无意义的死物怎么涌现出“我”。从 MIU 谜题、怪圈、哥德尔自指到蚁群“马姨”与今天的大语言模型，聊透《集异璧》。</description>
+<content:encoded><![CDATA[<p>侯世达拿了普利策奖却郁闷几十年：这本七百多页的奇书不是跨界大杂烩，而是在追问一堆毫无意义的死物怎么涌现出“我”。从 MIU 谜题、怪圈、哥德尔自指到蚁群“马姨”与今天的大语言模型，聊透《集异璧》。</p><p>章节</p><ul><li>00:00:00 开场：拿了普利策奖，侯世达为什么反而郁闷</li><li>00:01:42 机方式、惠方式，和“意义就是同构”</li><li>00:04:03 怪圈：巴赫、艾舍尔，还有画纸外那只手</li><li>00:05:44 哥德尔不完备定理：自指怎样从后门溜回来</li><li>00:08:29 蚂蚁、自我符号，以及“形式即内容”的晕眩感</li><li>00:11:34 对着今天的大模型重读，以及书的软肋和读法</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e5266781cfbb0cf8c43d6dda3b">89 哥德尔、艾舍尔、巴赫：集异璧之大成</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book89-geb</guid>
+<pubDate>Wed, 02 Dec 2026 04:24:13 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book89-geb/2026-12-01-book89-geb.mp3" length="7085406" type="audio/mpeg"/>
+<itunes:duration>00:14:44</itunes:duration>
+<itunes:episode>15</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book89-geb.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
