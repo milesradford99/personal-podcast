@@ -533,5 +533,55 @@
       }
     ],
     "published_at": "2026-12-02T02:29:22+00:00"
+  },
+  {
+    "id": "2026-12-01-book15-chip-war",
+    "seq": 10,
+    "title": "100本书｜15《芯片战争》：别再用总量看世界，要看卡点",
+    "description": "一百本书系列第二期（模块二：系统、博弈与全球结构），精读克里斯·米勒《芯片战争》。从汽车缺芯和“管到第三方”的悖论切入，拆解七十年芯片供应链如何一步步长成极度集中的卡点网络，带走卡点三问、量产四问与依赖不对称表。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "15 芯片战争：世界最关键技术的争夺战",
+        "url": "https://app.notion.com/p/419d45e526678181a473c4c2b879b70a",
+        "last_edited": "2026-11-21T07:02:32Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book15-chip-war/2026-12-01-book15-chip-war.mp3",
+    "bytes": 8067777,
+    "duration": 1007.2,
+    "chapters": [
+      {
+        "title": "开场：汽车缺芯与“管到第三方”的悖论",
+        "startTime": 0.0,
+        "endTime": 90.6
+      },
+      {
+        "title": "一条谁也单干不了的链：从倒过来的显微镜到极紫外光刻",
+        "startTime": 90.6,
+        "endTime": 331.88
+      },
+      {
+        "title": "照抄为什么追不上，补贴为什么救不活：苏联与日本的两堂课",
+        "startTime": 331.88,
+        "endTime": 536.01
+      },
+      {
+        "title": "台积电改写规则：设计制造分家与英特尔掉队",
+        "startTime": 536.01,
+        "endTime": 677.35
+      },
+      {
+        "title": "卡点亮剑：中国的追赶、芯片之扼与台湾困境",
+        "startTime": 677.35,
+        "endTime": 863.32
+      },
+      {
+        "title": "收尾：带走三件随身工具，以及怎么读原书",
+        "startTime": 863.32,
+        "endTime": 1007.16
+      }
+    ],
+    "published_at": "2026-12-02T03:09:58+00:00"
   }
 ]

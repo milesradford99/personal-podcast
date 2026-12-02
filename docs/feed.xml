@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 02 Dec 2026 02:29:22 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 03:09:58 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -142,6 +142,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book01-intro-logic.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜15《芯片战争》：别再用总量看世界，要看卡点</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-01-book15-chip-war</link>
+<description>一百本书系列第二期（模块二：系统、博弈与全球结构），精读克里斯·米勒《芯片战争》。从汽车缺芯和“管到第三方”的悖论切入，拆解七十年芯片供应链如何一步步长成极度集中的卡点网络，带走卡点三问、量产四问与依赖不对称表。</description>
+<content:encoded><![CDATA[<p>一百本书系列第二期（模块二：系统、博弈与全球结构），精读克里斯·米勒《芯片战争》。从汽车缺芯和“管到第三方”的悖论切入，拆解七十年芯片供应链如何一步步长成极度集中的卡点网络，带走卡点三问、量产四问与依赖不对称表。</p><p>章节</p><ul><li>00:00:00 开场：汽车缺芯与“管到第三方”的悖论</li><li>00:01:30 一条谁也单干不了的链：从倒过来的显微镜到极紫外光刻</li><li>00:05:31 照抄为什么追不上，补贴为什么救不活：苏联与日本的两堂课</li><li>00:08:56 台积电改写规则：设计制造分家与英特尔掉队</li><li>00:11:17 卡点亮剑：中国的追赶、芯片之扼与台湾困境</li><li>00:14:23 收尾：带走三件随身工具，以及怎么读原书</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e526678181a473c4c2b879b70a">15 芯片战争：世界最关键技术的争夺战</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-01-book15-chip-war</guid>
+<pubDate>Wed, 02 Dec 2026 03:09:58 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-01-book15-chip-war/2026-12-01-book15-chip-war.mp3" length="8067777" type="audio/mpeg"/>
+<itunes:duration>00:16:47</itunes:duration>
+<itunes:episode>10</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-01-book15-chip-war.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
