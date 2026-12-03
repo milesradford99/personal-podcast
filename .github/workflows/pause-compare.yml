@@ -1,0 +1,39 @@
+name: 停顿与读音对比试听（Kaggle GPU）
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["samples/pause-compare/**", ".github/workflows/pause-compare.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kaggle-pause-compare
+  cancel-in-progress: true
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q "kaggle>=1.8.0" six edge-tts mutagen
+      - name: 在 Kaggle GPU 上合成改前、改后两版
+        run: python samples/pause-compare/job.py
+      - name: 上传试听
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete pause-compare --yes --cleanup-tag 2>/dev/null || true
+          gh release create pause-compare out/* --target "$GITHUB_SHA" --title "停顿与读音对比试听" --notes "$(cat out/stats.txt)" --prerelease
