@@ -1,0 +1,56 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-04-os-boot/2026-12-04-04-os-boot.mp3",
+  "bytes": 8776979,
+  "duration": 1095.7,
+  "chapters": [
+    {
+      "title": "开场：两个鸡生蛋和百毫秒开机",
+      "startTime": 0.0,
+      "endTime": 54.52
+    },
+    {
+      "title": "第一棒 UEFI：内存还没通，第一条指令在哪跑",
+      "startTime": 54.52,
+      "endTime": 190.76
+    },
+    {
+      "title": "第二棒 GRUB：为什么现代 Linux 还不扔掉它",
+      "startTime": 190.76,
+      "endTime": 291.11
+    },
+    {
+      "title": "第三棒 Linux 内核与 initramfs：第二次自我解套",
+      "startTime": 291.11,
+      "endTime": 428.36
+    },
+    {
+      "title": "第四棒 systemd：一号进程的特权与并发启动",
+      "startTime": 428.36,
+      "endTime": 529.97
+    },
+    {
+      "title": "生产托管：把 nohup 换成二十行 Unit 文件",
+      "startTime": 529.97,
+      "endTime": 668.31
+    },
+    {
+      "title": "排障：从黑屏到紧急模式，定位卡在哪一棒",
+      "startTime": 668.31,
+      "endTime": 790.67
+    },
+    {
+      "title": "做减法：传统虚拟机、容器与百毫秒 MicroVM",
+      "startTime": 790.67,
+      "endTime": 916.58
+    },
+    {
+      "title": "进阶与收尾：sysctl 调优的坑，以及机器起不来怎么救砖",
+      "startTime": 916.58,
+      "endTime": 1095.7
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "ed1929c44bea6b2c116a335b1a30041961b6085449d0f4d94d53cf15554116e0",
+  "rendered_at": "2026-12-03T19:59:13+00:00"
+}

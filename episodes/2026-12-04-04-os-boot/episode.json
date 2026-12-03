@@ -1,0 +1,569 @@
+{
+  "id": "2026-12-04-04-os-boot",
+  "title": "操作系统启动与初始化：从通电第一条指令到百毫秒 MicroVM",
+  "description": "拆解 Linux 从通电、UEFI、GRUB、内核与 initramfs 到 systemd 的四棒接力，讲透服务托管、开机排障与救砖，以及容器和 MicroVM 为什么能把启动压到百毫秒。",
+  "format": "双人精读",
+  "sources": [
+    {
+      "title": "02-操作系统启动与初始化",
+      "url": "https://app.notion.com/p/423d45e5266781ef936cc9f8de7f0785",
+      "last_edited": "2026-11-25T03:39:16Z"
+    }
+  ],
+  "pronounce": {
+    "UEFI": "U E F I",
+    "BIOS": "bios",
+    "GRUB": "grub",
+    "SPI": "S P I",
+    "DDR": "D D R",
+    "ESP": "E S P",
+    "FAT": "fat",
+    "GPT": "G P T",
+    "GUID": "G U I D",
+    "AHCI": "A H C I",
+    "EFI": "E F I",
+    "XFS": "X F S",
+    "LVM": "L V M",
+    "RAID": "raid",
+    "LUKS": "luks",
+    "SIGKILL": "sig kill",
+    "PID": "P I D",
+    "VNC": "V N C",
+    "DHCP": "D H C P",
+    "PCI": "P C I",
+    "READY": "ready",
+    "NOFILE": "no file",
+    "UUID": "U U I D"
+  },
+  "chapters": [
+    {
+      "title": "开场：两个鸡生蛋和百毫秒开机",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "云控制台点一下开机，几十秒就能连上 SSH 干活。可刚通电那一瞬间，其实藏着个鸡生蛋死循环。"
+        },
+        {
+          "speaker": "B",
+          "text": "通电时内存是空的，操作系统在硬盘里，读硬盘要驱动，可驱动也在硬盘里。那 CPU 第一条指令从哪来？"
+        },
+        {
+          "speaker": "A",
+          "text": "平时真很少细想这事。而且这几年大家用 AI 沙箱，还有个更直观的反差。"
+        },
+        {
+          "speaker": "A",
+          "text": "同样拉起独立 Linux 内核，传统虚拟机要二三十秒甚至一分钟，可 AWS 的 Firecracker 这类 MicroVM，一百多毫秒就能起来。"
+        },
+        {
+          "speaker": "B",
+          "text": "这两个问题在一根线上。系统从通电到服务监听端口，是一场四棒接力：固件 UEFI、引导器 GRUB、内核，再到一号进程 systemd。"
+        },
+        {
+          "speaker": "B",
+          "text": "咱们一棒一棒往下拆，百毫秒开机怎么省出时间、线上排障卡在哪，全都能对上号。"
+        }
+      ]
+    },
+    {
+      "title": "第一棒 UEFI：内存还没通，第一条指令在哪跑",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "先看第一棒。通电时内存是空的，但主板焊着一颗 SPI Flash 闪存芯片，出厂烧录了固件，平时带写保护。"
+        },
+        {
+          "speaker": "B",
+          "text": "老机器叫 BIOS，现在基本全是 UEFI。一上电，硬件强制 CPU 跳到固定地址，也就是复位向量 Reset Vector。"
+        },
+        {
+          "speaker": "B",
+          "text": "芯片组把这个地址映射到了闪存上，所以第一条指令直接从主板闪存读出来跑。"
+        },
+        {
+          "speaker": "A",
+          "text": "指令能从闪存读，可代码跑起来总得有栈和变量吧？刚通电，DDR 内存条不是还没初始化吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "对，现代 DDR 内存得先做内存训练 Memory Training，校准时序和电压才能用。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以早期固件把 CPU 片上缓存临时当内存，叫 Cache as RAM，先在缓存里初始化内存控制器、完成内存训练。"
+        },
+        {
+          "speaker": "B",
+          "text": "等主内存真正能用了，才把后续固件搬进主内存，再跑完整的硬件自检 POST 和外设初始化。"
+        },
+        {
+          "speaker": "A",
+          "text": "先借缓存把内存条叫醒，再搬进大房子干活。那接下来它怎么去读硬盘呢？"
+        },
+        {
+          "speaker": "B",
+          "text": "这就解开了第一层鸡生蛋。规范强制 UEFI 支持 GPT 和 FAT 三十二，现代固件也都内置了 AHCI、NVMe 基础磁盘驱动。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以挂在 boot 下面的 efi 目录里的 ESP 分区，必须是 FAT 三十二，靠 GPT 里固定的类型 GUID 标识，只是习惯放硬盘最前面。"
+        },
+        {
+          "speaker": "B",
+          "text": "固件读出里面的 grub 引导文件。如果开了安全启动 Secure Boot，还会校验数字签名，防开机木马。"
+        },
+        {
+          "speaker": "A",
+          "text": "主板出厂通常只内置微软的 UEFI CA 证书，不可能烧所有 Linux 发行版公钥。那 Linux 开安全启动怎么过验签？"
+        },
+        {
+          "speaker": "B",
+          "text": "这段设计特别有意思。发行版在 UEFI 和 GRUB 中间塞了个极小的过渡程序 shim，先找微软签名。"
+        },
+        {
+          "speaker": "B",
+          "text": "开机时 UEFI 用微软公钥验 shim，通过后 shim 用内置发行版公钥验 grub，GRUB 再验后面的内核，把信任链续到内核。"
+        },
+        {
+          "speaker": "A",
+          "text": "难怪引导目录里总能看到 shim，原来是拿微软签名过桥的。第一棒从闪存起步、唤醒内存，再靠 FAT 三十二和信任链把棒交了出去。"
+        }
+      ]
+    },
+    {
+      "title": "第二棒 GRUB：为什么现代 Linux 还不扔掉它",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "接过第二棒的通常是 GRUB。因为 UEFI 只认 FAT 三十二，不认识 ext 四、XFS，更不懂 LVM 和软 RAID。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以需要 GRUB 当中间人。它自带主流文件系统驱动，读 grub 配置，把内核镜像 vmlinuz 和 initramfs 读进内存。"
+        },
+        {
+          "speaker": "B",
+          "text": "读完以后，它把启动参数传给内核，再把控制权完全交出去。"
+        },
+        {
+          "speaker": "A",
+          "text": "等等，既然 UEFI 都能直接执行 efi 文件了，内核不能自己伪装成 efi 让 UEFI 直接拉起吗？多套一层 GRUB 听着有点多余。"
+        },
+        {
+          "speaker": "B",
+          "text": "还真能。现代内核支持 EFI Stub，开启后本身就是 UEFI 可执行文件，像 systemd boot 就直接跳过 GRUB。"
+        },
+        {
+          "speaker": "B",
+          "text": "代价只是内核和 initramfs 全得塞进几百兆的 ESP 分区。服务器普遍留着 GRUB，我觉得有三个实在理由。"
+        },
+        {
+          "speaker": "B",
+          "text": "一是直接认 ext 四、XFS 和软 RAID，不挤占 ESP；二是升级内核翻车时，能进菜单选老版本回滚。"
+        },
+        {
+          "speaker": "B",
+          "text": "第三个最救命，开机停在 GRUB 菜单时，按编辑键能临时改内核参数。等一会儿聊救砖，你就知道这个逃生舱多值钱了。"
+        },
+        {
+          "speaker": "A",
+          "text": "说到启动参数，笔记里举例写了个固定设备路径，线上是不是尽量别写死设备名？"
+        },
+        {
+          "speaker": "B",
+          "text": "千万别写死。加新 NVMe 盘或换插槽，盘序可能漂移，重启就挂错根分区。现代配置几乎都用根分区的 UUID 唯一标识。"
+        },
+        {
+          "speaker": "A",
+          "text": "这么看 GRUB 真不是历史包袱，光是多内核回滚和临时改参数这两点，运维就离不了。"
+        }
+      ]
+    },
+    {
+      "title": "第三棒 Linux 内核与 initramfs：第二次自我解套",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "内核接棒后先自解压 vmlinuz，开虚拟内存分页，建好内存、调度、中断和文件系统地基。"
+        },
+        {
+          "speaker": "B",
+          "text": "此时哪怕机器有一百二十八核，干活的也只有主引导核心那一个核。地基搭完，内核才发核间中断唤醒其余所有兄弟核心。"
+        },
+        {
+          "speaker": "B",
+          "text": "接着第二层鸡生蛋来了。内核要挂载真正的硬盘根目录，可硬盘可能是 NVMe、硬件 RAID，或套了 LVM 和 LUKS 全盘加密。"
+        },
+        {
+          "speaker": "B",
+          "text": "要认出它们得加载驱动模块，可模块全躺在硬盘的 lib 下面的 modules 目录里。要读盘得先有驱动，没驱动又读不了盘。"
+        },
+        {
+          "speaker": "A",
+          "text": "我一直好奇，干嘛非做成外部模块？把主流磁盘、RAID 和文件系统驱动全静态编进内核不就完了吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "专用设备或待会儿聊的 MicroVM 可以，通用发行版不行。像 Ubuntu 一个内核要兼容几千种硬件，全编进去体积和内存直接炸掉。"
+        },
+        {
+          "speaker": "B",
+          "text": "更麻烦的是，LUKS 加密开机要交互输密码，拼软 RAID 或连远程存储也涉及用户态逻辑，不适合硬塞进内核。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以我特别喜欢 Linux 用 initramfs 破局的巧思。第二棒加载内核时，顺手把这个压缩包也读进了内存。"
+        },
+        {
+          "speaker": "B",
+          "text": "里面按本机硬件提前打了必需驱动、解密工具和极简初始化脚本。内核先不碰物理盘，把它解压到纯内存当临时根。"
+        },
+        {
+          "speaker": "B",
+          "text": "跑里面的脚本加载驱动、解密磁盘，把真根分区挂到一个临时目录下。"
+        },
+        {
+          "speaker": "A",
+          "text": "挂好之后，是直接用 chroot 切过去吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "不是 chroot，用的是 switch root。如果只做 chroot，旧的 initramfs 文件依然占着物理内存没释放。"
+        },
+        {
+          "speaker": "B",
+          "text": "而 switch root 先递归删掉临时文件释放内存，把真根挂载点移到根目录，再执行 exec 拉起硬盘上的 sbin 下面的 init，即 systemd。"
+        },
+        {
+          "speaker": "B",
+          "text": "因为用的是 exec，进程号还是一号不变。从这儿开始，systemd 正式接过一号进程，内核就退到幕后当管家了。"
+        },
+        {
+          "speaker": "A",
+          "text": "这么一拆才明白，鸡生蛋解了两次：先靠 UEFI 内置驱动搬进 GRUB 和 initramfs，再靠内存临时根挂上真硬盘，干完活还顺手清干净。"
+        }
+      ]
+    },
+    {
+      "title": "第四棒 systemd：一号进程的特权与并发启动",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "第四棒 systemd 是主流 Linux 默认的一号进程。老派 SysVinit 串行跑脚本，一个卡住全员干等，开机特别慢。"
+        },
+        {
+          "speaker": "B",
+          "text": "而 systemd 读完 Unit 配置，会在内存算出依赖图。互不依赖的 journald、本地挂载、定时任务全部并发拉起，有依赖的再排队。"
+        },
+        {
+          "speaker": "A",
+          "text": "可很多组件明明有前后依赖，比如大家都得往 journald 发消息。既然有依赖，它凭什么还能并发拉起？"
+        },
+        {
+          "speaker": "B",
+          "text": "这就靠我挺欣赏的 Socket Activation，套接字激活。假设下游依赖前置服务，systemd 提前替前置服务把监听 socket 建好。"
+        },
+        {
+          "speaker": "B",
+          "text": "在拉起前置进程那一刻，直接把这个文件描述符继承给它，同时把下游也拉起来。就算前置服务还在初始化，下游发的数据先存在内核缓冲区里。"
+        },
+        {
+          "speaker": "B",
+          "text": "等前置服务初始化完，直接去自己早已继承的那个 socket 上取就行，连有依赖的服务都能并发。"
+        },
+        {
+          "speaker": "A",
+          "text": "靠内核缓冲区做异步削峰，思路跟咱们写业务解耦一模一样。"
+        },
+        {
+          "speaker": "B",
+          "text": "除了快，一号进程还有两个绕不开的职责。头一个是收割孤儿进程，父进程先退后，子进程全过继给一号进程，必须由它调 wait 回收，不然进程表会被占满。"
+        },
+        {
+          "speaker": "B",
+          "text": "另一个跟信号和生死有关：没注册处理函数的话，一号进程默认忽略 SIGTERM 终止信号。而且它绝对不能退，一退出内核直接就 Kernel Panic。"
+        },
+        {
+          "speaker": "A",
+          "text": "宿主机上全靠 systemd 在后台兜底。不过就算知道有它，我还是见过不少人裸机部署图省事，直接敲个 nohup 扔后台。"
+        }
+      ]
+    },
+    {
+      "title": "生产托管：把 nohup 换成二十行 Unit 文件",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "这真是裸机部署最常见的坏习惯。随手敲 nohup 扔后台，重启服务就没了，崩了没人拉，日志死写迟早撑爆盘。"
+        },
+        {
+          "speaker": "B",
+          "text": "在 etc 下面的 systemd 目录写个不到二十行的 Unit 文件，就能拥有生产级托管。挑最易踩坑的几个配置讲透。"
+        },
+        {
+          "speaker": "B",
+          "text": "先看网络依赖，配 After 等于 network online 的 target，同时配 Wants。"
+        },
+        {
+          "speaker": "B",
+          "text": "很多人只写 After，其实 After 只管顺序不管拉起，Wants 才管一起拉起。"
+        },
+        {
+          "speaker": "B",
+          "text": "也别用普通的 network 的 target，它只代表网络服务起来，网卡可能还没拿 IP。"
+        },
+        {
+          "speaker": "B",
+          "text": "换成 network online 才等网络真就绪，不过它也有副作用，待会儿排障就撞上。"
+        },
+        {
+          "speaker": "A",
+          "text": "跑服务用普通用户别拿 root，大家都懂。那自动重启，Restart 设 on failure 和 always 线上怎么选？"
+        },
+        {
+          "speaker": "B",
+          "text": "业务服务推荐 Restart 设成 on failure，配 RestartSec 三秒：异常崩了等三秒拉起，手动停止或正常退出不瞎折腾。"
+        },
+        {
+          "speaker": "B",
+          "text": "千万别漏配 RestartSec，默认只有一百毫秒。配置写错导致秒崩时，半秒就能连崩五次，直接撞上十秒内最多重启五次的默认保护。"
+        },
+        {
+          "speaker": "B",
+          "text": "一超限它就报 start limit hit 躺平放弃，后面就算改好配置，也得手动去拉。"
+        },
+        {
+          "speaker": "A",
+          "text": "我还碰过 systemctl start 瞬间返回成功，马上请求端口却拒绝连接，服务还在建连接池。"
+        },
+        {
+          "speaker": "B",
+          "text": "因为默认 Type 是 simple，进程拉起来就算完，不管端口监没监听。"
+        },
+        {
+          "speaker": "B",
+          "text": "轻一点的话靠健康检查就行，上游强依赖真就绪，得改 Type 为 notify，监听完发 READY 信号。"
+        },
+        {
+          "speaker": "B",
+          "text": "另外两个必配项：LimitNOFILE 调到六万五千五百三十五，防句柄耗尽。"
+        },
+        {
+          "speaker": "B",
+          "text": "再把 TimeoutStopSec 设三十秒，停服务先发 SIGTERM 优雅停机，超时再 SIGKILL 强杀，末尾挂上 multi user 自启。"
+        },
+        {
+          "speaker": "A",
+          "text": "以前用 nohup 最痛苦的就是满硬盘找日志，换了 systemd 之后看日志确实爽多了。"
+        },
+        {
+          "speaker": "B",
+          "text": "对，改完配置先敲 daemon reload 重载，再用 enable 加 now 参数自启并拉起。查日志直接用 journalctl 加服务名追踪。"
+        }
+      ]
+    },
+    {
+      "title": "排障：从黑屏到紧急模式，定位卡在哪一棒",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "机器重启慢或者连不上 SSH，不用盲猜。查开机慢先敲 systemd analyze 看总耗时和分段耗时，再用 blame 按单服务排序。"
+        },
+        {
+          "speaker": "A",
+          "text": "我用 blame 踩过坑，把排第一、耗十几秒的服务优化掉了，总开机时间一秒没少。"
+        },
+        {
+          "speaker": "B",
+          "text": "并发启动下，blame 第一名可能在不挡路的支线上。决定总开机时间的得看 critical chain，它会标出串行卡住链路的关键路径。"
+        },
+        {
+          "speaker": "B",
+          "text": "刚才提过 network online 有副作用，在这儿就应验了。在 critical chain 里最常卡几十秒的，正是背后的 wait online。"
+        },
+        {
+          "speaker": "B",
+          "text": "只要有张备用网卡没插线或者拿不到 DHCP，它就会一直死等超时。"
+        },
+        {
+          "speaker": "A",
+          "text": "开机慢还能登上去查，要是重启直接失联、SSH 连不上怎么办？"
+        },
+        {
+          "speaker": "B",
+          "text": "直接开 VNC 看屏幕按四棒对号入座。黑屏或找不到启动设备，卡第一棒 UEFI，查启动盘和 ESP。"
+        },
+        {
+          "speaker": "B",
+          "text": "停在 grub 命令行，卡第二棒 GRUB，查配置文件和内核镜像。"
+        },
+        {
+          "speaker": "A",
+          "text": "要是 GRUB 过去了，满屏堆栈报错然后冻住，就是第三棒内核出事了吧？"
+        },
+        {
+          "speaker": "B",
+          "text": "对，看见 Kernel Panic 多半是 initramfs 坏了或根分区 UUID 错了。"
+        },
+        {
+          "speaker": "B",
+          "text": "进了紧急模式或能 ping 通连不上 SSH，就是卡第四棒 systemd，登进去用 journalctl 过滤本次开机报错。"
+        },
+        {
+          "speaker": "A",
+          "text": "进紧急模式线上最冤枉的事故，多半是 etc 下面的 fstab 写错了。"
+        },
+        {
+          "speaker": "B",
+          "text": "太高频了。挂云盘写进 fstab，删盘后忘了改，一重启 systemd 死等这块盘，直接扔进紧急模式，sshd 压根起不来。"
+        },
+        {
+          "speaker": "B",
+          "text": "非系统盘进 fstab 必加 nofail，找不到就跳过；顺手配五秒设备超时，不然 systemd 默认仍会等九十秒。"
+        },
+        {
+          "speaker": "A",
+          "text": "记住这三条就不抓瞎了：开机慢看关键路径，失联开 VNC 对四棒，挂非系统盘必带 nofail 和短超时。"
+        }
+      ]
+    },
+    {
+      "title": "做减法：传统虚拟机、容器与百毫秒 MicroVM",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "聊到这儿，可以把开头那个问题解开了。同样起独立内核，传统虚拟机要半分钟，容器零点几秒，Firecracker 这类 MicroVM 凭什么压到一百多毫秒？"
+        },
+        {
+          "speaker": "B",
+          "text": "把四棒摊开一眼看穿。传统虚拟机把四棒全跑了一遍：模拟主板、PCI 总线和 UEFI，跑 GRUB，起大内核再拉几十个服务，要二十到六十秒。"
+        },
+        {
+          "speaker": "B",
+          "text": "而 Docker 容器跳过前三棒，共用宿主机内核，本质是新建一个被隔离、限资源的普通进程，几百毫秒就起来。"
+        },
+        {
+          "speaker": "A",
+          "text": "等等，刚才不是说一号进程得管收割孤儿和信号保护吗？容器跳过 systemd、让业务进程直接当一号进程，这些脏活谁来干？"
+        },
+        {
+          "speaker": "B",
+          "text": "你一下子点到容器最经典的坑了。业务代码通常没写 wait 收孤儿，也没处理特殊信号，衍生子进程会攒满僵尸。"
+        },
+        {
+          "speaker": "B",
+          "text": "停容器发 SIGTERM 时，因为内核保护一号进程，没注册处理的进程直接无视，干等十秒被强杀。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以生产常加 init 参数，或套一层极简的 tini 当一号进程，专管转发信号、收割僵尸。"
+        },
+        {
+          "speaker": "A",
+          "text": "容器共用内核隔离偏弱，跑 AI Agent 执行不可信代码还得要独立内核。那 MicroVM 怎么做到百毫秒起来的？"
+        },
+        {
+          "speaker": "B",
+          "text": "两个字，做减法。我特别喜欢 AWS Firecracker 的克制思路：砍掉 UEFI 和 GRUB，宿主机直接把裁剪内核塞进虚拟机内存，让虚拟 CPU 开跑。"
+        },
+        {
+          "speaker": "B",
+          "text": "连 initramfs 也干掉了。因为 MicroVM 硬件固定，它砍掉 PCI 总线，只用 virtio mmio 暴露网卡、块设备和 vsock。"
+        },
+        {
+          "speaker": "B",
+          "text": "把这几个驱动静态编进内核，省掉模块和 switch root。再砍掉 systemd，内核起来直接拉极简沙箱 Agent，整套流程压到一百到一百五十毫秒。"
+        },
+        {
+          "speaker": "A",
+          "text": "说到底，传统虚拟机的慢是为通用兼容性买单。而 MicroVM 把未知变成已知，扒光通用抽象层，只留独立内核隔离这一块最核心的骨头。"
+        }
+      ]
+    },
+    {
+      "title": "进阶与收尾：sysctl 调优的坑，以及机器起不来怎么救砖",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "四棒跑完系统起来了，但开机后还有两件底层事：默认参数未必扛得住高并发，得靠 sysctl 调；手滑改坏配置起不来，得会救砖。"
+        },
+        {
+          "speaker": "B",
+          "text": "内核把上千个开关暴露在 proc 下的 sys 目录，sysctl 就在读写它们。临时改重启还原，永久生效写进 sysctl 配置目录重载。"
+        },
+        {
+          "speaker": "B",
+          "text": "头一个常调的是 somaxconn，管 TCP 三次握手完、等 accept 取走的全连接队列上限。"
+        },
+        {
+          "speaker": "B",
+          "text": "老内核 Linux 四点几默认只有一百二十八，极易打满；但 Linux 五点四起默认已涨到四千零九十六。"
+        },
+        {
+          "speaker": "B",
+          "text": "这里有个坑：生效值取应用 listen 的 backlog 和 somaxconn 较小值。"
+        },
+        {
+          "speaker": "B",
+          "text": "像 Go 会自动读 somaxconn，但 Nginx 默认只传五百一十一，光调内核不改 Nginx 照样卡死。"
+        },
+        {
+          "speaker": "A",
+          "text": "难怪有人只改了 sysctl，压测还是丢连接，原来被 Nginx 默认的五百一十一卡住了。另外两个常调的参数呢？"
+        },
+        {
+          "speaker": "B",
+          "text": "第二个是外连临时端口范围 ip local port range，默认约三万两千七百六十八到六万零九百九十九。"
+        },
+        {
+          "speaker": "B",
+          "text": "高频短连接叠 TIME WAIT 易耗尽，常放宽到一万零二百四十到六万五千五百三十五。"
+        },
+        {
+          "speaker": "B",
+          "text": "第三个是 swappiness，默认六十，数据库和低延迟服务常压到一。现代内核设零不等于彻底禁 Swap，快 OOM 仍会换出，真要关死得用 swapoff。"
+        },
+        {
+          "speaker": "A",
+          "text": "说到改配置，老手也难免手滑把 fstab 或 sshd 改坏连不上。云主机我一般关机拆盘、挂到临时机器上改回来，确实无痛。"
+        },
+        {
+          "speaker": "B",
+          "text": "对，云主机拆盘挂正常机，mount 出来改完再挂回开机，五分钟复活。要是物理机或者只有 VNC 呢？"
+        },
+        {
+          "speaker": "A",
+          "text": "这就用上第二棒 GRUB 按编辑键改参数的后路了吧？"
+        },
+        {
+          "speaker": "B",
+          "text": "没错。在 linux 那行末尾，把 init 设成 bin 下面的 bash，就能绕过 systemd 直接进 root 命令行。"
+        },
+        {
+          "speaker": "B",
+          "text": "但务必记住此时根分区默认只读，得先执行 remount 挂成可写，改完敲 sync 再重启。选救援模式会自动挂读写，但要输 root 密码。"
+        },
+        {
+          "speaker": "A",
+          "text": "聊完这一圈，骨架特别清楚。开机就是四棒接力：UEFI 叫醒硬件内存，GRUB 找内核留后路，内核借 initramfs 挂真硬盘，再交棒 systemd。"
+        },
+        {
+          "speaker": "A",
+          "text": "有了这四棒，写 Unit 托管、重启排障救砖，甚至看懂容器秒起和百毫秒 MicroVM，背后全是同一套逻辑。"
+        },
+        {
+          "speaker": "B",
+          "text": "所有黑盒般的开机慢、失联和启动加速，拆到底层，全藏在这几棒的交接边界里。"
+        },
+        {
+          "speaker": "B",
+          "text": "内核搭好地基后，还有两个自然问题：物理内存就那么大，内核怎么让成百上千个进程都觉得独享大片内存？"
+        },
+        {
+          "speaker": "B",
+          "text": "还有停服务发 SIGTERM 等三十秒，进程底层怎么接信号不丢请求？下次聊虚拟内存和异常中断，咱们接着拆。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,696 @@
+{
+  "id": "2026-12-04-03-crypto-zero-trust",
+  "title": "现代密码学工程与零信任鉴权：从 AEAD 到 Zanzibar",
+  "description": "从 AES 二五六 GCM 复用一次 Nonce 为何会让防篡改一起失守讲起，一路拆透现代加密算法、KMS 信封加密、双 Token 与 OAuth 二点一、SPIFFE 双向认证，以及应对复杂文档与 RAG 权限的 Google Zanzibar。",
+  "format": "双人精读",
+  "sources": [
+    {
+      "title": "02-现代密码学工程与零信任鉴权体系",
+      "url": "https://app.notion.com/p/423d45e5266781bcacd4f5c425896e54",
+      "last_edited": "2026-11-25T11:57:07Z"
+    }
+  ],
+  "pronounce": {
+    "AEAD": "A E A D",
+    "AAD": "A A D",
+    "CBC": "C B C",
+    "CTR": "C T R",
+    "GHASH": "G hash",
+    "SIV": "S I V",
+    "NI": "N I",
+    "KMS": "K M S",
+    "KEK": "K E K",
+    "DEK": "D E K",
+    "JWT": "J W T",
+    "JWKS": "J W K S",
+    "SPA": "S P A",
+    "XSS": "X S S",
+    "CSRF": "C S R F",
+    "IETF": "I E T F",
+    "RFC": "R F C",
+    "ROPC": "R O P C",
+    "PKCE": "pixie",
+    "HMAC": "H mac",
+    "SHA": "S H A",
+    "ECDSA": "E C D S A",
+    "RSA": "R S A",
+    "OWASP": "O wasp",
+    "PHC": "P H C",
+    "NIST": "nist",
+    "SPIFFE": "spiffy",
+    "SPIRE": "spire",
+    "SVID": "S vid",
+    "UID": "U I D",
+    "PID": "P I D",
+    "SAN": "S A N",
+    "OPA": "O P A",
+    "RBAC": "R back",
+    "RAG": "rag",
+    "WAF": "waff",
+    "BLAKE": "blake",
+    "RS": "R S",
+    "HS": "H S",
+    "PS": "P S"
+  },
+  "chapters": [
+    {
+      "title": "开场：测试全绿的雷，和一个让防篡改失守的随机数",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "写业务代码时，加密、登录态和权限控制最容易埋雷。写错了照样测试全绿，直到审计或出事才发现底子全是空的。"
+        },
+        {
+          "speaker": "B",
+          "text": "先抛个反直觉的事。假设你很规范，上了现代标准 AES 二五六 GCM 认证加密，三十二字节密钥也从未泄露。"
+        },
+        {
+          "speaker": "B",
+          "text": "就因为疏忽，把同一个十二字节随机数 Nonce 用在了两条消息上。攻击者拿到这两条密文，不仅能推回明文，还能反算出防篡改认证密钥。"
+        },
+        {
+          "speaker": "B",
+          "text": "从此他不知道你的加密密钥，也能拿这个 Nonce 给任意篡改后的密文伪造合法签名，以后截获别的密文也能照抄伪造。"
+        },
+        {
+          "speaker": "A",
+          "text": "复用随机数漏明文我还能理解，连防篡改认证密钥都能反算出来？"
+        },
+        {
+          "speaker": "B",
+          "text": "两条密文就够，留到后面四个坑彻底拆开。"
+        },
+        {
+          "speaker": "A",
+          "text": "笔记开头提的那几个翻车现场也一样：存手机号抄 AES CBC 被打回，无状态 JWT 踢不掉人，内网写死静态密钥三年不敢换，文档分享把角色表写成满屏条件判断。"
+        },
+        {
+          "speaker": "B",
+          "text": "今天从单条密文聊到微服务内网和文档权限，跨度挺大，但核心就盯一件事：别再用写死、长期不变的信任，全换成短命、绑死上下文、随时能作废的凭证。"
+        }
+      ]
+    },
+    {
+      "title": "现代算法菜单：别自己发明，也别抄过时的",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "密码学第一条铁律：别自己发明算法，别混用老模式。后端百分之九十九的需求落在五个场景里。"
+        },
+        {
+          "speaker": "B",
+          "text": "先看存登录密码。首选 Argon2id，退一步选 bcrypt，绝不能用 MD5 或 SHA 二五六，加盐也不行。"
+        },
+        {
+          "speaker": "B",
+          "text": "那个 SHA 二五六本来就是为了算得越快越好，消费级显卡每秒几十亿次，拖库后带盐弱密码几分钟撞穿。"
+        },
+        {
+          "speaker": "A",
+          "text": "很多老项目还在用 bcrypt，新项目上 Argon2id 到底强在哪？"
+        },
+        {
+          "speaker": "B",
+          "text": "两个原笔记没展开的差别。先说吃内存：bcrypt 只占约四 KB，显卡照样堆并发撞；而 Argon2id 故意吃内存，OWASP 底线建议十九兆内存、两轮迭代。"
+        },
+        {
+          "speaker": "B",
+          "text": "生产一般调到单次登录五十到一百毫秒，正常用户无感，显卡显存直接爆掉，破解成本涨几百万倍。"
+        },
+        {
+          "speaker": "B",
+          "text": "另一个是 bcrypt 有七十二字节截断陷阱，超长密码后面会被悄悄截掉。而 Argon2id 没这毛病，标准 PHC 字符串连参数和盐一起存库，以后能平滑升级。"
+        },
+        {
+          "speaker": "B",
+          "text": "再看文件指纹和接口签名。算文件指纹淘汰已有碰撞的 MD5 和 SHA 一，直接上 SHA 二五六或更快的 BLAKE 三。"
+        },
+        {
+          "speaker": "B",
+          "text": "至于 Webhook 接口防篡改签名，别图省事自己把密钥拼在请求体前面算 SHA 二五六，老老实实用 HMAC SHA 二五六。"
+        },
+        {
+          "speaker": "A",
+          "text": "等等，好多老接口都是拼上密钥直接算 SHA 二五六的，这真有问题吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "有。那个 SHA 二五六底层结构存在长度扩展攻击，攻击者拿到哈希和原始长度，不用知道密钥就能往后追加内容算出合法新哈希。"
+        },
+        {
+          "speaker": "B",
+          "text": "而 HMAC 用内外两层哈希嵌套彻底堵死了这点。那个 BLAKE 三虽然也抗长度扩展，但对外对接 Webhook 还是 HMAC SHA 二五六最通用。"
+        },
+        {
+          "speaker": "B",
+          "text": "非对称签名，比如签 JWT 或证书，首选 Ed 二五五一九，需要传统合规兼容时选椭圆曲线二五六，比老的 RSA 两千零四十八快得多。"
+        },
+        {
+          "speaker": "A",
+          "text": "都是现代曲线，为什么你更偏向 Ed 二五五一九？"
+        },
+        {
+          "speaker": "B",
+          "text": "因为传统的 ECDSA 每次签名依赖高质量随机数，一旦复用或偏置会直接泄露私钥，当年索尼 PS 三就是这么翻车的。"
+        },
+        {
+          "speaker": "B",
+          "text": "虽然 RFC 六九七九能规避，但 Ed 二五五一九原生是确定性签名，公钥和私钥种子都只有三十二字节，签名六十四字节，极难配错。"
+        },
+        {
+          "speaker": "A",
+          "text": "回到敏感数据加密，AES CBC 都变成乱码了，审计为什么还打回？"
+        },
+        {
+          "speaker": "B",
+          "text": "乱码只防偷看，不防篡改。攻击者故意改密文几个字节发给服务端，CBC 要校验末尾填充字节，填充报错和业务报错不同，这就是填充预言机攻击。"
+        },
+        {
+          "speaker": "B",
+          "text": "攻击者盯着报错或耗时差异反复试探，能逐字节反推明文。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以敏感数据一律用 AEAD 认证加密，比如 AES 二五六 GCM 或 ChaCha 二十 Poly 一三零五。"
+        },
+        {
+          "speaker": "B",
+          "text": "它在加密同时算一个防篡改标签 Tag，解密先验 Tag，改一个比特直接报错，脏数据进不了业务代码。"
+        },
+        {
+          "speaker": "B",
+          "text": "不过我要挑原笔记 Go 代码的一个毛病。"
+        },
+        {
+          "speaker": "B",
+          "text": "代码里用 crypto 里的 rand 生成十二字节 Nonce 很干净，但调 gcm 的 Seal 时第四个参数传了 nil，漏掉了附加数据 AAD。"
+        },
+        {
+          "speaker": "A",
+          "text": "平时写示例确实都顺手传 nil，实战不传会怎样？"
+        },
+        {
+          "speaker": "B",
+          "text": "如果用户表的 api key 都用同一把密钥加密，攻击者拿到库写权限，把管理员那行密文整段复制到自己名下，再让系统解密。"
+        },
+        {
+          "speaker": "B",
+          "text": "密文和 Tag 都合法，不验 AAD 就会直接吐出管理员明文。"
+        },
+        {
+          "speaker": "B",
+          "text": "把 user id 加字段名作为 AAD 传进去，它不占存储却参与 Tag 计算，密文一跨行立刻校验失败。"
+        },
+        {
+          "speaker": "A",
+          "text": "那服务端全用 AES 二五六 GCM 就行了吗？那个 ChaCha 二十 Poly 一三零五什么时候用？"
+        },
+        {
+          "speaker": "B",
+          "text": "看硬件。服务器带 AES NI 加密指令集，跑 AES GCM 飞快。"
+        },
+        {
+          "speaker": "B",
+          "text": "没硬件加速的端侧或纯软件环境，ChaCha 二十 Poly 一三零五更快，且天然抗缓存时序攻击。"
+        },
+        {
+          "speaker": "B",
+          "text": "还有个上限后面聊 KMS 会真撞上：AES GCM 十二字节随机 Nonce。"
+        },
+        {
+          "speaker": "B",
+          "text": "按 NIST 规范同一把密钥别超二的三十二次方次，约四十二亿九千万条，再多有碰撞风险。"
+        },
+        {
+          "speaker": "B",
+          "text": "高并发单密钥要么定期换密钥，要么换二十四字节 Nonce 的 XChaCha 二十 Poly 一三零五，或者抗误用的 AES GCM SIV。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以写数据加密记住三条就稳了：一律用 AEAD，别忘填 AAD 绑定上下文，盯紧单密钥加密次数上限。"
+        }
+      ]
+    },
+    {
+      "title": "KMS 信封加密：那把三十二字节的密钥放哪？",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "加密写好了，那把三十二字节密钥放哪？写死在代码或环境变量里，一泄露就得重刷几千万条历史密文，平时根本不敢轮换。"
+        },
+        {
+          "speaker": "B",
+          "text": "每次读写都调云 KMS 接口也不行，网络延迟几到几十毫秒，有 QPS 限额，而且 KMS 通常只能加密几 KB 小数据，高并发直接卡死。"
+        },
+        {
+          "speaker": "B",
+          "text": "标准解法叫信封加密，两把密钥分工：主密钥 KEK 永远不出云 KMS 硬件模块。"
+        },
+        {
+          "speaker": "B",
+          "text": "加密时应用调 GenerateDataKey 拿到一把明文 DEK 和一份加密后的 DEK。"
+        },
+        {
+          "speaker": "B",
+          "text": "应用在本地内存用明文 DEK 飞快加密几 KB 甚至几个 GB 的数据，算完清掉内存明文，把业务密文和加密后的 DEK 一起落库。"
+        },
+        {
+          "speaker": "B",
+          "text": "解密时找 KMS 解开 DEK 再本地解密。"
+        },
+        {
+          "speaker": "A",
+          "text": "原笔记写应用本地随机生成 DEK 再发给 KMS 加密，直接调 GenerateDataKey 有什么区别？"
+        },
+        {
+          "speaker": "B",
+          "text": "直接调 GenerateDataKey 吃的是 KMS 硬件真随机源，省了应用层自己传明文 DEK 的风险。"
+        },
+        {
+          "speaker": "B",
+          "text": "另外原笔记把 KEK 和 DEK 轮换混在一起了。"
+        },
+        {
+          "speaker": "B",
+          "text": "轮换 KEK 时 KMS 保留旧版本解旧 DEK，合规要切旧数据只需调 ReEncrypt 重包几十字节的加密 DEK，不动几 GB 业务密文，零停机。"
+        },
+        {
+          "speaker": "B",
+          "text": "只有怀疑某把 DEK 本身泄露或逼近加密上限，才拿新 DEK 重加密业务数据。"
+        },
+        {
+          "speaker": "A",
+          "text": "那高并发解密不还是会打爆 KMS？笔记说可以把明文 DEK 在本地内存缓存五分钟，可这五分钟里吊销权限或者机器被导内存怎么办？"
+        },
+        {
+          "speaker": "B",
+          "text": "这就是性能和安全的取舍。只做解密缓存，权限吊销最多晚五分钟生效；更要注意写路径——如果缓存 DEK 拿来反复加密新数据，刚才说的二的三十二次方上限就真撞上了。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以写缓存绝不能只设五分钟 TTL，必须像 AWS Encryption SDK 那样把最大加密条数和字节数一起卡死，比如最多加密一千条就强制换新。"
+        },
+        {
+          "speaker": "B",
+          "text": "调 KMS 加解密 DEK 时还能传 Encryption Context。"
+        },
+        {
+          "speaker": "B",
+          "text": "比如租户 ID 和服务名，它就是 KMS 层的 AAD，偷了加密 DEK 换个上下文照样解不开。"
+        },
+        {
+          "speaker": "A",
+          "text": "说白了就是 KEK 锁硬件管权限和轮换，DEK 放内存扛吞吐，再用上下文和缓存双上限卡死边界。"
+        }
+      ]
+    },
+    {
+      "title": "用户登录态：Session、JWT 双 Token 与 OAuth 二点一",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "接下来看登录态：服务端 Redis Session 还是无状态 JWT？"
+        },
+        {
+          "speaker": "B",
+          "text": "原笔记有个我很喜欢的克制结论：单体或中小型微服务，直接用 Redis 不透明随机 Token 最省心。"
+        },
+        {
+          "speaker": "B",
+          "text": "退登、封号、改密码踢人全是删一条 Redis 记录，毫秒级生效，前端完全看不出里面存了什么。"
+        },
+        {
+          "speaker": "A",
+          "text": "我见过太多小团队就几个服务连着同一个 Redis，硬上 JWT 纯属找罪受。那 JWT 到底什么时候用？"
+        },
+        {
+          "speaker": "B",
+          "text": "跨团队大微服务、开放平台和边缘网关。下游拿认证中心 JWKS 端点的公钥，配合头部里的 kid 字段本地验签，不用每次回源查认证中心，轮换私钥也能零停机。"
+        },
+        {
+          "speaker": "A",
+          "text": "可大家吹 JWT 无状态，为了踢人又加 Redis 黑名单，刷新又要存 Refresh Token，绕一圈不又变回有状态了？"
+        },
+        {
+          "speaker": "B",
+          "text": "确实，生产里百分百无状态的登录 JWT 基本是伪命题。但双 Token 把状态查询频率和体量压到了极低。"
+        },
+        {
+          "speaker": "B",
+          "text": "第一把 Access Token 用 JWT，有效期压到五到十五分钟，本地高速验签。"
+        },
+        {
+          "speaker": "B",
+          "text": "第二把 Refresh Token 是存库的七到三十天随机串，开启刷新轮换，每用一次旧的立刻作废、发一对新的。"
+        },
+        {
+          "speaker": "B",
+          "text": "核心杀招是旧券重用检测：正常用户的旧券换过新券后，黑客拿偷来的旧券再来换，系统一看作废旧券被二次使用，立刻把整个会话家族全部作废，强制重登。"
+        },
+        {
+          "speaker": "A",
+          "text": "这有个生产大坑。"
+        },
+        {
+          "speaker": "A",
+          "text": "单页应用 SPA 或 App 里，Access Token 刚过期，五个并发请求同时报四零一。"
+        },
+        {
+          "speaker": "A",
+          "text": "一起拿旧 Refresh Token 刷新，服务端岂不是把正常用户踢飞了？"
+        },
+        {
+          "speaker": "B",
+          "text": "原笔记没提这个并发刷新竞态，自研双 Token 几乎都在这翻过车。"
+        },
+        {
+          "speaker": "B",
+          "text": "客户端必须加互斥锁或 single flight，同一时刻只放一个请求换 Token，其余挂起等新凭证重试。"
+        },
+        {
+          "speaker": "B",
+          "text": "服务端给刚换掉的旧券留几秒到十几秒短宽限期，宽限期内同设备并发重试，直接幂等返回刚才那套新 Token；过了窗口再重用才整族作废。"
+        },
+        {
+          "speaker": "A",
+          "text": "那产品要求一秒内强踢人呢？还有浏览器里 Token 放 localStorage 还是 Cookie？"
+        },
+        {
+          "speaker": "B",
+          "text": "强踢人在网关查极轻量 Redis 黑名单，只存被封 user id 或 jti，过期时间跟 Access Token 一样最多十五分钟，几乎不占内存。"
+        },
+        {
+          "speaker": "B",
+          "text": "浏览器里 Refresh Token 千万别扔 localStorage，防第三方脚本出 XSS 一行偷光。"
+        },
+        {
+          "speaker": "B",
+          "text": "优先放 HttpOnly、Secure 加 SameSite 等于 Lax 的 Cookie，顺手还能挡大部分 CSRF。"
+        },
+        {
+          "speaker": "B",
+          "text": "第三方登录和 AI Agent 授权走 OAuth 二点一。"
+        },
+        {
+          "speaker": "B",
+          "text": "严谨说它在 IETF 还是草案，但把 RFC 九七零零等近十年安全实践全收进去了，主流平台已按它落地。"
+        },
+        {
+          "speaker": "B",
+          "text": "它砍掉了把 Token 露在地址栏的 Implicit 模式和直接传明文密码的 ROPC 模式，统一收口到 Authorization Code 加 PKCE。"
+        },
+        {
+          "speaker": "A",
+          "text": "这个 PKCE 具体防的是哪一步被截胡？"
+        },
+        {
+          "speaker": "B",
+          "text": "防回调跳转时临时授权码 code 被截走。客户端先在本地生成随机暗号 code verifier，发授权只带它的哈希。"
+        },
+        {
+          "speaker": "B",
+          "text": "拿到 code 后再去后台带原始暗号换 Token，黑客没原始暗号换不到。"
+        },
+        {
+          "speaker": "A",
+          "text": "听下来登录态选型挺干脆的：中小系统用 Redis Session 最稳；上 JWT 就短 Access 配轮换 Refresh 并防住并发竞态。"
+        },
+        {
+          "speaker": "A",
+          "text": "对外授权认准 Authorization Code 加 PKCE。"
+        }
+      ]
+    },
+    {
+      "title": "工程里最致命的四个密码学与鉴权坑",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "现在集中排四个后果最严重的雷。第一个直接揭晓开场那个问题：AES GCM 复用 Nonce 为什么连防篡改认证密钥都会丢？把 GCM 拆两半看。"
+        },
+        {
+          "speaker": "B",
+          "text": "加密部分是计数器模式 CTR，本质流加密。"
+        },
+        {
+          "speaker": "B",
+          "text": "同密钥同 Nonce 生成相同密钥流，两条密文一异或，密钥流抵消，直接暴露明文异或，猜出协议头或 JSON 字段名明文就裸奔。"
+        },
+        {
+          "speaker": "B",
+          "text": "更狠的是认证部分 GHASH。那个 GCM 算标签时把密文切块，拿认证密钥算有限域多项式，再叠一层只跟 Nonce 有关的掩码。"
+        },
+        {
+          "speaker": "B",
+          "text": "两条消息复用 Nonce，掩码完全相同！"
+        },
+        {
+          "speaker": "B",
+          "text": "两个 Tag 一异或，掩码消掉，攻击者拿到关于认证密钥的多项式方程，毫秒级求根就能算出认证密钥，再代回算出这个 Nonce 的掩码。"
+        },
+        {
+          "speaker": "B",
+          "text": "从此他不知道 AES 密钥，也能用这个 Nonce 给任意篡改密文伪造合法 Tag，以后再截获别的合法密文也能照抄伪造。"
+        },
+        {
+          "speaker": "A",
+          "text": "好家伙，开场说的那事儿这就对上了。复用一次 Nonce，机密性和完整性同时归零。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以每次加密必须从 crypto 里的 rand 生成新 Nonce，大数据量靠信封加密换 DEK 或用 XChaCha 二十 Poly 一三零五。"
+        },
+        {
+          "speaker": "B",
+          "text": "第二个坑是快哈希存密码。刚才讲过显卡撞库，补个实战题：老库已经存了几百万条加盐 MD5 密码，怎么无痛迁到 Argon2id？"
+        },
+        {
+          "speaker": "B",
+          "text": "两招：一是用户下次登录校验旧哈希后，趁有明文原地用 Argon2id 重算覆盖。"
+        },
+        {
+          "speaker": "B",
+          "text": "二是离线把库里旧哈希整体再用 Argon2id 包一层，没登录的老账号也立刻受保护。"
+        },
+        {
+          "speaker": "A",
+          "text": "这招实用。第三个坑是 JWT 吧？有人把手机号塞进去，还有 alg none 漏洞，不过现在主流库不都默认拦了吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "那个 JWT 的 Payload 只是 Base 六四 URL 编码，不是加密，一行代码就能解码，别塞敏感字段。"
+        },
+        {
+          "speaker": "B",
+          "text": "验签算法上，主流库确实大多拦了 alg none，但实战还有更凶险的算法混淆攻击。"
+        },
+        {
+          "speaker": "B",
+          "text": "你用非对称 RS 二五六签发，公钥公开，攻击者把头部改成对称算法 HS 二五六。"
+        },
+        {
+          "speaker": "B",
+          "text": "然后他拿公开的公钥字符串当 HMAC 密钥伪造管理员 JWT。如果下游没写死算法白名单，验签库真拿公钥当对称密钥算通过了！"
+        },
+        {
+          "speaker": "B",
+          "text": "所以必须写死只认 EdDSA 或 RS 二五六。"
+        },
+        {
+          "speaker": "B",
+          "text": "第四个坑，直接用双等号比对 Webhook 签名或内部密钥。普通比较在第一个不等字节立刻返回，会漏微秒级耗时差，诱发时序攻击。"
+        },
+        {
+          "speaker": "A",
+          "text": "公网延迟抖动动辄几十毫秒，比对字符串那点纳秒或微秒级差异，黑客真测得出来吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "跨公网单次极难，但同云厂商同可用区网络噪声极低，几万次统计滤波完全测得出。"
+        },
+        {
+          "speaker": "B",
+          "text": "而且 Go 标准库的 subtle 的 ConstantTimeCompare 和 hmac 的 Equal 一行零成本，没必要赌噪声。"
+        },
+        {
+          "speaker": "B",
+          "text": "补个细节：它只保证等长时耗时恒定，不等长会立刻返回。"
+        },
+        {
+          "speaker": "B",
+          "text": "比对定长三十二字节 HMAC 无所谓，比对变长 API Key 应先把双方各算一遍 SHA 二五六再比，连长度都不漏。"
+        },
+        {
+          "speaker": "A",
+          "text": "四个坑听下来，最要命的都不是高深算法漏洞，全是用错姿势——复用随机数、不锁算法、拿双等号比签名。"
+        }
+      ]
+    },
+    {
+      "title": "进阶一：微服务零信任，用 SPIFFE 和双向认证干掉静态密钥",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "现在拉高视角到上百个微服务，聊开头那个配置文件写死内部接口密钥、三年不敢换的痛点。"
+        },
+        {
+          "speaker": "B",
+          "text": "传统内网靠边界防御：外网架防火墙和 WAF，进内网就默认都是自己人，明文 HTTP 或万年静态 Key。"
+        },
+        {
+          "speaker": "B",
+          "text": "云原生里只要边缘一个图片处理组件被攻破，黑客就能横向移动直连订单库和支付服务。"
+        },
+        {
+          "speaker": "B",
+          "text": "零信任原则很直白：内外网默认都不可信，每次调用都得验明正身。工业界标准方案是 SPIFFE 加 SPIRE，配合双向 TLS。"
+        },
+        {
+          "speaker": "B",
+          "text": "每个服务启动时，节点上的 SPIRE Agent 自动发一张带强身份的短效数字证书，叫 SVID，有效期通常一小时，后台静默续期，业务无感。"
+        },
+        {
+          "speaker": "B",
+          "text": "证书里写着标准 SPIFFE 身份标识，比如 prod 集群下 payment 命名空间的 checkout api。"
+        },
+        {
+          "speaker": "B",
+          "text": "订单调支付时握手互验证书，流量全程加密，支付服务百分之百确认对方身份，静态密钥彻底下岗。"
+        },
+        {
+          "speaker": "A",
+          "text": "鸡生蛋问题怎么破？节点上的 SPIRE Agent 凭什么相信本机进程真是订单服务？要是领证书还得配初始密码，不又回到静态密钥了？"
+        },
+        {
+          "speaker": "B",
+          "text": "这正是它最精妙的设计：工作负载证明，Workload Attestation。"
+        },
+        {
+          "speaker": "B",
+          "text": "进程不带任何静态密钥，直接连本地 Unix Domain Socket 找 Agent。"
+        },
+        {
+          "speaker": "B",
+          "text": "节点上的 Agent 通过内核接口查进程的 Linux UID、PID、cgroup 和二进制哈希。"
+        },
+        {
+          "speaker": "B",
+          "text": "再结合 Kubelet 校验 Pod 命名空间和 ServiceAccount，普通进程伪造不了，核验通过才发证。"
+        },
+        {
+          "speaker": "B",
+          "text": "而 Agent 自己靠云厂商签名实例元数据或 TPM 硬件向 SPIRE Server 完成节点证明，整条信任链从硬件扎到进程，全程零静态引导密钥。"
+        },
+        {
+          "speaker": "A",
+          "text": "我看服务网格文档，好多人以为上了双向认证内网就全安全了，其实它只管“你是谁”，不管“你能干嘛”吧？"
+        },
+        {
+          "speaker": "B",
+          "text": "对，分清认证和鉴权。双向认证管身份和链路加密。"
+        },
+        {
+          "speaker": "B",
+          "text": "至于订单服务能不能调退款接口，要交给服务网格策略或 OPA，读证书 SAN 字段里的 SPIFFE 身份做细粒度放行。"
+        }
+      ]
+    },
+    {
+      "title": "进阶二：RBAC 撑不住时的 Zanzibar 与收尾",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "压轴的是复杂文档权限。后台管理系统用 RBAC 很好使，但一做协作文档、云盘或企业级 AI 知识库 RAG，角色表很快崩溃。"
+        },
+        {
+          "speaker": "B",
+          "text": "比如架构设计文档在研发部文件夹里，部门成员自动继承查看权，同时单篇分享给外部顾问。"
+        },
+        {
+          "speaker": "B",
+          "text": "哪天同事调岗或顾问离职，向 AI 助手提问时 RAG 必须立刻过滤这篇文档，绝不能喂给大模型。"
+        },
+        {
+          "speaker": "A",
+          "text": "用 RBAC 硬写这种继承加单篇分享，很快沦为多表 JOIN 和满屏条件判断，改一处谁都不敢保证不漏权。"
+        },
+        {
+          "speaker": "B",
+          "text": "当年的 Google 为云盘和文档发了 Zanzibar 论文，开创基于关系的权限控制 ReBAC，开源常用 OpenFGA 和 SpiceDB。"
+        },
+        {
+          "speaker": "B",
+          "text": "它把所有权限统一存成关系图谱里的三元组：对象、关系、主体。"
+        },
+        {
+          "speaker": "B",
+          "text": "文件夹 viewer 是研发部成员，研发部包含这位同事，文档 parent 是文件夹，文档 viewer 还有外部顾问。"
+        },
+        {
+          "speaker": "B",
+          "text": "业务调 Check 就是看图上能不能走通。同事调岗只需删掉研发部包含他那一条边，顺着部门继承的几千篇文档权限瞬间全部断链。"
+        },
+        {
+          "speaker": "A",
+          "text": "原笔记说删一条边零秒内就在 RAG 过滤掉。可全球分布式权限引擎肯定有缓存和只读副本，刚删边就来查，不还是可能读到脏缓存泄密？"
+        },
+        {
+          "speaker": "B",
+          "text": "刚才聊 JWT 黑名单时纠结的矛盾在这儿又撞上了。"
+        },
+        {
+          "speaker": "B",
+          "text": "这就是 Zanzibar 论文里著名的新敌人问题：撤了某人权限后紧接着往文档写新机密，引擎读了旧快照就把新机密放给了被踢出的人。"
+        },
+        {
+          "speaker": "B",
+          "text": "而 Zanzibar 的解法叫 Zookie，编码了数据库快照时间戳的不透明令牌。每次文档更新或权限改动都生成新 Zookie 存下来。"
+        },
+        {
+          "speaker": "B",
+          "text": "查权限时业务方把 Zookie 递过去，要求评估快照至少不能比这个时间点更老。没动过的权限照样走缓存毫秒返回，刚改过的敏感文档强制对齐最新快照。"
+        },
+        {
+          "speaker": "A",
+          "text": "那落到企业级 RAG 里，员工可能对几十万篇文档有权限，向量检索前怎么过滤？总不能全拉清单吧？"
+        },
+        {
+          "speaker": "B",
+          "text": "全量拉 ListObjects 确实扛不住。"
+        },
+        {
+          "speaker": "B",
+          "text": "常见做法是先拿粗粒度租户元数据预过滤，向量召回前五十到一百篇候选。"
+        },
+        {
+          "speaker": "B",
+          "text": "再带上最新快照对应的 Zookie 调一次 BatchCheck 批量过滤，安全片段才喂给大模型。"
+        },
+        {
+          "speaker": "A",
+          "text": "聊完这五层，脉络一下通透了。不管底层加密、云上密钥，还是用户登录态、微服务内网和复杂文档权限，干的都是同一件事。"
+        },
+        {
+          "speaker": "A",
+          "text": "就是不断收紧信任边界、缩短秘密寿命，把静态写死的东西换成带上下文、能自动轮换、随时能撤回的动态凭证。"
+        },
+        {
+          "speaker": "B",
+          "text": "我补一句工程心法：安全只要靠人的自觉去维护——记得定期换密钥、记得别复用随机数、记得锁算法——早晚出事。"
+        },
+        {
+          "speaker": "B",
+          "text": "真正靠谱的架构，是把安全约束做成默认机制，让错的用法根本跑不通。"
+        },
+        {
+          "speaker": "B",
+          "text": "这一集把加密、密钥、身份和权限的地基打牢了。地基稳了之后，业务代码和广泛接入的 AI Agent 在运行期还会面对哪些真实攻击？"
+        },
+        {
+          "speaker": "B",
+          "text": "下次顺着继续阅读，咱们聊服务端安全攻防与 AI Agent 安全模型。"
+        }
+      ]
+    }
+  ]
+}

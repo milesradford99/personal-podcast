@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-02-cloudwego-netpoll/2026-12-04-02-cloudwego-netpoll.mp3",
+  "bytes": 9652562,
+  "duration": 1205.1,
+  "chapters": [
+    {
+      "title": "开场：不报错的串数据，和标准库撞上的两堵墙",
+      "startTime": 0.0,
+      "endTime": 163.84
+    },
+    {
+      "title": "架构换底：多核 Poller 与半包也能同步读的秘密",
+      "startTime": 163.84,
+      "endTime": 417.66
+    },
+    {
+      "title": "核心王牌：四指针 LinkBuffer 如何做到用户态零拷贝",
+      "startTime": 417.66,
+      "endTime": 616.49
+    },
+    {
+      "title": "实战选型与直接用 Netpoll 必踩的三个坑",
+      "startTime": 616.49,
+      "endTime": 863.0
+    },
+    {
+      "title": "源码深潜：LT 的取舍、矢量读写与两层对象缓存",
+      "startTime": 863.0,
+      "endTime": 1157.59
+    },
+    {
+      "title": "收尾：控制权的代价，以及下一站 gnet",
+      "startTime": 1157.59,
+      "endTime": 1205.06
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "9ebb9232c98b1d02ce8b6c6256fd8c47bf29915ddcf7c8a47c07fbeaf5acfffd",
+  "rendered_at": "2026-12-03T19:58:03+00:00"
+}

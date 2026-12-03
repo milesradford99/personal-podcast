@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-06-go-gc-memory/2026-12-04-06-go-gc-memory.mp3",
+  "bytes": 8551155,
+  "duration": 1067.5,
+  "chapters": [
+    {
+      "title": "开场：三个最反直觉的线上内存怪事",
+      "startTime": 0.0,
+      "endTime": 68.9
+    },
+    {
+      "title": "第一关：逃逸分析，能留在栈上就别惊动 GC",
+      "startTime": 68.9,
+      "endTime": 255.07
+    },
+    {
+      "title": "第二关：三级分配器，无锁、定格与免检通道",
+      "startTime": 255.07,
+      "endTime": 438.3
+    },
+    {
+      "title": "第三关：并发三色标记，STW 几十微秒为什么还抖",
+      "startTime": 438.3,
+      "endTime": 552.1
+    },
+    {
+      "title": "第四关：线上调优，GOGC、GOMEMLIMIT 与内存不降真相",
+      "startTime": 552.1,
+      "endTime": 831.25
+    },
+    {
+      "title": "第五关：混合写屏障、Green Tea GC 与不分代取舍",
+      "startTime": 831.25,
+      "endTime": 1067.52
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "d5ce93fbc5382e8c6c0fa53a4f6965e8714e9afb38cac4c25d40eed51af71c46",
+  "rendered_at": "2026-12-03T20:00:23+00:00"
+}
