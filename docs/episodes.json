@@ -2111,5 +2111,340 @@
       }
     ],
     "published_at": "2026-12-03T19:12:17+00:00"
+  },
+  {
+    "id": "2026-12-04-01-agent-harness",
+    "seq": 37,
+    "title": "Agent 架构与 Harness 工程：三十行循环之外的九成硬功夫",
+    "description": "剥开框架外壳，Agent 的内核只是一个不到三十行的 while 循环，真正决定它能不能上生产的，是外层用确定性代码搭起来的 Harness——从选型、工具设计、上下文治理，到四道安全护栏、持久化执行与子 Agent 拆分。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "02-Agent架构与Harness工程体系",
+        "url": "https://app.notion.com/p/423d45e526678139912cd5c522ea2609",
+        "last_edited": "2026-11-25T07:18:26Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-01-agent-harness/2026-12-04-01-agent-harness.mp3",
+    "bytes": 8925789,
+    "duration": 1114.3,
+    "chapters": [
+      {
+        "title": "开场：越武装越变傻的 Agent",
+        "startTime": 0.0,
+        "endTime": 66.46
+      },
+      {
+        "title": "拆穿神秘感：不到三十行的 while 循环与 Harness",
+        "startTime": 66.46,
+        "endTime": 243.66
+      },
+      {
+        "title": "选型克制：Workflow、Router 与自主 Agent",
+        "startTime": 243.66,
+        "endTime": 354.83
+      },
+      {
+        "title": "工具调用与 MCP：为什么三十个工具反而让它变傻",
+        "startTime": 354.83,
+        "endTime": 508.66
+      },
+      {
+        "title": "上下文工程：别把对话历史当垃圾桶，也别把缓存打穿",
+        "startTime": 508.66,
+        "endTime": 674.41
+      },
+      {
+        "title": "四道安全护栏：Demo 和生产的分水岭",
+        "startTime": 674.41,
+        "endTime": 875.34
+      },
+      {
+        "title": "进阶架构：持久化执行与多 Agent 的克制",
+        "startTime": 875.34,
+        "endTime": 1065.98
+      },
+      {
+        "title": "收尾：把控制权留在确定性代码手里",
+        "startTime": 1065.98,
+        "endTime": 1114.3
+      }
+    ],
+    "published_at": "2026-12-03T20:01:47+00:00"
+  },
+  {
+    "id": "2026-12-04-02-cloudwego-netpoll",
+    "seq": 38,
+    "title": "CloudWeGo Netpoll 源码精读：从零拷贝 LinkBuffer 到控制权的代价",
+    "description": "拆解字节跳动 CloudWeGo Netpoll 如何用多核 Poller、四指针 LinkBuffer 和矢量读写绕开 Go 标准库的长连接与 GC 瓶颈，以及直接上手时必须接住的释放、拷贝、超时与背压责任。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "02-字节CloudWeGo-Netpoll源码精读",
+        "url": "https://app.notion.com/p/423d45e5266781d9b447d3893d318d50",
+        "last_edited": "2026-11-25T11:26:40Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-02-cloudwego-netpoll/2026-12-04-02-cloudwego-netpoll.mp3",
+    "bytes": 9652562,
+    "duration": 1205.1,
+    "chapters": [
+      {
+        "title": "开场：不报错的串数据，和标准库撞上的两堵墙",
+        "startTime": 0.0,
+        "endTime": 163.84
+      },
+      {
+        "title": "架构换底：多核 Poller 与半包也能同步读的秘密",
+        "startTime": 163.84,
+        "endTime": 417.66
+      },
+      {
+        "title": "核心王牌：四指针 LinkBuffer 如何做到用户态零拷贝",
+        "startTime": 417.66,
+        "endTime": 616.49
+      },
+      {
+        "title": "实战选型与直接用 Netpoll 必踩的三个坑",
+        "startTime": 616.49,
+        "endTime": 863.0
+      },
+      {
+        "title": "源码深潜：LT 的取舍、矢量读写与两层对象缓存",
+        "startTime": 863.0,
+        "endTime": 1157.59
+      },
+      {
+        "title": "收尾：控制权的代价，以及下一站 gnet",
+        "startTime": 1157.59,
+        "endTime": 1205.06
+      }
+    ],
+    "published_at": "2026-12-03T20:01:47+00:00"
+  },
+  {
+    "id": "2026-12-04-03-crypto-zero-trust",
+    "seq": 39,
+    "title": "现代密码学工程与零信任鉴权：从 AEAD 到 Zanzibar",
+    "description": "从 AES 二五六 GCM 复用一次 Nonce 为何会让防篡改一起失守讲起，一路拆透现代加密算法、KMS 信封加密、双 Token 与 OAuth 二点一、SPIFFE 双向认证，以及应对复杂文档与 RAG 权限的 Google Zanzibar。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "02-现代密码学工程与零信任鉴权体系",
+        "url": "https://app.notion.com/p/423d45e5266781bcacd4f5c425896e54",
+        "last_edited": "2026-11-25T11:57:07Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-03-crypto-zero-trust/2026-12-04-03-crypto-zero-trust.mp3",
+    "bytes": 10437743,
+    "duration": 1303.1,
+    "chapters": [
+      {
+        "title": "开场：测试全绿的雷，和一个让防篡改失守的随机数",
+        "startTime": 0.0,
+        "endTime": 76.81
+      },
+      {
+        "title": "现代算法菜单：别自己发明，也别抄过时的",
+        "startTime": 76.81,
+        "endTime": 377.4
+      },
+      {
+        "title": "KMS 信封加密：那把三十二字节的密钥放哪？",
+        "startTime": 377.4,
+        "endTime": 530.29
+      },
+      {
+        "title": "用户登录态：Session、JWT 双 Token 与 OAuth 二点一",
+        "startTime": 530.29,
+        "endTime": 757.11
+      },
+      {
+        "title": "工程里最致命的四个密码学与鉴权坑",
+        "startTime": 757.11,
+        "endTime": 970.94
+      },
+      {
+        "title": "进阶一：微服务零信任，用 SPIFFE 和双向认证干掉静态密钥",
+        "startTime": 970.94,
+        "endTime": 1106.51
+      },
+      {
+        "title": "进阶二：RBAC 撑不住时的 Zanzibar 与收尾",
+        "startTime": 1106.51,
+        "endTime": 1303.1
+      }
+    ],
+    "published_at": "2026-12-03T20:01:47+00:00"
+  },
+  {
+    "id": "2026-12-04-04-os-boot",
+    "seq": 40,
+    "title": "操作系统启动与初始化：从通电第一条指令到百毫秒 MicroVM",
+    "description": "拆解 Linux 从通电、UEFI、GRUB、内核与 initramfs 到 systemd 的四棒接力，讲透服务托管、开机排障与救砖，以及容器和 MicroVM 为什么能把启动压到百毫秒。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "02-操作系统启动与初始化",
+        "url": "https://app.notion.com/p/423d45e5266781ef936cc9f8de7f0785",
+        "last_edited": "2026-11-25T03:39:16Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-04-os-boot/2026-12-04-04-os-boot.mp3",
+    "bytes": 8776979,
+    "duration": 1095.7,
+    "chapters": [
+      {
+        "title": "开场：两个鸡生蛋和百毫秒开机",
+        "startTime": 0.0,
+        "endTime": 54.52
+      },
+      {
+        "title": "第一棒 UEFI：内存还没通，第一条指令在哪跑",
+        "startTime": 54.52,
+        "endTime": 190.76
+      },
+      {
+        "title": "第二棒 GRUB：为什么现代 Linux 还不扔掉它",
+        "startTime": 190.76,
+        "endTime": 291.11
+      },
+      {
+        "title": "第三棒 Linux 内核与 initramfs：第二次自我解套",
+        "startTime": 291.11,
+        "endTime": 428.36
+      },
+      {
+        "title": "第四棒 systemd：一号进程的特权与并发启动",
+        "startTime": 428.36,
+        "endTime": 529.97
+      },
+      {
+        "title": "生产托管：把 nohup 换成二十行 Unit 文件",
+        "startTime": 529.97,
+        "endTime": 668.31
+      },
+      {
+        "title": "排障：从黑屏到紧急模式，定位卡在哪一棒",
+        "startTime": 668.31,
+        "endTime": 790.67
+      },
+      {
+        "title": "做减法：传统虚拟机、容器与百毫秒 MicroVM",
+        "startTime": 790.67,
+        "endTime": 916.58
+      },
+      {
+        "title": "进阶与收尾：sysctl 调优的坑，以及机器起不来怎么救砖",
+        "startTime": 916.58,
+        "endTime": 1095.7
+      }
+    ],
+    "published_at": "2026-12-03T20:01:47+00:00"
+  },
+  {
+    "id": "2026-12-04-05-io-models",
+    "seq": 41,
+    "title": "高性能网络编程与 IO 模型：单机如何扛住百万连接",
+    "description": "从等数据进内核、再搬进用户态这两步出发，拆解 epoll、Reactor 与 Go Netpoller、TCP 字节流分帧、零拷贝与 kTLS、io uring 及百万连接的五个 Linux 内核闸门。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "02-高性能网络编程与IO模型",
+        "url": "https://app.notion.com/p/423d45e526678129a6bde1d857e64637",
+        "last_edited": "2026-11-25T04:01:20Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-05-io-models/2026-12-04-05-io-models.mp3",
+    "bytes": 11552394,
+    "duration": 1442.3,
+    "chapters": [
+      {
+        "title": "开场：普通文件注册 epoll 为什么直接报错",
+        "startTime": 0.0,
+        "endTime": 198.74
+      },
+      {
+        "title": "从 select 到 epoll：ET 饥饿陷阱与惊群",
+        "startTime": 198.74,
+        "endTime": 477.64
+      },
+      {
+        "title": "Reactor 辨析、Go Netpoller 与优雅停机",
+        "startTime": 477.64,
+        "endTime": 706.97
+      },
+      {
+        "title": "应用层避坑：字节流分帧与连接假死",
+        "startTime": 706.97,
+        "endTime": 908.06
+      },
+      {
+        "title": "零拷贝家族与 HTTPS 下的 kTLS",
+        "startTime": 908.06,
+        "endTime": 1102.46
+      },
+      {
+        "title": "终极演进 io uring 与百万连接五个内核闸门",
+        "startTime": 1102.46,
+        "endTime": 1388.91
+      },
+      {
+        "title": "收尾与延伸",
+        "startTime": 1388.91,
+        "endTime": 1442.31
+      }
+    ],
+    "published_at": "2026-12-03T20:01:47+00:00"
+  },
+  {
+    "id": "2026-12-04-06-go-gc-memory",
+    "seq": 42,
+    "title": "Go 内存与 GC：从逃逸分析到 Green Tea GC",
+    "description": "沿着对象放哪儿、堆怎么分、垃圾怎么收、线上怎么调这条线，拆透 Go 逃逸分析、三级分配器、并发三色标记与混合写屏障、GOMEMLIMIT 防 OOM 实战，以及 Go 1.26 默认开启的 Green Tea GC。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "02-GC与内存分配机制",
+        "url": "https://app.notion.com/p/423d45e5266781de80dbf4d93da5917f",
+        "last_edited": "2026-11-25T03:28:06Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-06-go-gc-memory/2026-12-04-06-go-gc-memory.mp3",
+    "bytes": 8551155,
+    "duration": 1067.5,
+    "chapters": [
+      {
+        "title": "开场：三个最反直觉的线上内存怪事",
+        "startTime": 0.0,
+        "endTime": 68.9
+      },
+      {
+        "title": "第一关：逃逸分析，能留在栈上就别惊动 GC",
+        "startTime": 68.9,
+        "endTime": 255.07
+      },
+      {
+        "title": "第二关：三级分配器，无锁、定格与免检通道",
+        "startTime": 255.07,
+        "endTime": 438.3
+      },
+      {
+        "title": "第三关：并发三色标记，STW 几十微秒为什么还抖",
+        "startTime": 438.3,
+        "endTime": 552.1
+      },
+      {
+        "title": "第四关：线上调优，GOGC、GOMEMLIMIT 与内存不降真相",
+        "startTime": 552.1,
+        "endTime": 831.25
+      },
+      {
+        "title": "第五关：混合写屏障、Green Tea GC 与不分代取舍",
+        "startTime": 831.25,
+        "endTime": 1067.52
+      }
+    ],
+    "published_at": "2026-12-03T20:01:47+00:00"
   }
 ]

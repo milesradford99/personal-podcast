@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Thu, 03 Dec 2026 19:12:17 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 20:01:47 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -520,6 +520,90 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-03-zhuangzi-02.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Agent 架构与 Harness 工程：三十行循环之外的九成硬功夫</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-04-01-agent-harness</link>
+<description>剥开框架外壳，Agent 的内核只是一个不到三十行的 while 循环，真正决定它能不能上生产的，是外层用确定性代码搭起来的 Harness——从选型、工具设计、上下文治理，到四道安全护栏、持久化执行与子 Agent 拆分。</description>
+<content:encoded><![CDATA[<p>剥开框架外壳，Agent 的内核只是一个不到三十行的 while 循环，真正决定它能不能上生产的，是外层用确定性代码搭起来的 Harness——从选型、工具设计、上下文治理，到四道安全护栏、持久化执行与子 Agent 拆分。</p><p>章节</p><ul><li>00:00:00 开场：越武装越变傻的 Agent</li><li>00:01:06 拆穿神秘感：不到三十行的 while 循环与 Harness</li><li>00:04:03 选型克制：Workflow、Router 与自主 Agent</li><li>00:05:54 工具调用与 MCP：为什么三十个工具反而让它变傻</li><li>00:08:28 上下文工程：别把对话历史当垃圾桶，也别把缓存打穿</li><li>00:11:14 四道安全护栏：Demo 和生产的分水岭</li><li>00:14:35 进阶架构：持久化执行与多 Agent 的克制</li><li>00:17:45 收尾：把控制权留在确定性代码手里</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e526678139912cd5c522ea2609">02-Agent架构与Harness工程体系</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-04-01-agent-harness</guid>
+<pubDate>Thu, 03 Dec 2026 20:01:47 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-01-agent-harness/2026-12-04-01-agent-harness.mp3" length="8925789" type="audio/mpeg"/>
+<itunes:duration>00:18:34</itunes:duration>
+<itunes:episode>37</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-04-01-agent-harness.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>CloudWeGo Netpoll 源码精读：从零拷贝 LinkBuffer 到控制权的代价</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-04-02-cloudwego-netpoll</link>
+<description>拆解字节跳动 CloudWeGo Netpoll 如何用多核 Poller、四指针 LinkBuffer 和矢量读写绕开 Go 标准库的长连接与 GC 瓶颈，以及直接上手时必须接住的释放、拷贝、超时与背压责任。</description>
+<content:encoded><![CDATA[<p>拆解字节跳动 CloudWeGo Netpoll 如何用多核 Poller、四指针 LinkBuffer 和矢量读写绕开 Go 标准库的长连接与 GC 瓶颈，以及直接上手时必须接住的释放、拷贝、超时与背压责任。</p><p>章节</p><ul><li>00:00:00 开场：不报错的串数据，和标准库撞上的两堵墙</li><li>00:02:43 架构换底：多核 Poller 与半包也能同步读的秘密</li><li>00:06:57 核心王牌：四指针 LinkBuffer 如何做到用户态零拷贝</li><li>00:10:16 实战选型与直接用 Netpoll 必踩的三个坑</li><li>00:14:23 源码深潜：LT 的取舍、矢量读写与两层对象缓存</li><li>00:19:17 收尾：控制权的代价，以及下一站 gnet</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781d9b447d3893d318d50">02-字节CloudWeGo-Netpoll源码精读</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-04-02-cloudwego-netpoll</guid>
+<pubDate>Thu, 03 Dec 2026 20:01:47 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-02-cloudwego-netpoll/2026-12-04-02-cloudwego-netpoll.mp3" length="9652562" type="audio/mpeg"/>
+<itunes:duration>00:20:05</itunes:duration>
+<itunes:episode>38</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-04-02-cloudwego-netpoll.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>现代密码学工程与零信任鉴权：从 AEAD 到 Zanzibar</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-04-03-crypto-zero-trust</link>
+<description>从 AES 二五六 GCM 复用一次 Nonce 为何会让防篡改一起失守讲起，一路拆透现代加密算法、KMS 信封加密、双 Token 与 OAuth 二点一、SPIFFE 双向认证，以及应对复杂文档与 RAG 权限的 Google Zanzibar。</description>
+<content:encoded><![CDATA[<p>从 AES 二五六 GCM 复用一次 Nonce 为何会让防篡改一起失守讲起，一路拆透现代加密算法、KMS 信封加密、双 Token 与 OAuth 二点一、SPIFFE 双向认证，以及应对复杂文档与 RAG 权限的 Google Zanzibar。</p><p>章节</p><ul><li>00:00:00 开场：测试全绿的雷，和一个让防篡改失守的随机数</li><li>00:01:16 现代算法菜单：别自己发明，也别抄过时的</li><li>00:06:17 KMS 信封加密：那把三十二字节的密钥放哪？</li><li>00:08:50 用户登录态：Session、JWT 双 Token 与 OAuth 二点一</li><li>00:12:37 工程里最致命的四个密码学与鉴权坑</li><li>00:16:10 进阶一：微服务零信任，用 SPIFFE 和双向认证干掉静态密钥</li><li>00:18:26 进阶二：RBAC 撑不住时的 Zanzibar 与收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781bcacd4f5c425896e54">02-现代密码学工程与零信任鉴权体系</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-04-03-crypto-zero-trust</guid>
+<pubDate>Thu, 03 Dec 2026 20:01:47 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-03-crypto-zero-trust/2026-12-04-03-crypto-zero-trust.mp3" length="10437743" type="audio/mpeg"/>
+<itunes:duration>00:21:43</itunes:duration>
+<itunes:episode>39</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-04-03-crypto-zero-trust.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>操作系统启动与初始化：从通电第一条指令到百毫秒 MicroVM</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-04-04-os-boot</link>
+<description>拆解 Linux 从通电、UEFI、GRUB、内核与 initramfs 到 systemd 的四棒接力，讲透服务托管、开机排障与救砖，以及容器和 MicroVM 为什么能把启动压到百毫秒。</description>
+<content:encoded><![CDATA[<p>拆解 Linux 从通电、UEFI、GRUB、内核与 initramfs 到 systemd 的四棒接力，讲透服务托管、开机排障与救砖，以及容器和 MicroVM 为什么能把启动压到百毫秒。</p><p>章节</p><ul><li>00:00:00 开场：两个鸡生蛋和百毫秒开机</li><li>00:00:54 第一棒 UEFI：内存还没通，第一条指令在哪跑</li><li>00:03:10 第二棒 GRUB：为什么现代 Linux 还不扔掉它</li><li>00:04:51 第三棒 Linux 内核与 initramfs：第二次自我解套</li><li>00:07:08 第四棒 systemd：一号进程的特权与并发启动</li><li>00:08:49 生产托管：把 nohup 换成二十行 Unit 文件</li><li>00:11:08 排障：从黑屏到紧急模式，定位卡在哪一棒</li><li>00:13:10 做减法：传统虚拟机、容器与百毫秒 MicroVM</li><li>00:15:16 进阶与收尾：sysctl 调优的坑，以及机器起不来怎么救砖</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781ef936cc9f8de7f0785">02-操作系统启动与初始化</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-04-04-os-boot</guid>
+<pubDate>Thu, 03 Dec 2026 20:01:47 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-04-os-boot/2026-12-04-04-os-boot.mp3" length="8776979" type="audio/mpeg"/>
+<itunes:duration>00:18:15</itunes:duration>
+<itunes:episode>40</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-04-04-os-boot.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>高性能网络编程与 IO 模型：单机如何扛住百万连接</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-04-05-io-models</link>
+<description>从等数据进内核、再搬进用户态这两步出发，拆解 epoll、Reactor 与 Go Netpoller、TCP 字节流分帧、零拷贝与 kTLS、io uring 及百万连接的五个 Linux 内核闸门。</description>
+<content:encoded><![CDATA[<p>从等数据进内核、再搬进用户态这两步出发，拆解 epoll、Reactor 与 Go Netpoller、TCP 字节流分帧、零拷贝与 kTLS、io uring 及百万连接的五个 Linux 内核闸门。</p><p>章节</p><ul><li>00:00:00 开场：普通文件注册 epoll 为什么直接报错</li><li>00:03:18 从 select 到 epoll：ET 饥饿陷阱与惊群</li><li>00:07:57 Reactor 辨析、Go Netpoller 与优雅停机</li><li>00:11:46 应用层避坑：字节流分帧与连接假死</li><li>00:15:08 零拷贝家族与 HTTPS 下的 kTLS</li><li>00:18:22 终极演进 io uring 与百万连接五个内核闸门</li><li>00:23:08 收尾与延伸</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e526678129a6bde1d857e64637">02-高性能网络编程与IO模型</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-04-05-io-models</guid>
+<pubDate>Thu, 03 Dec 2026 20:01:47 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-05-io-models/2026-12-04-05-io-models.mp3" length="11552394" type="audio/mpeg"/>
+<itunes:duration>00:24:02</itunes:duration>
+<itunes:episode>41</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-04-05-io-models.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Go 内存与 GC：从逃逸分析到 Green Tea GC</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-04-06-go-gc-memory</link>
+<description>沿着对象放哪儿、堆怎么分、垃圾怎么收、线上怎么调这条线，拆透 Go 逃逸分析、三级分配器、并发三色标记与混合写屏障、GOMEMLIMIT 防 OOM 实战，以及 Go 1.26 默认开启的 Green Tea GC。</description>
+<content:encoded><![CDATA[<p>沿着对象放哪儿、堆怎么分、垃圾怎么收、线上怎么调这条线，拆透 Go 逃逸分析、三级分配器、并发三色标记与混合写屏障、GOMEMLIMIT 防 OOM 实战，以及 Go 1.26 默认开启的 Green Tea GC。</p><p>章节</p><ul><li>00:00:00 开场：三个最反直觉的线上内存怪事</li><li>00:01:08 第一关：逃逸分析，能留在栈上就别惊动 GC</li><li>00:04:15 第二关：三级分配器，无锁、定格与免检通道</li><li>00:07:18 第三关：并发三色标记，STW 几十微秒为什么还抖</li><li>00:09:12 第四关：线上调优，GOGC、GOMEMLIMIT 与内存不降真相</li><li>00:13:51 第五关：混合写屏障、Green Tea GC 与不分代取舍</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781de80dbf4d93da5917f">02-GC与内存分配机制</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-04-06-go-gc-memory</guid>
+<pubDate>Thu, 03 Dec 2026 20:01:47 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-04-06-go-gc-memory/2026-12-04-06-go-gc-memory.mp3" length="8551155" type="audio/mpeg"/>
+<itunes:duration>00:17:47</itunes:duration>
+<itunes:episode>42</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-04-06-go-gc-memory.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：测试全绿的雷，和一个让防篡改失守的随机数",
+      "startTime": 0.0,
+      "endTime": 76.81
+    },
+    {
+      "title": "现代算法菜单：别自己发明，也别抄过时的",
+      "startTime": 76.81,
+      "endTime": 377.4
+    },
+    {
+      "title": "KMS 信封加密：那把三十二字节的密钥放哪？",
+      "startTime": 377.4,
+      "endTime": 530.29
+    },
+    {
+      "title": "用户登录态：Session、JWT 双 Token 与 OAuth 二点一",
+      "startTime": 530.29,
+      "endTime": 757.11
+    },
+    {
+      "title": "工程里最致命的四个密码学与鉴权坑",
+      "startTime": 757.11,
+      "endTime": 970.94
+    },
+    {
+      "title": "进阶一：微服务零信任，用 SPIFFE 和双向认证干掉静态密钥",
+      "startTime": 970.94,
+      "endTime": 1106.51
+    },
+    {
+      "title": "进阶二：RBAC 撑不住时的 Zanzibar 与收尾",
+      "startTime": 1106.51,
+      "endTime": 1303.1
+    }
+  ]
+}

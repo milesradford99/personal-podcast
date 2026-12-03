@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：越武装越变傻的 Agent",
+      "startTime": 0.0,
+      "endTime": 66.46
+    },
+    {
+      "title": "拆穿神秘感：不到三十行的 while 循环与 Harness",
+      "startTime": 66.46,
+      "endTime": 243.66
+    },
+    {
+      "title": "选型克制：Workflow、Router 与自主 Agent",
+      "startTime": 243.66,
+      "endTime": 354.83
+    },
+    {
+      "title": "工具调用与 MCP：为什么三十个工具反而让它变傻",
+      "startTime": 354.83,
+      "endTime": 508.66
+    },
+    {
+      "title": "上下文工程：别把对话历史当垃圾桶，也别把缓存打穿",
+      "startTime": 508.66,
+      "endTime": 674.41
+    },
+    {
+      "title": "四道安全护栏：Demo 和生产的分水岭",
+      "startTime": 674.41,
+      "endTime": 875.34
+    },
+    {
+      "title": "进阶架构：持久化执行与多 Agent 的克制",
+      "startTime": 875.34,
+      "endTime": 1065.98
+    },
+    {
+      "title": "收尾：把控制权留在确定性代码手里",
+      "startTime": 1065.98,
+      "endTime": 1114.3
+    }
+  ]
+}
