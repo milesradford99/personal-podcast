@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Thu, 03 Dec 2026 07:16:44 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 10:17:55 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -450,6 +450,48 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-03-gusui-p1.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>《顾随诗词讲记》精读（二）：历代名家毒舌榜（驼庵诗话·分论全解）</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-03-gusui-p2</link>
+<description>精读《顾随诗词讲记》第二集：纵贯两千年古典诗词史，完整拆解《驼庵诗话·分论》，听顾随如何拿真性情与生命担荷力点评诗经、曹氏父子、陶渊明、初盛中晚唐、北宋词三宗、陆游、辛弃疾，直到王国维与纳兰性德。</description>
+<content:encoded><![CDATA[<p>精读《顾随诗词讲记》第二集：纵贯两千年古典诗词史，完整拆解《驼庵诗话·分论》，听顾随如何拿真性情与生命担荷力点评诗经、曹氏父子、陶渊明、初盛中晚唐、北宋词三宗、陆游、辛弃疾，直到王国维与纳兰性德。</p><p>章节</p><ul><li>00:00:00 第一章：先秦之真——《诗经》的软硬忍性与屈原、杜甫对照</li><li>00:04:43 第二章：魏晋风骨——睁着醒眼的曹操与华丽视觉的曹植</li><li>00:09:59 第三章：平凡的伟大——读陶渊明四十年</li><li>00:16:26 第四章：初唐到盛唐——朝气、静穆王维与李杜终极对照</li><li>00:24:43 第五章：中晚唐群像——韩柳、白居易诗眼、李贺通感，与为韩偓平反</li><li>00:29:48 第六章：北宋词的蜕变——词之一祖三宗</li><li>00:36:09 第七章：南宋双星与词坛流变——可爱的陆游、革命者辛弃疾、江西派与周邦彦</li><li>00:44:22 第八章：清代至近代的终结——王渔洋、郑板桥、黄景仁、王国维与纳兰</li></ul><p>参考</p><ul></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-03-gusui-p2</guid>
+<pubDate>Thu, 03 Dec 2026 10:17:55 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-03-gusui-p2/2026-12-03-gusui-p2.mp3" length="25275360" type="audio/mpeg"/>
+<itunes:duration>00:52:35</itunes:duration>
+<itunes:episode>32</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-03-gusui-p2.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>《顾随诗词讲记》精读（三）：先秦与唐诗专题解剖（驼庵说诗·上）</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-03-gusui-p3</link>
+<description>精读《顾随诗词讲记》第三集：完整拆解下编《驼庵说诗》前五篇重磅专题，深入《诗经·七月》、李白古体诗与《将进酒》、杜甫七绝、李贺之怪，以及全书最长的《论小李杜》上下篇。</description>
+<content:encoded><![CDATA[<p>精读《顾随诗词讲记》第三集：完整拆解下编《驼庵说诗》前五篇重磅专题，深入《诗经·七月》、李白古体诗与《将进酒》、杜甫七绝、李贺之怪，以及全书最长的《论小李杜》上下篇。</p><p>章节</p><ul><li>00:00:00 第一章：《诗经》谈片（上）——叙事诗为什么最难写，与《七月》的三大奇迹</li><li>00:03:58 第二章：《诗经》谈片（下）——《七月》《鸱鸮》《东山》与乱世“变雅”</li><li>00:06:56 第三章：太白古体诗（上）——重解“入乎其内，出乎其外”</li><li>00:11:01 第四章：太白古体诗（下）——《乌夜啼》对比《君子于役》，与狠批《将进酒》</li><li>00:15:47 第五章：论杜甫七绝——真山水的心扉与《武侯祠堂》的担荷</li><li>00:20:21 第六章：说长吉诗之怪——鬼怪刺激不如人情味永</li><li>00:23:40 第七章：论小李杜（上）·杜牧——撕开风流面具下的热衷与眼热</li><li>00:30:00 第八章：论小李杜（下）·李商隐——《锦瑟》梦的朦胧美与“沉下去再出来”</li></ul><p>参考</p><ul></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-03-gusui-p3</guid>
+<pubDate>Thu, 03 Dec 2026 10:17:55 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-03-gusui-p3/2026-12-03-gusui-p3.mp3" length="17699275" type="audio/mpeg"/>
+<itunes:duration>00:36:49</itunes:duration>
+<itunes:episode>33</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-03-gusui-p3.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>《顾随诗词讲记》精读（四）：宋词、王国维与诗学终章（驼庵说诗·下）</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-03-gusui-p4</link>
+<description>精读《顾随诗词讲记》第四集（终章）：完整拆解下编《驼庵说诗》后七篇，涵括宋诗略说、蒋捷竹山词、王国维境界说与孤高词作、三篇诗学短论，以及古代不受禅佛影响的六大诗人。</description>
+<content:encoded><![CDATA[<p>精读《顾随诗词讲记》第四集（终章）：完整拆解下编《驼庵说诗》后七篇，涵括宋诗略说、蒋捷竹山词、王国维境界说与孤高词作、三篇诗学短论，以及古代不受禅佛影响的六大诗人。</p><p>章节</p><ul><li>00:00:00 第一章：宋诗略说（上）——唐人重感，宋人重观</li><li>00:04:36 第二章：宋诗略说（下）——野狐精王安石、才人苏轼与“二手诗人”黄庭坚</li><li>00:08:58 第三章：说竹山词（上）——有眼有血的蒋捷，与爱的两种诗境</li><li>00:13:33 第四章：说竹山词（下）——“穷而不贫”、贫与瘟，以及谭叫天摘胡子</li><li>00:16:20 第五章：论王静安（上）·境界说我见——挑刺“无我之境”与动静同心圆</li><li>00:21:11 第六章：论王静安（下）·静安词与孤高悲剧——铁的神经与“给药包糖”</li><li>00:24:42 第七章：三篇诗学短论合璧——知觉情、三层境界与“无垂不缩”</li><li>00:29:36 第八章：终章——古代不受禅佛影响的六大诗人，与“开合变化”</li></ul><p>参考</p><ul></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-03-gusui-p4</guid>
+<pubDate>Thu, 03 Dec 2026 10:17:55 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-03-gusui-p4/2026-12-03-gusui-p4.mp3" length="16935728" type="audio/mpeg"/>
+<itunes:duration>00:35:14</itunes:duration>
+<itunes:episode>34</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-03-gusui-p4.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
