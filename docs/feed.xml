@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Thu, 03 Dec 2026 10:17:55 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 19:12:17 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -492,6 +492,34 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-03-gusui-p4.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>《庄子今注今译》精读（一）：从尼采到北冥大鱼——序言导读与《逍遥游》全解</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-03-zhuangzi-01</link>
+<description>精读陈鼓应《庄子今注今译（最新修订版）》第一集：从陈鼓应经由尼采与存在主义走进庄子的生命历程切入，完整拆解内篇第一《逍遥游》全三章，用大白话讲透鲲鹏、六月息、小大之辩、无待、许由让天下、藐姑射山神人以及惠施的大葫芦与大樗树。</description>
+<content:encoded><![CDATA[<p>精读陈鼓应《庄子今注今译（最新修订版）》第一集：从陈鼓应经由尼采与存在主义走进庄子的生命历程切入，完整拆解内篇第一《逍遥游》全三章，用大白话讲透鲲鹏、六月息、小大之辩、无待、许由让天下、藐姑射山神人以及惠施的大葫芦与大樗树。</p><p>章节</p><ul><li>00:00:00 第一章：经由尼采走进庄子——陈鼓应与这本《庄子今注今译》</li><li>00:06:11 第二章：北冥大鱼与九万里旋风——“怒而飞”和“六月息”的真相</li><li>00:13:05 第三章：小大之辩——蝉、麻雀、朝菌、灵龟，与郭象的千古误读</li><li>00:21:40 第四章：人生四重境界——从世俗精英、宋荣子、列子到“无待”</li><li>00:29:15 第五章：尧让天下于许由——“名者实之宾”与越俎代庖</li><li>00:33:44 第六章：藐姑射山神人——“心智聋盲”与连叔的毒舌反击</li><li>00:40:38 第七章：惠施与庄子（一）——五石大葫芦与“不龟手之药”的商业思维课</li><li>00:46:31 第八章：惠施与庄子（二）——大樗树、“无用之用”与全篇收束</li></ul><p>参考</p><ul></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-03-zhuangzi-01</guid>
+<pubDate>Thu, 03 Dec 2026 19:12:17 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-03-zhuangzi-01/2026-12-03-zhuangzi-01.mp3" length="25139664" type="audio/mpeg"/>
+<itunes:duration>00:52:19</itunes:duration>
+<itunes:episode>35</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-03-zhuangzi-01.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>《庄子今注今译》精读（二）：《齐物论》（上）——听见天籁，走出“是非”的死胡同</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-03-zhuangzi-02</link>
+<description>精读陈鼓应《庄子今注今译（最新修订版）》第二集，完整拆解内篇第二《齐物论》前三章：从南郭子綦“吾丧我”与人籁地籁天籁的震撼反转出发，解剖“魂交形开、日以心斗”与“行进如驰、终身役役”的精神内耗，揪出病根“成心”与“道隐于小成”，并讲透“莫若以明”与“道枢环中”的破局心法。</description>
+<content:encoded><![CDATA[<p>精读陈鼓应《庄子今注今译（最新修订版）》第二集，完整拆解内篇第二《齐物论》前三章：从南郭子綦“吾丧我”与人籁地籁天籁的震撼反转出发，解剖“魂交形开、日以心斗”与“行进如驰、终身役役”的精神内耗，揪出病根“成心”与“道隐于小成”，并讲透“莫若以明”与“道枢环中”的破局心法。</p><p>章节</p><ul><li>00:00:00 第一章：刚讲完“小大之辩”，为什么转头就讲“齐物”？——南郭子綦“吾丧我”</li><li>00:06:23 第二章：听见天籁——大块噫气、万窍怒号，与“幕后发动者是谁”</li><li>00:13:10 第三章：风停了，为什么人心停不下来？——“百家争鸣”与心斗解剖</li><li>00:20:49 第四章：身体里的“真君”与“行进如驰”——为什么忙了一辈子还是空的？</li><li>00:28:55 第五章：是非的病根——“成心”大纠偏与“人言不如小鸟叫”</li><li>00:33:32 第六章：道隐于小成，言隐于荣华——儒墨互喷的死结，与“莫若以明”</li><li>00:37:53 第七章：站进门轴的圆心——“彼是方生”、“照之于天”与“道枢环中”</li></ul><p>参考</p><ul></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-03-zhuangzi-02</guid>
+<pubDate>Thu, 03 Dec 2026 19:12:17 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-03-zhuangzi-02/2026-12-03-zhuangzi-02.mp3" length="22050737" type="audio/mpeg"/>
+<itunes:duration>00:45:53</itunes:duration>
+<itunes:episode>36</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-03-zhuangzi-02.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
