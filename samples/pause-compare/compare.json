@@ -1,0 +1,23 @@
+{
+  "episode": "2026-12-02-go-gmp",
+  "chapters": 3,
+  "words": [
+    {"speaker": "B", "text": "容器里一定要对齐 GOMAXPROCS，不然调度器会数错核。"},
+    {"speaker": "A", "text": "那个 QUIC 协议跑在 UDP 上，握手比 TCP 快。"},
+    {"speaker": "B", "text": "主动关闭的一方，会在 TIME WAIT 状态里等两倍的 MSL。"},
+    {"speaker": "A", "text": "进程收到 SIGTERM 以后，先停止接新请求。"},
+    {"speaker": "B", "text": "非阻塞读返回 EAGAIN，说明现在没数据可读。"},
+    {"speaker": "A", "text": "配置写成 JSON，日志写成 JSONL，一行一条。"},
+    {"speaker": "B", "text": "这台机器是 NUMA 架构，跨节点访问内存更慢。"},
+    {"speaker": "A", "text": "事务就是 BEGIN、UPDATE、COMMIT，出错就 ROLLBACK。"}
+  ],
+  "polyphones": [
+    {"speaker": "B", "text": "调度器负责调度协程，调用系统调用时线程会被卡住。"},
+    {"speaker": "A", "text": "参数调优要先测量，不要凭感觉调大调小。"},
+    {"speaker": "B", "text": "失败了就重试，重试三次还不行，就重新建立长连接。"},
+    {"speaker": "A", "text": "日志里这一行说明，执行到第几行就挂了，银行的行长也看不懂。"},
+    {"speaker": "B", "text": "转发请求之前先校验参数，空闲连接放回连接池。"},
+    {"speaker": "A", "text": "降级以后转化率下降了，差别不大，但还是要处理。"},
+    {"speaker": "B", "text": "这个角色的数据藏在一个冲突的分支里，背压一大就卡死。"}
+  ]
+}

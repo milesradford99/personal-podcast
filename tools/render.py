@@ -37,12 +37,26 @@ BUILD = ROOT / "build"
 EPISODES_DIR = ROOT / "episodes"
 INDEX_FILE = DOCS / "episodes.json"
 RATE = 24000
-LINE_GAP = 0.3       # 换人说话前的停顿（每句的首尾静音已裁掉，这就是实际停顿）
-SAME_SPK_GAP = 0.3   # 同一个人连续两句、且被拆开合成时
-CHAPTER_GAP = 1.2
-# 裁掉 edge-tts 每段自带的首尾静音，停顿才能精确控制（抢话、思考停顿才有效果）
-TRIM = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.04,areverse,"
-        "silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse")
+# 句间停顿（秒）。每句合成后首尾静音会裁掉，只留约 0.04 + 0.12 秒，实际听到的停顿再多这么一点。
+# podcast.json 的 "pauses" 可以覆盖其中任意一项；稿子里单句写 "gap" 仍然优先。
+PAUSES = {
+    "sentence": 0.25,       # 同一个人，句号、感叹号之后
+    "question": 0.3,        # 同一个人，问号之后
+    "clause": 0.15,         # 同一个人，分号之后（或一行以逗号收尾、下一行接着说）
+    "line": 0.35,           # 同一个人，换了一行（相当于换段）
+    "turn": 0.3,            # 换人说话
+    "turn_question": 0.4,   # 换人，且上一句是问句：留出“想一下”的时间
+    "interrupt": 0.05,      # 换人，上一句以破折号收尾（被打断）
+    "chapter": 1.2,         # 换章
+    **CONFIG.get("pauses", {}),
+}
+CHAPTER_GAP = PAUSES["chapter"]
+# 裁掉每句自带的首尾静音，停顿才能精确控制（抢话、思考停顿才有效果）。
+# 句尾多留一点（0.12 秒）再淡出，免得收尾的轻声被切得太硬，听着像和下一句连读。
+TRIM = ("silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.04,areverse,"
+        "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.12,"
+        "afade=t=in:d=0.04,areverse")
+PRONOUNCE_FILE = ROOT / "pronounce.json"
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{2,80}$")
 
 
@@ -79,8 +93,6 @@ async def tts_edge(text, voice, rate, pitch, out_mp3):
 
 
 QWEN_DIR = ROOT / "build" / "qwen" / "out"
-# 同一个人连续的话合并合成的字数上限。原来 150，长句里音色会慢慢漂；降到 90。
-MERGE_MAX = 90
 
 
 def qwen_sampling():
@@ -107,29 +119,104 @@ async def synth_line(i, line, voices, tmp, backend, sem, ep_id=None):
     return wav
 
 
+# 句末标点（可带后引号、后括号）。省略号不算句末：它表示犹豫，留给模型自己处理。
+SENT_RE = re.compile(r".+?(?:[。？！；?!;]+[”’」』）)]*|$)", re.S)
+LATIN_START = re.compile(r"^[\s\"“'‘（(]*[A-Za-z]")
+
+
+def split_sentences(text):
+    """按句末标点切开。英文开头的句子并回前一句：Qwen 克隆在英文开头的句子上容易变声。"""
+    out = []
+    for m in SENT_RE.finditer(text):
+        s = m.group(0).strip()
+        if not s:
+            continue
+        if out and LATIN_START.match(s):
+            out[-1] += s
+        else:
+            out.append(s)
+    return out or [text]
+
+
+def _tail(text):
+    t = text.rstrip("”’」』）) ")
+    return t[-1:] if t else ""
+
+
+_pron_cache = {}
+
+
+def pronounce_map(ep=None):
+    """读音词典：pronounce.json 的 words（全局）加上 episode.json 的 pronounce（本集），本集优先。"""
+    if "global" not in _pron_cache:
+        data = json.loads(PRONOUNCE_FILE.read_text(encoding="utf-8")) if PRONOUNCE_FILE.exists() else {}
+        _pron_cache["global"] = data
+    words = dict(_pron_cache["global"].get("words", {}))
+    words.update((ep or {}).get("pronounce", {}))
+    return words
+
+
+def known_letters():
+    pronounce_map()
+    return set(_pron_cache["global"].get("letters", []))
+
+
+def apply_pronounce(text, words):
+    """只在送去合成前替换，稿子本身不改。最长的词先匹配；英文词按整词匹配、区分大小写。"""
+    if not words:
+        return text
+    keys = sorted(words, key=len, reverse=True)
+    pat = "|".join(
+        (r"(?<![A-Za-z0-9_])" + re.escape(k) + r"(?![A-Za-z0-9_])") if re.search(r"[A-Za-z0-9]", k) else re.escape(k)
+        for k in keys)
+    return re.sub(pat, lambda m: words[m.group(0)], text)
+
+
 def merge_turns(ep):
-    """同一个人连续说的几句，没有单独指定停顿和语速的，合成一次。
-    edge-tts 一次读完一整段，句间语调是连贯的；逐句合成每句都像重新起调，听着像念稿。"""
+    """把稿子拆成逐句合成的单元，并算好每句之前的停顿（item["pause"]，秒）。
+
+    以前同一个人连续的几句合成一次，句号处停多久全由模型决定，实测只有 0.05 到 0.2 秒，
+    听着像两句连读。现在按句末标点切开逐句合成，停顿由 PAUSES 精确控制。
+    返回 [(章节序号, line)]，line["text"] 是替换过读音词典的合成文本，line["script"] 是原文。"""
+    words = pronounce_map(ep)
     flat = []
     for ci, ch in enumerate(ep["chapters"]):
         for line in ch["lines"]:
             text = line.get("text", "").strip()
             if not text:
                 continue
-            prev = flat[-1] if flat else None
-            if (prev and prev[0] == ci and prev[1]["speaker"] == line["speaker"]
-                    and "gap" not in line and "rate" not in line and "pitch" not in line
-                    and "rate" not in prev[1] and "pitch" not in prev[1]
-                    and len(prev[1]["text"]) + len(text) <= MERGE_MAX):
-                prev[1]["text"] += text
-            else:
-                flat.append((ci, dict(line, text=text)))
+            for k, sent in enumerate(split_sentences(text)):
+                prev = flat[-1][1] if flat else None
+                if prev is None:
+                    pause = None
+                elif flat[-1][0] != ci:
+                    pause = PAUSES["chapter"]
+                elif k == 0 and "gap" in line:  # 脚本可指定停顿：抢话用 0.05，思考用 0.8
+                    pause = line["gap"]
+                else:
+                    end = _tail(prev["script"])
+                    if prev["speaker"] != line["speaker"]:
+                        pause = (PAUSES["turn_question"] if end in "？?" else
+                                 PAUSES["interrupt"] if end in "—-" else PAUSES["turn"])
+                    elif k == 0:
+                        pause = max(PAUSES["line"], PAUSES["question"]) if end in "？?" else PAUSES["line"]
+                    else:
+                        pause = (PAUSES["question"] if end in "？?" else
+                                 PAUSES["clause"] if end in "；;，,、：:" else PAUSES["sentence"])
+                flat.append((ci, dict(line, text=apply_pronounce(sent, words), script=sent, pause=pause)))
     return flat
+
+
+# 中文 TTS 容易读错的多音字（技术稿里常见的那些）。lint 只列出含这些字的词，提醒试听时留意。
+POLYPHONES = "调重行长传处空降差转载曾背称藏率散角校卡供冲倒折朝"
+POLY_SECOND = "行率"  # 这几个字多在词尾（运行、执行、效率），取它和前一个字
+CAPS_RE = re.compile(r"(?<![A-Za-z0-9_])[A-Z][A-Z0-9]{2,}(?![A-Za-z0-9_])")
 
 
 def lint(ep):
     """朗读稿里容易读错的地方（只提醒，不拦）"""
-    out = []
+    out, words, letters = [], pronounce_map(ep), known_letters()
+    caps, poly = {}, {}
     for ch in ep["chapters"]:
         for line in ch["lines"]:
             t = line.get("text", "")
@@ -137,10 +224,29 @@ def lint(ep):
                 out.append(f"阿拉伯数字「{m}」：{t[:20]}")
             for m in re.findall(r"(?<![A-Za-z])[A-Za-z](?![A-Za-z0-9-])", t):
                 out.append(f"单个字母「{m}」：{t[:20]}")
-            if re.match(r"^[\s\"“'‘（(]*[A-Za-z]", t):
+            if LATIN_START.match(t):
                 out.append(f"英文开头（Qwen 克隆在这种句子上容易变声，前面加几个中文字）：{t[:20]}")
+            else:
+                for s in [x.strip() for x in SENT_RE.findall(t)][1:]:
+                    if LATIN_START.match(s):
+                        out.append(f"句中有英文开头的句子（会和上一句合在一起合成，句间停顿变短）：{s[:20]}")
             if len(t) > 80:
                 out.append(f"句子太长（{len(t)} 字）：{t[:20]}")
+            for m in CAPS_RE.findall(t):
+                if m not in words and m not in letters:
+                    caps[m] = caps.get(m, 0) + 1
+            said = apply_pronounce(t, words)
+            for m in re.finditer(f"[{POLYPHONES}]", said):
+                w = said[m.start() - 1:m.end()] if m.group(0) in POLY_SECOND and m.start() else said[m.start():m.end() + 1]
+                if re.fullmatch(r"[\u4e00-\u9fff]+", w):
+                    poly[w] = poly.get(w, 0) + 1
+    for m, n in caps.items():
+        out.append(f"全大写单词「{m}」×{n} 会被逐个字母读：要整词读就在 pronounce.json 的 words 里写读法"
+                   f"（如 \"QUIC\": \"quick\"），确实按字母读就加进 letters")
+    if poly:
+        top = sorted(poly.items(), key=lambda x: -x[1])
+        out.append("多音字（试听时留意，读错的在 pronounce.json 里换同音字）：" +
+                   "、".join(f"{w}×{n}" if n > 1 else w for w, n in top[:40]) + ("…" if len(top) > 40 else ""))
     return out
 
 
@@ -162,24 +268,16 @@ async def render_episode(ep, backend):
                 write_silence(gaps[sec], sec)
             return gaps[sec]
 
-        parts, starts, t, prev_ch, prev_spk = [], {}, 0.0, None, None
+        parts, starts, t = [], {}, 0.0
         for (ci, line), wav in zip(flat, wavs):
-            if prev_ch is not None:
-                if ci != prev_ch:
-                    sec = CHAPTER_GAP
-                elif "gap" in line:  # 脚本可指定停顿：抢话用 0.05，思考用 0.8
-                    sec = line["gap"]
-                else:
-                    sec = SAME_SPK_GAP if line["speaker"] == prev_spk else LINE_GAP
-                g = gap_file(sec)
+            if line["pause"] is not None:
+                g = gap_file(line["pause"])
                 parts.append(g)
                 t += wav_seconds(g)
-            prev_spk = line["speaker"]
             if ci not in starts:
                 starts[ci] = t
             parts.append(wav)
             t += wav_seconds(wav)
-            prev_ch = ci
         total = t
 
         listing = tmp / "list.txt"
