@@ -1,0 +1,51 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-03-zhuangzi-01/2026-12-03-zhuangzi-01.mp3",
+  "bytes": 25139664,
+  "duration": 3139.0,
+  "chapters": [
+    {
+      "title": "第一章：经由尼采走进庄子——陈鼓应与这本《庄子今注今译》",
+      "startTime": 0.0,
+      "endTime": 371.37
+    },
+    {
+      "title": "第二章：北冥大鱼与九万里旋风——“怒而飞”和“六月息”的真相",
+      "startTime": 371.37,
+      "endTime": 785.11
+    },
+    {
+      "title": "第三章：小大之辩——蝉、麻雀、朝菌、灵龟，与郭象的千古误读",
+      "startTime": 785.11,
+      "endTime": 1300.29
+    },
+    {
+      "title": "第四章：人生四重境界——从世俗精英、宋荣子、列子到“无待”",
+      "startTime": 1300.29,
+      "endTime": 1755.87
+    },
+    {
+      "title": "第五章：尧让天下于许由——“名者实之宾”与越俎代庖",
+      "startTime": 1755.87,
+      "endTime": 2024.78
+    },
+    {
+      "title": "第六章：藐姑射山神人——“心智聋盲”与连叔的毒舌反击",
+      "startTime": 2024.78,
+      "endTime": 2438.03
+    },
+    {
+      "title": "第七章：惠施与庄子（一）——五石大葫芦与“不龟手之药”的商业思维课",
+      "startTime": 2438.03,
+      "endTime": 2791.0
+    },
+    {
+      "title": "第八章：惠施与庄子（二）——大樗树、“无用之用”与全篇收束",
+      "startTime": 2791.0,
+      "endTime": 3138.96
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "7dbbf733cd971cd427ad28ba598afde822238df2edeef2a2c08b6095644993f2",
+  "rendered_at": "2026-12-03T15:27:55+00:00"
+}
