@@ -1,0 +1,51 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-03-gusui-p4/2026-12-03-gusui-p4.mp3",
+  "bytes": 16935728,
+  "duration": 2114.5,
+  "chapters": [
+    {
+      "title": "第一章：宋诗略说（上）——唐人重感，宋人重观",
+      "startTime": 0.0,
+      "endTime": 276.14
+    },
+    {
+      "title": "第二章：宋诗略说（下）——野狐精王安石、才人苏轼与“二手诗人”黄庭坚",
+      "startTime": 276.14,
+      "endTime": 538.3
+    },
+    {
+      "title": "第三章：说竹山词（上）——有眼有血的蒋捷，与爱的两种诗境",
+      "startTime": 538.3,
+      "endTime": 813.89
+    },
+    {
+      "title": "第四章：说竹山词（下）——“穷而不贫”、贫与瘟，以及谭叫天摘胡子",
+      "startTime": 813.89,
+      "endTime": 980.27
+    },
+    {
+      "title": "第五章：论王静安（上）·境界说我见——挑刺“无我之境”与动静同心圆",
+      "startTime": 980.27,
+      "endTime": 1271.26
+    },
+    {
+      "title": "第六章：论王静安（下）·静安词与孤高悲剧——铁的神经与“给药包糖”",
+      "startTime": 1271.26,
+      "endTime": 1482.1
+    },
+    {
+      "title": "第七章：三篇诗学短论合璧——知觉情、三层境界与“无垂不缩”",
+      "startTime": 1482.1,
+      "endTime": 1776.56
+    },
+    {
+      "title": "第八章：终章——古代不受禅佛影响的六大诗人，与“开合变化”",
+      "startTime": 1776.56,
+      "endTime": 2114.49
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "2898aa964fc685370ca36a8a35bdcc3dbaa6d9c5048295f00668ba4b798d93ab",
+  "rendered_at": "2026-12-03T10:17:22+00:00"
+}

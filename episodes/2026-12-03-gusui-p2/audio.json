@@ -1,0 +1,51 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-03-gusui-p2/2026-12-03-gusui-p2.mp3",
+  "bytes": 25275360,
+  "duration": 3155.9,
+  "chapters": [
+    {
+      "title": "第一章：先秦之真——《诗经》的软硬忍性与屈原、杜甫对照",
+      "startTime": 0.0,
+      "endTime": 283.93
+    },
+    {
+      "title": "第二章：魏晋风骨——睁着醒眼的曹操与华丽视觉的曹植",
+      "startTime": 283.93,
+      "endTime": 599.21
+    },
+    {
+      "title": "第三章：平凡的伟大——读陶渊明四十年",
+      "startTime": 599.21,
+      "endTime": 986.24
+    },
+    {
+      "title": "第四章：初唐到盛唐——朝气、静穆王维与李杜终极对照",
+      "startTime": 986.24,
+      "endTime": 1483.2
+    },
+    {
+      "title": "第五章：中晚唐群像——韩柳、白居易诗眼、李贺通感，与为韩偓平反",
+      "startTime": 1483.2,
+      "endTime": 1788.18
+    },
+    {
+      "title": "第六章：北宋词的蜕变——词之一祖三宗",
+      "startTime": 1788.18,
+      "endTime": 2169.72
+    },
+    {
+      "title": "第七章：南宋双星与词坛流变——可爱的陆游、革命者辛弃疾、江西派与周邦彦",
+      "startTime": 2169.72,
+      "endTime": 2662.66
+    },
+    {
+      "title": "第八章：清代至近代的终结——王渔洋、郑板桥、黄景仁、王国维与纳兰",
+      "startTime": 2662.66,
+      "endTime": 3155.93
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "058f7248e84cedb0f62a3095942cd7960abe11c18a4d0a4b6c79c7220ddee300",
+  "rendered_at": "2026-12-03T10:15:19+00:00"
+}

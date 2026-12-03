@@ -8,35 +8,36 @@
     "total_pages": 278,
     "approx_chars": 201000
   },
-  "target_minutes_per_episode": "130-150",
   "episodes": [
     {
       "id": "2026-12-03-gusui-p1",
       "part": 1,
       "title": "《顾随诗词讲记》精读（一）：诗心与诗法（序跋、总论与补编全解）",
       "coverage": "代序（序p.1-5）、后记与重版后记（p.272-278）、驼庵诗话·总论之部（一至十四，p.3-76）、补编（一至五，p.145-153）",
-      "status": "in_progress"
+      "status": "published",
+      "duration_minutes": 93.5,
+      "release_url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-03-gusui-p1/2026-12-03-gusui-p1.mp3"
     },
     {
       "id": "2026-12-03-gusui-p2",
       "part": 2,
       "title": "《顾随诗词讲记》精读（二）：历代名家毒舌榜（驼庵诗话·分论全解）",
       "coverage": "驼庵诗话·分论之部（一至十八，p.77-144）",
-      "status": "pending"
+      "status": "script_ready"
     },
     {
       "id": "2026-12-03-gusui-p3",
       "part": 3,
       "title": "《顾随诗词讲记》精读（三）：先秦与唐诗专题解剖（驼庵说诗·上）",
       "coverage": "《诗经》谈片、太白古体诗散论、论杜甫七绝、说长吉诗之怪、论小李杜上下篇（p.157-215）",
-      "status": "pending"
+      "status": "script_ready"
     },
     {
       "id": "2026-12-03-gusui-p4",
       "part": 4,
       "title": "《顾随诗词讲记》精读（四）：宋词、王国维与诗学终章（驼庵说诗·下）",
       "coverage": "宋诗略说、说竹山词、论王静安两篇、知·觉·情、欣赏·纪录·理想、漫议S氏论中国诗、古代不受禅佛影响的六大诗人（p.216-271）",
-      "status": "pending"
+      "status": "script_ready"
     }
   ]
 }

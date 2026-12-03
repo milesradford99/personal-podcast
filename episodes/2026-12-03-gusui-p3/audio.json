@@ -1,0 +1,51 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-03-gusui-p3/2026-12-03-gusui-p3.mp3",
+  "bytes": 17699275,
+  "duration": 2209.8,
+  "chapters": [
+    {
+      "title": "第一章：《诗经》谈片（上）——叙事诗为什么最难写，与《七月》的三大奇迹",
+      "startTime": 0.0,
+      "endTime": 238.45
+    },
+    {
+      "title": "第二章：《诗经》谈片（下）——《七月》《鸱鸮》《东山》与乱世“变雅”",
+      "startTime": 238.45,
+      "endTime": 416.51
+    },
+    {
+      "title": "第三章：太白古体诗（上）——重解“入乎其内，出乎其外”",
+      "startTime": 416.51,
+      "endTime": 661.22
+    },
+    {
+      "title": "第四章：太白古体诗（下）——《乌夜啼》对比《君子于役》，与狠批《将进酒》",
+      "startTime": 661.22,
+      "endTime": 947.74
+    },
+    {
+      "title": "第五章：论杜甫七绝——真山水的心扉与《武侯祠堂》的担荷",
+      "startTime": 947.74,
+      "endTime": 1221.35
+    },
+    {
+      "title": "第六章：说长吉诗之怪——鬼怪刺激不如人情味永",
+      "startTime": 1221.35,
+      "endTime": 1420.69
+    },
+    {
+      "title": "第七章：论小李杜（上）·杜牧——撕开风流面具下的热衷与眼热",
+      "startTime": 1420.69,
+      "endTime": 1800.77
+    },
+    {
+      "title": "第八章：论小李杜（下）·李商隐——《锦瑟》梦的朦胧美与“沉下去再出来”",
+      "startTime": 1800.77,
+      "endTime": 2209.84
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "b10337a3e2d79c35778d5f4d6a608022a173a26284f55540515f4a429cffa91b",
+  "rendered_at": "2026-12-03T10:16:24+00:00"
+}
