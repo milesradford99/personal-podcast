@@ -47,6 +47,15 @@ def kaggle(*args, check=True):
     return r.stdout
 
 
+def push_kernel(kdir):
+    # kaggle CLI 推送失败（例如并发 batch GPU 会话达上限）仍可能返回退出码 0，必须校验输出
+    out = kaggle("kernels", "push", "-p", str(kdir)).strip()
+    print(out, flush=True)
+    low = out.lower()
+    if "kernel push error" in low or "successfully pushed" not in low:
+        sys.exit(f"Kaggle kernel 推送失败：{out}")
+
+
 def clean_env():
     # Actions 会把没设置的 secret 变成空字符串，空变量会干扰 kaggle CLI 选认证方式
     for k in ("KAGGLE_USERNAME", "KAGGLE_KEY", "KAGGLE_API_TOKEN"):
@@ -99,7 +108,7 @@ def main():
         "dataset_sources": [], "competition_sources": [], "kernel_sources": [],
     }), encoding="utf-8")
     print("Kaggle GPU 额度：", kaggle("quota", check=False).strip(), flush=True)
-    print(kaggle("kernels", "push", "-p", str(kdir)))
+    push_kernel(kdir)
     time.sleep(30)
     deadline = time.time() + 5 * 3600
     while True:

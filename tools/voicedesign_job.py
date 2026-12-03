@@ -5,7 +5,7 @@ import asyncio, base64, json, shutil, subprocess, sys, tarfile, time
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import render
-from kaggle_job import kaggle, clean_env, kaggle_user
+from kaggle_job import kaggle, clean_env, kaggle_user, push_kernel
 
 ROOT = render.ROOT
 CFG = json.loads((ROOT / "samples" / "voicedesign" / "voices.json").read_text(encoding="utf-8"))
@@ -31,7 +31,7 @@ def main():
         "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
         "dataset_sources": [], "competition_sources": [], "kernel_sources": [],
     }), encoding="utf-8")
-    print(kaggle("kernels", "push", "-p", str(kdir)))
+    push_kernel(kdir)
     time.sleep(30)
     deadline = time.time() + 5 * 3600
     while True:
