@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：三个让人抓狂的线上现场",
+      "startTime": 0.0,
+      "endTime": 77.89
+    },
+    {
+      "title": "索引的真相：聚簇、回表与最左前缀",
+      "startTime": 77.89,
+      "endTime": 293.52
+    },
+    {
+      "title": "一条更新怎么落盘：缓存池、两阶段提交与双写缓冲",
+      "startTime": 293.52,
+      "endTime": 512.05
+    },
+    {
+      "title": "并发读写为什么不互相卡死：MVCC 与当前读",
+      "startTime": 512.05,
+      "endTime": 660.0
+    },
+    {
+      "title": "锁与死锁：为什么改两条不同主键也能锁死",
+      "startTime": 660.0,
+      "endTime": 850.52
+    },
+    {
+      "title": "高可用：主从复制、延迟与组复制",
+      "startTime": 850.52,
+      "endTime": 1010.63
+    },
+    {
+      "title": "凌晨两点排障动线与线上 DDL 深水区",
+      "startTime": 1010.63,
+      "endTime": 1178.75
+    },
+    {
+      "title": "深分页优化与分库分表的克制",
+      "startTime": 1178.75,
+      "endTime": 1289.2
+    },
+    {
+      "title": "收尾：看清代价与继续深挖",
+      "startTime": 1289.2,
+      "endTime": 1350.08
+    }
+  ]
+}

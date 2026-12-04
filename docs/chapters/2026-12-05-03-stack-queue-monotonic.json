@@ -1,0 +1,35 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：波峰过后的怪异内存与变慢的无锁队列",
+      "startTime": 0.0,
+      "endTime": 114.1
+    },
+    {
+      "title": "Go 切片队列的暗坑与环形复用",
+      "startTime": 114.1,
+      "endTime": 363.46
+    },
+    {
+      "title": "单调栈：只存下标，让未来给现在宣判",
+      "startTime": 363.46,
+      "endTime": 581.39
+    },
+    {
+      "title": "单调队列：队尾踢弱者，队头踢过期",
+      "startTime": 581.39,
+      "endTime": 745.58
+    },
+    {
+      "title": "高并发环形队列、Go channel 真相与无锁陷阱",
+      "startTime": 745.58,
+      "endTime": 1064.23
+    },
+    {
+      "title": "双栈队列的均摊账本与尾延迟真相",
+      "startTime": 1064.23,
+      "endTime": 1224.59
+    }
+  ]
+}

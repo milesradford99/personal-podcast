@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：流量全拦在门外，网关却先挂了",
+      "startTime": 0.0,
+      "endTime": 128.38
+    },
+    {
+      "title": "四种经典算法：工程选型的直觉与盲区",
+      "startTime": 128.38,
+      "endTime": 343.15
+    },
+    {
+      "title": "走向分布式：Redis 加 Lua 的原子性与隐藏细节",
+      "startTime": 343.15,
+      "endTime": 598.08
+    },
+    {
+      "title": "实战四个大坑：为什么网关会被四二九反杀",
+      "startTime": 598.08,
+      "endTime": 837.77
+    },
+    {
+      "title": "高并发突围：本地配额池与自适应限流",
+      "startTime": 837.77,
+      "endTime": 1068.58
+    },
+    {
+      "title": "大模型新战场：两阶段 Token 桶与并发控制",
+      "startTime": 1068.58,
+      "endTime": 1275.37
+    },
+    {
+      "title": "收尾与延伸",
+      "startTime": 1275.37,
+      "endTime": 1337.21
+    }
+  ]
+}

@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Thu, 03 Dec 2026 20:01:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 19:50:08 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -604,6 +604,90 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-04-06-go-gc-memory.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>MySQL 八深度原理与高可用：把 InnoDB 的五块拼图串起来</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-05-01-mysql8-ha</link>
+<description>从改不同主键死锁、余额一百加十变两百一、五千万行大表第六十五次加列撞天花板三个线上现场切入，串起 InnoDB 索引、日志落盘与双写缓冲、MVCC、锁机制、高可用复制与排障实战。</description>
+<content:encoded><![CDATA[<p>从改不同主键死锁、余额一百加十变两百一、五千万行大表第六十五次加列撞天花板三个线上现场切入，串起 InnoDB 索引、日志落盘与双写缓冲、MVCC、锁机制、高可用复制与排障实战。</p><p>章节</p><ul><li>00:00:00 开场：三个让人抓狂的线上现场</li><li>00:01:17 索引的真相：聚簇、回表与最左前缀</li><li>00:04:53 一条更新怎么落盘：缓存池、两阶段提交与双写缓冲</li><li>00:08:32 并发读写为什么不互相卡死：MVCC 与当前读</li><li>00:11:00 锁与死锁：为什么改两条不同主键也能锁死</li><li>00:14:10 高可用：主从复制、延迟与组复制</li><li>00:16:50 凌晨两点排障动线与线上 DDL 深水区</li><li>00:19:38 深分页优化与分库分表的克制</li><li>00:21:29 收尾：看清代价与继续深挖</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e526678106b4efe78e528ff599">02-MySQL8深度原理与高可用</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-05-01-mysql8-ha</guid>
+<pubDate>Fri, 04 Dec 2026 19:50:08 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-05-01-mysql8-ha/2026-12-05-01-mysql8-ha.mp3" length="10813983" type="audio/mpeg"/>
+<itunes:duration>00:22:30</itunes:duration>
+<itunes:episode>43</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-05-01-mysql8-ha.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>消息队列架构与存算分离：从游标陷阱到无状态演进</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-05-02-mq-architecture</link>
+<description>从一段看似规范却会静默丢消息的 Kafka 消费代码切入，围绕分区与位点游标这把双刃剑，拆透防丢防重保序、线上四大高频坑、Kafka 百万吞吐底层，以及 KRaft、RocketMQ Pop 消费与现代存算分离的架构演进。</description>
+<content:encoded><![CDATA[<p>从一段看似规范却会静默丢消息的 Kafka 消费代码切入，围绕分区与位点游标这把双刃剑，拆透防丢防重保序、线上四大高频坑、Kafka 百万吞吐底层，以及 KRaft、RocketMQ Pop 消费与现代存算分离的架构演进。</p><p>章节</p><ul><li>00:00:00 开场：一段看似规范却静默丢消息的代码</li><li>00:02:09 核心模型与务实选型：Kafka 还是 RocketMQ</li><li>00:04:27 不丢、不重、有序：实战防线与隐藏暗坑</li><li>00:10:10 线上最常踩的四个大坑与救火套路</li><li>00:14:26 底层深挖：Kafka 百万吞吐、KRaft 与 Pop 消费</li><li>00:18:14 终局演进：冷热分层、彻底存算分离与收束</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781b9b9d2f930adc83213">04-消息队列架构与存算分离</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-05-02-mq-architecture</guid>
+<pubDate>Fri, 04 Dec 2026 19:50:08 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-05-02-mq-architecture/2026-12-05-02-mq-architecture.mp3" length="10308321" type="audio/mpeg"/>
+<itunes:duration>00:21:27</itunes:duration>
+<itunes:episode>44</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-05-02-mq-architecture.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>栈、队列与单调结构：从切片内存滞留到无锁缓存行</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-05-03-stack-queue-monotonic</link>
+<description>从一行常见的 Go 切片出队引发的内存滞留聊起，串起环形数组复用、单调栈与单调队列的淘汰直觉、Go channel 与无锁队列的伪共享陷阱，以及双栈均摊复杂度背后的尾延迟真相。</description>
+<content:encoded><![CDATA[<p>从一行常见的 Go 切片出队引发的内存滞留聊起，串起环形数组复用、单调栈与单调队列的淘汰直觉、Go channel 与无锁队列的伪共享陷阱，以及双栈均摊复杂度背后的尾延迟真相。</p><p>章节</p><ul><li>00:00:00 开场：波峰过后的怪异内存与变慢的无锁队列</li><li>00:01:54 Go 切片队列的暗坑与环形复用</li><li>00:06:03 单调栈：只存下标，让未来给现在宣判</li><li>00:09:41 单调队列：队尾踢弱者，队头踢过期</li><li>00:12:25 高并发环形队列、Go channel 真相与无锁陷阱</li><li>00:17:44 双栈队列的均摊账本与尾延迟真相</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781a9ab49d37ad1c1f40b">02-栈队列与单调结构</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-05-03-stack-queue-monotonic</guid>
+<pubDate>Fri, 04 Dec 2026 19:50:08 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-05-03-stack-queue-monotonic/2026-12-05-03-stack-queue-monotonic.mp3" length="9808761" type="audio/mpeg"/>
+<itunes:duration>00:20:24</itunes:duration>
+<itunes:episode>45</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-05-03-stack-queue-monotonic.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>分布式限流系统设计：从令牌桶到大模型 Token 治理</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-05-04-distributed-ratelimit</link>
+<description>为什么把超载流量全挡在门外回四二九，网关自己反而一分钟就瘫痪了？从单机令牌桶到 Redis 加 Lua，再到热 Key 拆桶、重试风暴、本地配额池、自适应过载保护与大模型两阶段 Token 扣减，拆透分布式限流的每一层工程权衡。</description>
+<content:encoded><![CDATA[<p>为什么把超载流量全挡在门外回四二九，网关自己反而一分钟就瘫痪了？从单机令牌桶到 Redis 加 Lua，再到热 Key 拆桶、重试风暴、本地配额池、自适应过载保护与大模型两阶段 Token 扣减，拆透分布式限流的每一层工程权衡。</p><p>章节</p><ul><li>00:00:00 开场：流量全拦在门外，网关却先挂了</li><li>00:02:08 四种经典算法：工程选型的直觉与盲区</li><li>00:05:43 走向分布式：Redis 加 Lua 的原子性与隐藏细节</li><li>00:09:58 实战四个大坑：为什么网关会被四二九反杀</li><li>00:13:57 高并发突围：本地配额池与自适应限流</li><li>00:17:48 大模型新战场：两阶段 Token 桶与并发控制</li><li>00:21:15 收尾与延伸</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e52667812197d7d1b5e73d8de7">03-分布式限流系统设计</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-05-04-distributed-ratelimit</guid>
+<pubDate>Fri, 04 Dec 2026 19:50:08 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-05-04-distributed-ratelimit/2026-12-05-04-distributed-ratelimit.mp3" length="10710866" type="audio/mpeg"/>
+<itunes:duration>00:22:17</itunes:duration>
+<itunes:episode>46</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-05-04-distributed-ratelimit.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>RAG 检索工程与 Eval 评测闭环：把黑盒拆开，告别玄学调优</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-05-05-rag-eval-loop</link>
+<description>半小时搭好的 RAG Demo 为什么一上线就翻车？从版面解析、父子文档与上下文帽子，到混合检索、交叉精排、前置权限陷阱，再到两天就能跑起来的 Eval 评测闭环与进阶选型，把检索增强生成从玄学变成可定位的工程。</description>
+<content:encoded><![CDATA[<p>半小时搭好的 RAG Demo 为什么一上线就翻车？从版面解析、父子文档与上下文帽子，到混合检索、交叉精排、前置权限陷阱，再到两天就能跑起来的 Eval 评测闭环与进阶选型，把检索增强生成从玄学变成可定位的工程。</p><p>章节</p><ul><li>00:00:00 开场：半小时搭完 Demo，为什么上线就翻车</li><li>00:03:17 解析与切片：八成翻车在进考场之前</li><li>00:06:52 混合检索与精排：既要找得全，又要挑得准</li><li>00:11:01 上线底线：权限过滤、多轮改写与引用溯源</li><li>00:13:33 Eval 评测闭环：告别“改一处坏十处”的玄学</li><li>00:17:20 进阶选型与收尾：Agentic RAG、GraphRAG 与克制的工程观</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781609a20dd82066ba78a">03-RAG检索工程与Eval评测闭环</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-05-05-rag-eval-loop</guid>
+<pubDate>Fri, 04 Dec 2026 19:50:08 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-05-05-rag-eval-loop/2026-12-05-05-rag-eval-loop.mp3" length="10080549" type="audio/mpeg"/>
+<itunes:duration>00:20:58</itunes:duration>
+<itunes:episode>47</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-05-05-rag-eval-loop.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>gnet 事件循环与 gopool 协程池精读：守住那条所有权边界</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-05-06-gnet-gopool</link>
+<description>拆解 Go 百万级长连接黄金搭档 gnet 与 gopool：从两个标准库正常、事件循环里必炸的线上事故切入，深挖多核 Reactor、共享六十四 KB 读缓冲、eventfd 合并唤醒、EAGAIN 写满退化，以及无界链表背后的 OOM 背压陷阱。</description>
+<content:encoded><![CDATA[<p>拆解 Go 百万级长连接黄金搭档 gnet 与 gopool：从两个标准库正常、事件循环里必炸的线上事故切入，深挖多核 Reactor、共享六十四 KB 读缓冲、eventfd 合并唤醒、EAGAIN 写满退化，以及无界链表背后的 OOM 背压陷阱。</p><p>章节</p><ul><li>00:00:00 开场：标准库里正常、事件循环里就是事故的两个写法</li><li>00:01:29 定位与选型：有了标准库和 Netpoll，为什么还要 gnet</li><li>00:03:24 gnet 的多核骨架与拆包陷阱</li><li>00:06:46 三条实战铁律：回收开场的两个事故</li><li>00:09:22 深挖 gnet 底层：六十四 KB 内存账与 eventfd 跨协程唤醒</li><li>00:14:01 看懂 gopool：协程只要两 KB，为什么还要协程池</li><li>00:18:08 收尾：守住边界，以及下次聊什么</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e5266781aa9df7d48d289d9d9e">03-gnet事件循环与gopool协程池精读</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-05-06-gnet-gopool</guid>
+<pubDate>Fri, 04 Dec 2026 19:50:08 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-05-06-gnet-gopool/2026-12-05-06-gnet-gopool.mp3" length="9245147" type="audio/mpeg"/>
+<itunes:duration>00:19:14</itunes:duration>
+<itunes:episode>48</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-05-06-gnet-gopool.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

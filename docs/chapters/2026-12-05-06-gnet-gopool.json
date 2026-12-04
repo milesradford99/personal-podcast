@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：标准库里正常、事件循环里就是事故的两个写法",
+      "startTime": 0.0,
+      "endTime": 89.58
+    },
+    {
+      "title": "定位与选型：有了标准库和 Netpoll，为什么还要 gnet",
+      "startTime": 89.58,
+      "endTime": 204.99
+    },
+    {
+      "title": "gnet 的多核骨架与拆包陷阱",
+      "startTime": 204.99,
+      "endTime": 406.31
+    },
+    {
+      "title": "三条实战铁律：回收开场的两个事故",
+      "startTime": 406.31,
+      "endTime": 562.12
+    },
+    {
+      "title": "深挖 gnet 底层：六十四 KB 内存账与 eventfd 跨协程唤醒",
+      "startTime": 562.12,
+      "endTime": 841.58
+    },
+    {
+      "title": "看懂 gopool：协程只要两 KB，为什么还要协程池",
+      "startTime": 841.58,
+      "endTime": 1088.15
+    },
+    {
+      "title": "收尾：守住边界，以及下次聊什么",
+      "startTime": 1088.15,
+      "endTime": 1154.19
+    }
+  ]
+}
