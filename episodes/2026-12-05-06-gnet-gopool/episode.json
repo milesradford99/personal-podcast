@@ -1,0 +1,577 @@
+{
+  "id": "2026-12-05-06-gnet-gopool",
+  "title": "gnet 事件循环与 gopool 协程池精读：守住那条所有权边界",
+  "description": "拆解 Go 百万级长连接黄金搭档 gnet 与 gopool：从两个标准库正常、事件循环里必炸的线上事故切入，深挖多核 Reactor、共享六十四 KB 读缓冲、eventfd 合并唤醒、EAGAIN 写满退化，以及无界链表背后的 OOM 背压陷阱。",
+  "format": "双人精读",
+  "pronounce": {
+    "SO": "S O",
+    "REUSEPORT": "reuse port",
+    "EPOLLIN": "epoll in",
+    "EPOLLOUT": "epoll out",
+    "EINVAL": "E inval",
+    "EVFILT": "ev filt",
+    "USER": "user",
+    "IM": "I M",
+    "BSD": "B S D"
+  },
+  "sources": [
+    {
+      "title": "03-gnet事件循环与gopool协程池精读",
+      "url": "https://app.notion.com/p/423d45e5266781aa9df7d48d289d9d9e",
+      "last_edited": "2026-11-25T11:30:29Z"
+    }
+  ],
+  "chapters": [
+    {
+      "title": "开场：标准库里正常、事件循环里就是事故的两个写法",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "先看两个真实的线上事故。假设你接手了一个十万级长连接的推送网关，底层跑 gnet，压测 QPS 飞快。"
+        },
+        {
+          "speaker": "B",
+          "text": "上线没两天，有同学在收包回调 OnTraffic 里顺手加了一次五十毫秒的 MySQL 查询。这种写法在标准库里完全正常吧？"
+        },
+        {
+          "speaker": "A",
+          "text": "太正常了。标准库一条连接一个协程，查五十毫秒数据库，顶多这一个请求慢五十毫秒，别人不受影响。"
+        },
+        {
+          "speaker": "B",
+          "text": "但在 gnet 里，就这五十毫秒，同属这个事件循环的几万条长连接瞬间集体卡死，收不到包也发不出去。"
+        },
+        {
+          "speaker": "A",
+          "text": "事件循环被堵住了，这还算好排查。另一个事故呢？"
+        },
+        {
+          "speaker": "B",
+          "text": "另一个更吓人。有同学知道不能在 OnTraffic 里干慢活，就把解包拿到的字节切片直接丢进异步协程。"
+        },
+        {
+          "speaker": "B",
+          "text": "高并发一上来，线上居然出现了串包。前一个用户发来的请求，业务协程读出来的字节流，一半是后一个用户的数据。"
+        },
+        {
+          "speaker": "A",
+          "text": "这比进程直接挂了还吓人。进程崩了监控立刻响，这种内存踩踏式的串包，线上能查到怀疑人生。"
+        },
+        {
+          "speaker": "A",
+          "text": "为什么标准库里稀松平常的两段代码，搬到 gnet 里全是事故？"
+        },
+        {
+          "speaker": "B",
+          "text": "说白了，这两个坑踩的是同一条底线：IO 线程绝对不能等，连接对象谁的归谁管。"
+        },
+        {
+          "speaker": "B",
+          "text": "今天咱们顺着收包、派活、回写这条链路，把 gnet 第二版和字节的 gopool 协程池拆透，这两个事故都会回收。"
+        }
+      ]
+    },
+    {
+      "title": "定位与选型：有了标准库和 Netpoll，为什么还要 gnet",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "进源码前先问个实际问题。现在 Go 一点二四到一点二六，标准库 net 配合内置 netpoll 已经很强了。"
+        },
+        {
+          "speaker": "A",
+          "text": "字节还开源了兼容同步写法的 CloudWeGo Netpoll。团队真有必要去啃 gnet 这种纯事件回调吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "大多数时候真没必要。把这三大网络方案摆在一起，各自干什么活，边界其实特别清楚。"
+        },
+        {
+          "speaker": "B",
+          "text": "咱们写标准库 net，走的是最省心的同步阻塞写法，一条连接起个协程循环读。日常百分之九十五的业务，老老实实用标准库就行。"
+        },
+        {
+          "speaker": "A",
+          "text": "但标准库一连接一协程，一到十万级空闲长连接，内存就压不住了吧？"
+        },
+        {
+          "speaker": "B",
+          "text": "对，瓶颈就卡在海量空闲连接的内存上。每条连接常驻协程，业务又习惯包一层四 KB 的 bufio 的 Reader。"
+        },
+        {
+          "speaker": "B",
+          "text": "几千条连接毫无感觉，可一旦做到十万甚至百万长连接，像 IM 推送、物联网网关、游戏服，光空闲缓冲、栈内存和 GC 就吃不消了。"
+        },
+        {
+          "speaker": "A",
+          "text": "那 CloudWeGo Netpoll 也是冲着高吞吐低 GC 去的，它跟 gnet 差在哪？"
+        },
+        {
+          "speaker": "B",
+          "text": "这个 Netpoll 走的是中间路线。它底层自己接管事件循环，用零拷贝的 LinkBuffer 压低 GC，但对外兼容同步写法。"
+        },
+        {
+          "speaker": "B",
+          "text": "而且它和 Kitex、Hertz 深度集成，超大规模 Go RPC 或 HTTP 微服务集群选它非常顺手。"
+        },
+        {
+          "speaker": "B",
+          "text": "而 gnet 压根不兼容同步写法，彻底走类似 Netty 的纯事件回调，把所有连接压进和 CPU 核数相当的几个事件循环里。"
+        },
+        {
+          "speaker": "B",
+          "text": "代价是写业务更费脑，你得自己管拆包、拷贝和异步回写。它专打几十万到百万级长连接网关、IM、物联网和自定义协议代理。"
+        },
+        {
+          "speaker": "A",
+          "text": "明白了，不是谁替代谁，是拿写代码更费脑子，去换百万长连接下把内存和 CPU 压到极致。"
+        }
+      ]
+    },
+    {
+      "title": "gnet 的多核骨架与拆包陷阱",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "看清定位，进到 gnet 内部先看多核架构。启动时它会按配置切到两种 Reactor 模式之一。"
+        },
+        {
+          "speaker": "B",
+          "text": "默认是主从 Reactor：起一个主事件循环 Main EventLoop 专门管 Accept 接新连接。"
+        },
+        {
+          "speaker": "B",
+          "text": "接到后按轮询 RoundRobin、最少连接 LeastConnections 或客户端 IP 哈希，派发给底下的多个 Sub EventLoop。"
+        },
+        {
+          "speaker": "B",
+          "text": "每个 Sub EventLoop 独享自己的 epoll 实例和无锁连接表，只管自己名下这批连接的读写。"
+        },
+        {
+          "speaker": "B",
+          "text": "另一种叫多主对称 Reactor，在 gnet 的 Run 里加上 WithReusePort 为 true 就开启了。"
+        },
+        {
+          "speaker": "B",
+          "text": "它用 Linux 的 SO REUSEPORT 让多个 EventLoop 监听同一端口，新连接由内核直接哈希分发，消灭单线程 Accept 瓶颈。"
+        },
+        {
+          "speaker": "A",
+          "text": "等等，既然内核分发能干掉单线程 Accept 瓶颈，为什么 gnet 不直接默认开 SO REUSEPORT？"
+        },
+        {
+          "speaker": "B",
+          "text": "短连接或者建连风暴下它确实香，单核 Accept 扛不住时交给内核并发分发一下子就顺了。"
+        },
+        {
+          "speaker": "B",
+          "text": "但换到长连接场景，内核只管建连那一刻按四元组哈希，不管后续流量多大，也不管之前分给某个核的旧连接断没断。"
+        },
+        {
+          "speaker": "B",
+          "text": "结果很可能一个核分到几个高频大户跑满 CPU，另一个核连接断了一半或全是低频心跳，整核闲着。"
+        },
+        {
+          "speaker": "B",
+          "text": "而默认主从模式过一遍主循环，配合 LeastConnections 至少能把各核活跃连接数拉平。"
+        },
+        {
+          "speaker": "B",
+          "text": "同时避开了热重启切换监听 socket 时，内核哈希重分布导致建连抖动的麻烦。把主从当默认，我很欣赏这种克制。"
+        },
+        {
+          "speaker": "A",
+          "text": "架构明白了。那真写业务代码时，纯事件回调到底费脑在哪？"
+        },
+        {
+          "speaker": "B",
+          "text": "标准库是你主动循环去读，而 gnet 反过来，要实现 EventHandler 的钩子：建连 OnOpen、收数据 OnTraffic、断连 OnClose。"
+        },
+        {
+          "speaker": "B",
+          "text": "拿经典的四字节大端长度头加正文协议来说，有新数据时，所属 EventLoop 会直接调用你的 OnTraffic。"
+        },
+        {
+          "speaker": "B",
+          "text": "先用 Peek 偷看前四个字节算出正文长度。缓冲区里没凑齐一整包，直接返回 gnet 的 None 等下次。"
+        },
+        {
+          "speaker": "B",
+          "text": "凑齐了再用 Next 一把取出来，拷贝一份扔进 gopool。顺嘴补个实战细节，算出来的长度头一定要做上限校验。"
+        },
+        {
+          "speaker": "B",
+          "text": "万一恶意客户端随便填个两 GB 过来，你不校验就直接按这个长度申请内存，几下就能把网关打爆。"
+        },
+        {
+          "speaker": "A",
+          "text": "防恶意大包确实得加。不过我听刚才拆完一个包就返回 gnet 的 None，那 TCP 粘包怎么办？"
+        },
+        {
+          "speaker": "A",
+          "text": "客户端连发三个包，内核一次全读进缓冲区，只拆了第一个就返回，剩下两个包不就悬在那儿了？"
+        },
+        {
+          "speaker": "B",
+          "text": "这正是原笔记示例代码藏着的坑。很多示例为了简短，只写了一次判断拆完一个包就返回。"
+        },
+        {
+          "speaker": "B",
+          "text": "但数据已经从内核读进 gnet 用户态缓冲区，内核那边已经空了。哪怕默认是水平触发模式，内核也不会再发可读事件。"
+        },
+        {
+          "speaker": "B",
+          "text": "不套一层循环把收齐的包一次性拆干净，粘在后面的包照样会死等下一次新数据到来，直接把请求拖到超时。"
+        },
+        {
+          "speaker": "A",
+          "text": "这就通了。面对 TCP 字节流，收包回调永远得循环排空，不能指望一次刚好只来一个包。"
+        }
+      ]
+    },
+    {
+      "title": "三条实战铁律：回收开场的两个事故",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "现在可以正式回收开场那两个事故了。把 gnet 和 gopool 搭在一起，从收包、派活到回写，有三条铁律不能破。"
+        },
+        {
+          "speaker": "B",
+          "text": "第一条，在 OnTraffic 里绝对不能做任何同步阻塞操作，这就解释了第一个事故。"
+        },
+        {
+          "speaker": "B",
+          "text": "一个 EventLoop 是单协程串行扛几万条连接的。你在里面查五十毫秒 MySQL、发 HTTP 请求或抢重锁，整个循环直接停摆。"
+        },
+        {
+          "speaker": "B",
+          "text": "这五十毫秒里，同核几万条连接全卡死。只要沾上网络 IO、磁盘 IO 或重计算，拆完包立刻踢进 gopool，微秒级返回。"
+        },
+        {
+          "speaker": "A",
+          "text": "慢活踢出去了。那开场那个串包事故，怎么把后一个用户的字节写进前一个用户的切片里的？"
+        },
+        {
+          "speaker": "B",
+          "text": "这就是第二条铁律：扔进 gopool 异步处理前，拿 Next 或 Peek 取出的切片必须重新分配内存拷贝一份，绝不能直接传原切片。"
+        },
+        {
+          "speaker": "B",
+          "text": "因为每个 EventLoop 内部只复用唯一一块六十四 KB 公共读缓冲。"
+        },
+        {
+          "speaker": "B",
+          "text": "前一条连接的数据读进来交给 OnTraffic，一旦返回，下一微秒后一条连接的新数据就会覆写这块六十四 KB 内存。"
+        },
+        {
+          "speaker": "B",
+          "text": "你没拷贝就塞进异步闭包，等 gopool 协程调度起来读，底层数组早被踩脏，串包就这么来了。"
+        },
+        {
+          "speaker": "A",
+          "text": "等等，如果前一条连接只发了半个包，我返回 None，下一微秒后一条连接覆盖了这六十四 KB，那半截包去哪了？"
+        },
+        {
+          "speaker": "B",
+          "text": "这个伏笔先攒着，下一章拆内存账时揭晓。咱们先把第三条铁律补完。"
+        },
+        {
+          "speaker": "B",
+          "text": "业务在 gopool 协程算完响应怎么写回？注意区分：在 OnTraffic 回调内部，本身就在所属 EventLoop 协程里，可以直接调 Write。"
+        },
+        {
+          "speaker": "B",
+          "text": "可一旦到了 gopool 这类外部业务协程，严禁直接调 Write，跨协程回写一律走异步写接口 AsyncWrite。"
+        },
+        {
+          "speaker": "A",
+          "text": "还是因为连接对象归所属 EventLoop 独占、全程不加锁？"
+        },
+        {
+          "speaker": "B",
+          "text": "没错。连接内部缓冲和状态完全无锁，业务协程直接调 Write 会和 EventLoop 并发抢缓冲，轻则乱码、重则竞态崩溃。"
+        },
+        {
+          "speaker": "B",
+          "text": "调 AsyncWrite，其实是把写任务安全转交回连接所属的 EventLoop，让它自己来写。"
+        },
+        {
+          "speaker": "A",
+          "text": "合起来就一件事：别卡住事件循环，数据拿走之前先拷贝，跨协程写回老老实实交给 AsyncWrite。"
+        },
+        {
+          "speaker": "A",
+          "text": "对了，平时看示例写 AsyncWrite，第二个参数回调常传空值 nil，什么时候绝不能传 nil？"
+        },
+        {
+          "speaker": "B",
+          "text": "这个伏笔也留着，下一章深挖 AsyncWrite 底层时一起回收。"
+        }
+      ]
+    },
+    {
+      "title": "深挖 gnet 底层：六十四 KB 内存账与 eventfd 跨协程唤醒",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "钻进 gnet 源码，看两个我最喜欢的底层设计。先回收六十四 KB 和半包的伏笔：十万空闲连接挂在机器上，为什么内存几乎不涨？"
+        },
+        {
+          "speaker": "B",
+          "text": "算笔账。标准库每条连接常带四 KB 的 bufio 的 Reader，十万连接光空读缓冲就占四百 MB，加上栈奔着一 GB 去。"
+        },
+        {
+          "speaker": "B",
+          "text": "而 gnet 的做法特别抠门，但也特别聪明：平时每条连接压根不分配读缓冲。"
+        },
+        {
+          "speaker": "B",
+          "text": "八核机器起八个 EventLoop，每个只准备一块六十四 KB 公共读缓冲，总共才五百一十二 KB。数据来了先读进这块缓冲交给 OnTraffic。"
+        },
+        {
+          "speaker": "B",
+          "text": "如果正好是完整包，拆完拷贝消费干净，连接私有缓冲从头到尾零分配。"
+        },
+        {
+          "speaker": "B",
+          "text": "只有 OnTraffic 返回时发现还剩半截没凑齐的包，才把这半截暂存进连接私有的弹性环形缓冲 RingBuffer。"
+        },
+        {
+          "speaker": "B",
+          "text": "等后半截数据到了、拼齐消费完，这块 RingBuffer 立刻缩容归还给内存池。"
+        },
+        {
+          "speaker": "A",
+          "text": "这账算得太狠了。同一毫秒真在发包又刚好撞上半包的极少，平时零分配，按需溢出用完即还，空闲内存难怪纹丝不动。"
+        },
+        {
+          "speaker": "B",
+          "text": "这也闭合了为什么必须拷贝：完整包压根没进过私有缓冲，一直躺在公共六十四 KB 上。"
+        },
+        {
+          "speaker": "B",
+          "text": "再看第二个巧思：没有新包进来、EventLoop 正在 epoll wait 里睡觉时，gopool 调了 AsyncWrite，怎么立刻叫醒它？"
+        },
+        {
+          "speaker": "B",
+          "text": "在 Linux 上，它用了和 Go 运行时 netpollBreak 同款的技巧：无锁任务队列加 eventfd。"
+        },
+        {
+          "speaker": "B",
+          "text": "如果是 macOS 或 BSD，则用 kqueue 原生的 EVFILT USER 用户事件唤醒。"
+        },
+        {
+          "speaker": "B",
+          "text": "具体走两步。先由 AsyncWrite 把写任务塞进目标 EventLoop 的无锁异步队列。"
+        },
+        {
+          "speaker": "B",
+          "text": "在 gnet 第二版里它还分了优先级，写数据这类延迟敏感任务进高优先级的 urgentAsyncTaskQueue，不被后台任务挡路。"
+        },
+        {
+          "speaker": "B",
+          "text": "接着往目标 EventLoop 注册在 epoll 里的专用 eventfd 写数据，通知内核唤醒。顺便纠个偏，原笔记写成写一个字节。"
+        },
+        {
+          "speaker": "A",
+          "text": "对，我也注意到了。那个 Linux 的 eventfd 维护的是六十四位无符号整数，写一字节直接报 EINVAL，必须写满八字节，比如整数一。"
+        },
+        {
+          "speaker": "B",
+          "text": "没错，写八字节的整数一。内核立刻唤醒 epoll wait，EventLoop 醒来读出八字节清零计数，把队列里的任务全捞出来写进 Socket。"
+        },
+        {
+          "speaker": "A",
+          "text": "等等，我有两处追问。要是每秒十万次 AsyncWrite，每次都调 write 系统调用捅 eventfd，CPU 不早炸了？"
+        },
+        {
+          "speaker": "B",
+          "text": "这里做了很细的唤醒合并。因为 EventLoop 内部有个原子状态位，标记当前是不是正在唤醒或已经醒着。"
+        },
+        {
+          "speaker": "B",
+          "text": "并发调用 AsyncWrite 时大家先 CAS 检查，只有第一个把休眠态切出来的协程会真正写一次 eventfd。"
+        },
+        {
+          "speaker": "B",
+          "text": "后面紧跟的几十上百次只管往无锁队列里塞任务，压根不碰 eventfd，等 EventLoop 醒来这一趟直接批量全写完。"
+        },
+        {
+          "speaker": "A",
+          "text": "批量合并把系统调用压下来了。第二个追问，如果客户端网慢、内核发送缓冲区满了，非阻塞写返回 EAGAIN 怎么办？"
+        },
+        {
+          "speaker": "B",
+          "text": "绝不能等。遇到 EAGAIN，gnet 把没发完的剩余字节拷贝进连接私有的弹性写缓冲 outboundBuffer，再给文件描述符注册 EPOLLOUT。"
+        },
+        {
+          "speaker": "B",
+          "text": "等内核发送缓冲腾出空位、触发 EPOLLOUT，EventLoop 再把余量刷出去，刷完立刻摘掉 EPOLLOUT。"
+        },
+        {
+          "speaker": "A",
+          "text": "写满退化到私有缓冲加可写事件，非阻塞链路闭环了。那前面埋的第二个伏笔，AsyncWrite 的回调函数，现在也能接上了吧？"
+        },
+        {
+          "speaker": "B",
+          "text": "对，就在这儿回收。高并发下为了降 GC，业务协程拼响应常从 sync 的 Pool 或 bytebufferpool 借内存。"
+        },
+        {
+          "speaker": "B",
+          "text": "可 AsyncWrite 是立刻返回的，那时数据还躺在无锁队列里。立刻把内存还给池子，下一秒被别人覆写又会串包。"
+        },
+        {
+          "speaker": "B",
+          "text": "所以复用内存时必须把归还写进 AsyncCallback。等 EventLoop 处理完，数据要么已进内核，要么已拷进 outboundBuffer。"
+        },
+        {
+          "speaker": "B",
+          "text": "此时原始切片彻底没人引用了，框架立刻触发回调，归还池子才绝对安全。切记回调跑在 EventLoop 协程里，绝不能阻塞。"
+        },
+        {
+          "speaker": "A",
+          "text": "真没想到，一行 AsyncWrite 背后还套着无锁队列、合并唤醒、写满退化和内存生命周期管理这么多层保护。"
+        }
+      ]
+    },
+    {
+      "title": "看懂 gopool：协程只要两 KB，为什么还要协程池",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "刚才说耗时业务全得踢出 EventLoop。但 Go 协程初始栈才两 KB，运行时还会复用底层协程结构体，直接裸起协程不行吗，干嘛用 gopool？"
+        },
+        {
+          "speaker": "B",
+          "text": "只图省创建协程那几微秒，在 Go 里套池子确实容易画蛇添足。但生产环境里，gopool 解决的是三个能救命的工程痛点。"
+        },
+        {
+          "speaker": "B",
+          "text": "第一，给并发加硬闸门防雪崩。上游突然涌来二十万查库请求，裸起二十万协程一起砸向数据库，下游直接打死。"
+        },
+        {
+          "speaker": "B",
+          "text": "而且二十万协程栈一扩张，瞬间吃掉几个 GB 内存先把网关送走。用 gopool 把上限 cap 设成一万，多出来的老实排队。"
+        },
+        {
+          "speaker": "B",
+          "text": "第二，统一兜住 panic 防进程秒挂。咱们 Go 里任何一个裸协程空指针 panic 忘了写 recover，整个进程立刻退出，十万连接全断。"
+        },
+        {
+          "speaker": "B",
+          "text": "这个 gopool 在 worker 外层内置了统一的 PanicHandler，业务怎么崩都只打带堆栈的错误日志，绝不拖垮进程。"
+        },
+        {
+          "speaker": "B",
+          "text": "顺便说下为什么推荐调 CtxGo 而不是裸的 Go。很多人以为传进去的 context 超时了，池子会自动取消排队任务，其实不是。"
+        },
+        {
+          "speaker": "A",
+          "text": "哎，这个坑我真踩过！当初以为传了超时 context 就能自动丢弃排队任务，翻源码才发现压根不干这事。"
+        },
+        {
+          "speaker": "B",
+          "text": "对，它最核心的用处是透传给 PanicHandler。任务崩了，日志能顺手带上链路 ID 或请求 ID，线上才好定位。"
+        },
+        {
+          "speaker": "B",
+          "text": "第三就是对象复用降 GC。待执行的任务节点和执行器 worker 全塞进 sync 的 Pool 复用，高 QPS 下几乎零额外堆分配。"
+        },
+        {
+          "speaker": "A",
+          "text": "三个痛点都很实在。它这几百行源码，怎么做到高并发不卡顿、流量低谷还不留空闲协程的？"
+        },
+        {
+          "speaker": "B",
+          "text": "逻辑很清爽。调 CtxGo 丢任务进去，先从对象池借个任务节点，拿轻量锁 taskLock 挂到单向链表尾巴上，排队计数原子加一。"
+        },
+        {
+          "speaker": "B",
+          "text": "接着判断扩容：排队数达到 ScaleThreshold，默认是一，且活跃数小于 cap 或当前没 worker，就借一个起新协程。"
+        },
+        {
+          "speaker": "B",
+          "text": "我最喜欢它的退出机制：worker 并不常驻死等。循环从链表头取任务，一旦链表空了，立刻还回对象池，协程直接退出。"
+        },
+        {
+          "speaker": "A",
+          "text": "高峰期按需弹到一万个，凌晨低谷期一个空闲的僵尸协程都不留，确实很符合 Go 的脾气。"
+        },
+        {
+          "speaker": "B",
+          "text": "再看它为什么手写单向链表加轻量锁，不用 Go 自带的带缓冲 channel？还是为了不反过来堵死 EventLoop。"
+        },
+        {
+          "speaker": "B",
+          "text": "因为 channel 容量必须写死，设小了突发流量直接阻塞卡死 EventLoop，设大了平时白占底层数组内存。"
+        },
+        {
+          "speaker": "B",
+          "text": "单向链表虽然有 taskLock，但临界区就两三行指针赋值，提交任务永远立刻入链返回，绝不堵上游，平时也没内存预占。"
+        },
+        {
+          "speaker": "A",
+          "text": "等等，这儿我得泼盆冷水。无界链表不堵 EventLoop，但它没上限啊！假设下游数据库挂五分钟，一万个 worker 全卡死。"
+        },
+        {
+          "speaker": "A",
+          "text": "上游每秒还涌进十万请求，EventLoop 不停拷贝切片往无界链表里塞闭包，几秒钟内存不就直接 OOM 了吗？"
+        },
+        {
+          "speaker": "B",
+          "text": "你这就戳中了 gopool 的本质，也是原笔记没展开讲的生产暗坑：它是无界队列加有界并发模型。"
+        },
+        {
+          "speaker": "B",
+          "text": "无界链表说白了是放弃了自动背压，把限流担子甩回业务入口。而且 gopool 公开接口只暴露了 WorkerCount，没暴露排队任务数。"
+        },
+        {
+          "speaker": "B",
+          "text": "真上生产有两件事躲不掉。先在提交入口自己包层原子计数器，提交前加一、结束减一，积压超线直接快速失败，或换有界队列协程池。"
+        },
+        {
+          "speaker": "B",
+          "text": "再就是别把所有业务塞进全局默认池，用 NewPool 按业务拆池子，核心心跳和慢接口分开跑，防止雪崩传染。"
+        },
+        {
+          "speaker": "A",
+          "text": "无界链表保住事件循环，入口原子计数补回背压，多池隔离防雪崩传染，这样拼起来才算能扛生产故障。"
+        }
+      ]
+    },
+    {
+      "title": "收尾：守住边界，以及下次聊什么",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "我来收个尾吧。整套 gnet 加 gopool 聊下来，就死守一条底线：IO 事件循环绝不阻塞，连接对象绝不跨协程乱碰。"
+        },
+        {
+          "speaker": "A",
+          "text": "这个 gnet 靠单核独占事件循环和按需缓冲压低十万长连接内存；代码守住循环拆包不阻塞、进异步前先拷贝、跨协程回写走 AsyncWrite。"
+        },
+        {
+          "speaker": "A",
+          "text": "至于 gopool，它帮咱们限并发、兜 panic，用无界链表保住事件循环，但生产上一定记得入口补背压、按业务拆池子。"
+        },
+        {
+          "speaker": "B",
+          "text": "我再补一句克制的建议：常规 API 或几千条连接的微服务，标准库 net 最稳、排错最快，别为了炫技硬上 gnet。"
+        },
+        {
+          "speaker": "B",
+          "text": "等监控明确告诉你十万级长连接的内存和调度成了真瓶颈，再请这套组合出场。"
+        },
+        {
+          "speaker": "A",
+          "text": "开头提过的 CloudWeGo Netpoll 其实挺有意思。前面看 gnet 为了性能放弃同步写法，而 Netpoll 居然零拷贝高吞吐还兼容同步风格。"
+        },
+        {
+          "speaker": "A",
+          "text": "它底层怎么把事件循环藏起来的，还有 Go 标准库自己的 netpoll 怎么和调度器配合，咱们下次接着聊。"
+        }
+      ]
+    }
+  ]
+}

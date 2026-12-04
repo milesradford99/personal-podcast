@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-05-05-rag-eval-loop/2026-12-05-05-rag-eval-loop.mp3",
+  "bytes": 10080549,
+  "duration": 1258.5,
+  "chapters": [
+    {
+      "title": "开场：半小时搭完 Demo，为什么上线就翻车",
+      "startTime": 0.0,
+      "endTime": 197.02
+    },
+    {
+      "title": "解析与切片：八成翻车在进考场之前",
+      "startTime": 197.02,
+      "endTime": 412.19
+    },
+    {
+      "title": "混合检索与精排：既要找得全，又要挑得准",
+      "startTime": 412.19,
+      "endTime": 661.43
+    },
+    {
+      "title": "上线底线：权限过滤、多轮改写与引用溯源",
+      "startTime": 661.43,
+      "endTime": 813.93
+    },
+    {
+      "title": "Eval 评测闭环：告别“改一处坏十处”的玄学",
+      "startTime": 813.93,
+      "endTime": 1040.8
+    },
+    {
+      "title": "进阶选型与收尾：Agentic RAG、GraphRAG 与克制的工程观",
+      "startTime": 1040.8,
+      "endTime": 1258.5
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "f3b74fdb06b8e207aa8a9f70bcd4369b88362e0673adcb88ce3df3b186ed2225",
+  "rendered_at": "2026-12-04T19:48:56+00:00"
+}

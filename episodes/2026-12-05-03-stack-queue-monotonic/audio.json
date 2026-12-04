@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-05-03-stack-queue-monotonic/2026-12-05-03-stack-queue-monotonic.mp3",
+  "bytes": 9808761,
+  "duration": 1224.6,
+  "chapters": [
+    {
+      "title": "开场：波峰过后的怪异内存与变慢的无锁队列",
+      "startTime": 0.0,
+      "endTime": 114.1
+    },
+    {
+      "title": "Go 切片队列的暗坑与环形复用",
+      "startTime": 114.1,
+      "endTime": 363.46
+    },
+    {
+      "title": "单调栈：只存下标，让未来给现在宣判",
+      "startTime": 363.46,
+      "endTime": 581.39
+    },
+    {
+      "title": "单调队列：队尾踢弱者，队头踢过期",
+      "startTime": 581.39,
+      "endTime": 745.58
+    },
+    {
+      "title": "高并发环形队列、Go channel 真相与无锁陷阱",
+      "startTime": 745.58,
+      "endTime": 1064.23
+    },
+    {
+      "title": "双栈队列的均摊账本与尾延迟真相",
+      "startTime": 1064.23,
+      "endTime": 1224.59
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "f63e3f6ee5c0f3725ae277ac8288fd182e1485150f392b7e473ba2c4c5abcb34",
+  "rendered_at": "2026-12-04T19:47:43+00:00"
+}

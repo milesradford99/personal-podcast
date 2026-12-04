@@ -78,7 +78,7 @@
       "title": "05-异常中断与系统调用",
       "category": "01-操作系统与计算机基础",
       "url": "https://app.notion.com/p/423d45e526678178809cdd4af9e86fb1",
-      "last_edited": null,
+      "last_edited": "2026-12-04T07:21:00Z",
       "episodes": []
     },
     "423d45e5266781d79290ec4b2416abaa": {
@@ -234,8 +234,14 @@
       "title": "02-MySQL8深度原理与高可用",
       "category": "04-数据库与存储引擎",
       "url": "https://app.notion.com/p/423d45e526678106b4efe78e528ff599",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-25T04:20:24Z",
+      "episodes": [
+        {
+          "id": "2026-12-05-01-mysql8-ha",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T04:20:24Z"
+        }
+      ]
     },
     "423d45e52667816ea3c6cbfe01194ec0": {
       "title": "03-PostgreSQL与AI数据栈",
@@ -317,8 +323,14 @@
       "title": "04-消息队列架构与存算分离",
       "category": "05-分布式系统与中间件",
       "url": "https://app.notion.com/p/423d45e5266781b9b9d2f930adc83213",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-25T05:06:06Z",
+      "episodes": [
+        {
+          "id": "2026-12-05-02-mq-architecture",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T05:06:06Z"
+        }
+      ]
     },
     "423d45e5266781778d0cf0e3565e067a": {
       "title": "05-服务治理弹性设计与可观测性",
@@ -351,8 +363,14 @@
       "title": "02-栈队列与单调结构",
       "category": "06-数据结构与算法",
       "url": "https://app.notion.com/p/423d45e5266781a9ab49d37ad1c1f40b",
-      "last_edited": "2026-11-25T05:20:00Z",
-      "episodes": []
+      "last_edited": "2026-11-25T05:20:56Z",
+      "episodes": [
+        {
+          "id": "2026-12-05-03-stack-queue-monotonic",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T05:20:56Z"
+        }
+      ]
     },
     "423d45e5266781808763f39ef3c899e1": {
       "title": "03-哈希表位图与概率数据结构",
@@ -461,8 +479,14 @@
       "title": "03-分布式限流系统设计",
       "category": "07-系统设计",
       "url": "https://app.notion.com/p/423d45e52667812197d7d1b5e73d8de7",
-      "last_edited": "2026-11-25T06:25:00Z",
-      "episodes": []
+      "last_edited": "2026-11-25T06:25:36Z",
+      "episodes": [
+        {
+          "id": "2026-12-05-04-distributed-ratelimit",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T06:25:36Z"
+        }
+      ]
     },
     "423d45e5266781b8ba99f0c240f804f0": {
       "title": "04-热搜TopK与流式统计设计",
@@ -564,8 +588,14 @@
       "title": "03-RAG检索工程与Eval评测闭环",
       "category": "08-AI工程与LLM基础",
       "url": "https://app.notion.com/p/423d45e5266781609a20dd82066ba78a",
-      "last_edited": "2026-11-25T07:22:00Z",
-      "episodes": []
+      "last_edited": "2026-11-25T07:22:57Z",
+      "episodes": [
+        {
+          "id": "2026-12-05-05-rag-eval-loop",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T07:22:57Z"
+        }
+      ]
     },
     "423d45e5266781c19091cd0b05b1af7d": {
       "title": "04-AI辅助研发与架构审查方法论",
@@ -618,8 +648,14 @@
       "title": "03-gnet事件循环与gopool协程池精读",
       "category": "09-源码精读",
       "url": "https://app.notion.com/p/423d45e5266781aa9df7d48d289d9d9e",
-      "last_edited": "2026-11-25T11:30:00Z",
-      "episodes": []
+      "last_edited": "2026-11-25T11:30:29Z",
+      "episodes": [
+        {
+          "id": "2026-12-05-06-gnet-gopool",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T11:30:29Z"
+        }
+      ]
     },
     "423d45e526678103b321e11d4b98396b": {
       "title": "04-Go-netrpc与RPC框架底层设计",
@@ -729,6 +765,6 @@
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "03-Go语言深度原理"
+    "last_category": "09-源码精读"
   }
 }

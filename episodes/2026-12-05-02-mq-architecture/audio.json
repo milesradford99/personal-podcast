@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-05-02-mq-architecture/2026-12-05-02-mq-architecture.mp3",
+  "bytes": 10308321,
+  "duration": 1287.0,
+  "chapters": [
+    {
+      "title": "开场：一段看似规范却静默丢消息的代码",
+      "startTime": 0.0,
+      "endTime": 129.83
+    },
+    {
+      "title": "核心模型与务实选型：Kafka 还是 RocketMQ",
+      "startTime": 129.83,
+      "endTime": 267.67
+    },
+    {
+      "title": "不丢、不重、有序：实战防线与隐藏暗坑",
+      "startTime": 267.67,
+      "endTime": 610.52
+    },
+    {
+      "title": "线上最常踩的四个大坑与救火套路",
+      "startTime": 610.52,
+      "endTime": 866.39
+    },
+    {
+      "title": "底层深挖：Kafka 百万吞吐、KRaft 与 Pop 消费",
+      "startTime": 866.39,
+      "endTime": 1094.68
+    },
+    {
+      "title": "终局演进：冷热分层、彻底存算分离与收束",
+      "startTime": 1094.68,
+      "endTime": 1286.95
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "d14bf3bc27fed038953c57d1c52dae1d107b649e8fe398e27c71bf642c279f6e",
+  "rendered_at": "2026-12-04T19:47:07+00:00"
+}
