@@ -255,7 +255,7 @@ def main():
     ap = argparse.ArgumentParser(description="本地配音并发布")
     ap.add_argument("--only", help="只做这一集")
     ap.add_argument("--engine", choices=["qwen", "mlx", "edge", "dummy"], default=None,
-                    help="默认看 podcast.json 的 engine")
+                    help="默认看 podcast.json 的 local_engine，没有再看 engine")
     ap.add_argument("--model", default=None, help="Qwen/MLX 模型，默认看 podcast.json")
     ap.add_argument("--device", default=None, help="cuda:0 / mps / cpu，默认自动")
     ap.add_argument("--dtype", default=None, choices=["bfloat16", "float16", "float32"])
@@ -264,7 +264,7 @@ def main():
     ap.add_argument("--no-push", action="store_true", help="上传并写 audio.json，但不提交推送")
     args = ap.parse_args()
 
-    engine = args.engine or render.CONFIG.get("engine", "edge")
+    engine = args.engine or render.CONFIG.get("local_engine") or render.CONFIG.get("engine", "edge")
     eps = pending(args.only)
     if not eps:
         print("没有待发布的集。")

@@ -24,7 +24,7 @@ description: 把 Notion 技术知识库自动做成个人播客的新集并发�
   - **Notion API**：环境变量 `NOTION_TOKEN` 是一个 Notion integration 的密钥，且知识库根页面已经分享给这个 integration（子页面自动继承）。做法见第 2 步末尾。
 - 本地配音模式另需：`ffmpeg`、`pip install -r requirements-local.txt`，上传 Release 用 `gh` CLI 或环境变量 `GH_TOKEN`。硬件要求见 README。
 - 关键文件：
-  - `podcast.json`：配置。`notion_root` 是知识库根页面，`per_run_minutes` 是每次产出的目标时长。两位主持人：`B` 是主讲（tuanzi 女声），`A` 是搭档（m191 男声）。`engine` 是 `qwen` 时用 Qwen3-TTS 合成：`qwen.voices.A`、`qwen.voices.B` 的音色存在 `voices/*.wav` 里，每集用 Base 模型克隆，合成后逐句做声纹检查，不像参考音色就换种子重合成。`engine` 改回 `edge` 就用 `voices` 里的 edge-tts 音色（Brian、Vivienne 多语言）。
+  - `podcast.json`：配置。`notion_root` 是知识库根页面，`per_run_minutes` 是每次产出的目标时长。两位主持人：`B` 是主讲（tuanzi 女声），`A` 是搭档（m191 男声）。`engine` 是 `qwen` 时用 Qwen3-TTS 合成：`qwen.voices.A`、`qwen.voices.B` 的音色存在 `voices/*.wav` 里，每集用 Base 模型克隆，合成后逐句做声纹检查，不像参考音色就换种子重合成。`engine` 改回 `edge` 就用 `voices` 里的 edge-tts 音色（Brian、Vivienne 多语言）。`engine` 管云端（Actions/Kaggle）；本地配音默认用 `local_engine`（现为 `mlx`，Apple 芯片上用 mlx-audio 跑同一个 Qwen3-TTS），依赖装在仓库的 `.venv` 里，运行 `.venv/bin/python tools/local_publish.py`。
   - `state/notion-index.json`：你维护的状态，结构见下文。
   - `docs/episodes.json`：已发布的集，由 Actions 写入，你只读。
   - `episodes/<id>/episode.json`：每集脚本，由你新建。

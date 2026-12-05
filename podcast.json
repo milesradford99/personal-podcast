@@ -24,6 +24,7 @@
     }
   },
   "engine": "qwen",
+  "local_engine": "mlx",
   "qwen": {
     "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
     "mlx_model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",

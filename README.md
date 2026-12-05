@@ -46,6 +46,8 @@ python3 tools/local_publish.py --no-upload   # 只生成 build/<id>.mp3 试听
 | Apple 芯片 Mac | 应该能用，没实测 | 自动用 mps + float32，建议 16 GB 以上内存。个别算子不支持时会自动回退 CPU，速度会慢。 |
 | 只有 CPU | 只适合试跑 | 能跑，但会比音频时长慢很多倍。可以 `--model Qwen/Qwen3-TTS-12Hz-0.6B-Base` 换小模型，音质会差一点。 |
 
+默认引擎看 `podcast.json` 的 `local_engine`（Apple 芯片设为 `mlx`，用 mlx-audio；不设就跟 `engine` 走）。实测 M1 Pro 32 GB 用 MLX 8bit 模型约 1.2 到 1.5 倍于音频时长。
+
 参数：`--device cuda:0|mps|cpu`、`--dtype bfloat16|float16|float32` 覆盖自动选择；`--engine edge` 不用 GPU，改用 edge-tts（音色变成 Brian、Vivienne，和 Qwen 的两位主持人不一样）。
 
 两种模式可以混用：同一天有的集本地配，有的推上去让 Kaggle 配都行。
