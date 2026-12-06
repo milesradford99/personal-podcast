@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Fri, 04 Dec 2026 19:50:08 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 00:15:53 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -688,6 +688,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-05-06-gnet-gopool.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>智能简史（一）：为什么机器人还不会洗碗，和第一个大脑</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-06-intelligence-01</link>
+<description>《智能简史》精读第一集。从会下棋却不会洗碗的人工智能讲起，倒回六亿年前，看一条米粒大的小虫怎样靠“往前还是转弯”长出第一个大脑，以及好坏、情感、多巴胺、压力和学习是怎么从转向里长出来的。</description>
+<content:encoded><![CDATA[<p>《智能简史》精读第一集。从会下棋却不会洗碗的人工智能讲起，倒回六亿年前，看一条米粒大的小虫怎样靠“往前还是转弯”长出第一个大脑，以及好坏、情感、多巴胺、压力和学习是怎么从转向里长出来的。</p><p>章节</p><ul><li>00:00:00 开场：会下棋，不会洗碗</li><li>00:01:36 一九六二年的机器人保姆</li><li>00:04:20 GPT 三 的地下室</li><li>00:07:43 为什么不直接拆人脑</li><li>00:09:57 大脑是时间胶囊</li><li>00:11:52 三层大脑为什么错</li><li>00:15:01 五次突破的地图</li><li>00:16:22 别给动物排座次</li><li>00:18:33 生命和“乱”较劲</li><li>00:20:49 氧气：从废气到燃料</li><li>00:23:19 吃别人突然变划算了</li><li>00:24:46 等死的真菌，抓活的动物</li><li>00:27:21 神经元的电报</li><li>00:28:59 神经元会适应</li><li>00:30:05 “快发”和“别发”</li><li>00:31:50 中场回顾</li><li>00:33:06 第一次突破：会转弯的身体</li><li>00:35:36 线虫的两条规则</li><li>00:38:36 第一个家用机器人</li><li>00:41:26 好与坏：效价</li><li>00:44:06 权衡和饥饿</li><li>00:47:17 好坏之外：激动不激动</li><li>00:49:43 在黑暗中转向</li><li>00:51:43 多巴胺和血清素</li><li>00:53:59 想要不等于喜欢</li><li>00:57:03 打仗时的身体</li><li>00:58:57 逃不掉的时候</li><li>01:01:25 巴甫洛夫的烦恼</li><li>01:03:37 线虫学会讨厌盐</li><li>01:05:19 学会了还能改</li><li>01:07:27 该怪谁：贡献度分配</li><li>01:08:52 学习在大脑里是什么样子</li><li>01:11:28 结尾：学习只是配角</li></ul><p>参考</p><ul></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-06-intelligence-01</guid>
+<pubDate>Sun, 06 Dec 2026 00:15:53 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-06-intelligence-01/2026-12-06-intelligence-01.mp3" length="35231545" type="audio/mpeg"/>
+<itunes:duration>01:13:19</itunes:duration>
+<itunes:episode>49</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-06-intelligence-01.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
