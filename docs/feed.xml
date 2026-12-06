@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Sun, 06 Dec 2026 00:15:53 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 18:35:31 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -702,6 +702,48 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-06-intelligence-01.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>AI 行业落地观察｜法律：全员上车了，为什么账单反倒涨了？</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-06-01-ai-law-industry</link>
+<description>美国八成多律师、中国几乎全员受访法律人都在用 AI，但近六成企业法务觉得律所一边宣传 AI 一边涨价，只有百分之四看到工时减少。从按小时计费的激励错位、签字担责带来的核验黑洞，到 AI 武装的客户、消失的实习生练手活与本地自建工作台，拆透法律行业的 AI 落地真相。</description>
+<content:encoded><![CDATA[<p>美国八成多律师、中国几乎全员受访法律人都在用 AI，但近六成企业法务觉得律所一边宣传 AI 一边涨价，只有百分之四看到工时减少。从按小时计费的激励错位、签字担责带来的核验黑洞，到 AI 武装的客户、消失的实习生练手活与本地自建工作台，拆透法律行业的 AI 落地真相。</p><p>章节</p><ul><li>00:00:00 开场：全员上车，为什么账单反倒涨了</li><li>00:01:33 第一道黑洞：按小时计费的激励错位</li><li>00:03:46 第二道黑洞：责任不能外包，核验比重写还慢</li><li>00:07:38 被机构叙事漏掉的暗流：客户反杀与练手活消失</li><li>00:11:24 两头逃逸的工具格局：大平台、模型厂与本地工作台</li><li>00:15:08 最会用的人在做什么，以及进场的真机会</li><li>00:18:20 收尾：强责任行业的先行样本</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/420d45e52667819f946ee0c3fff68e91">法律</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-06-01-ai-law-industry</guid>
+<pubDate>Sun, 06 Dec 2026 18:35:31 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-06-01-ai-law-industry/2026-12-06-01-ai-law-industry.mp3" length="9235099" type="audio/mpeg"/>
+<itunes:duration>00:19:12</itunes:duration>
+<itunes:episode>50</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-06-01-ai-law-industry.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜04《概率论沉思录》：概率不是硬币频率，是理性的逻辑</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-06-02-jaynes-probability</link>
+<description>同一批十二次抛硬币、九正三反的数据，为什么按传统统计学能算出两个完全相反的结论？精读理论物理学家杰恩斯耗时四十余年写就的《概率论沉思录》，从推理机器人的三条底线、考克斯定理、心智投射谬误、图灵的分贝记账法，到最大熵原理与对频率派统计的尖锐清算。</description>
+<content:encoded><![CDATA[<p>同一批十二次抛硬币、九正三反的数据，为什么按传统统计学能算出两个完全相反的结论？精读理论物理学家杰恩斯耗时四十余年写就的《概率论沉思录》，从推理机器人的三条底线、考克斯定理、心智投射谬误、图灵的分贝记账法，到最大熵原理与对频率派统计的尖锐清算。</p><p>章节</p><ul><li>00:00:00 开场：同一批数据，两个相反的科学结论</li><li>00:01:36 警察的直觉与推理机器人的三条底线</li><li>00:04:25 考克斯定理与永远不要扔掉先验</li><li>00:07:49 坛子抽球与心智投射谬误</li><li>00:09:58 图灵的分贝记账法、备择假说与继承法则</li><li>00:14:06 最大熵赋先验，与对频率派的正面清算</li><li>00:18:08 收尾：局限、阅读路线与带走什么</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e52667813da331f40b20e014d1">04 概率论沉思录</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-06-02-jaynes-probability</guid>
+<pubDate>Sun, 06 Dec 2026 18:35:31 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-06-02-jaynes-probability/2026-12-06-02-jaynes-probability.mp3" length="9480426" type="audio/mpeg"/>
+<itunes:duration>00:19:43</itunes:duration>
+<itunes:episode>51</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-06-02-jaynes-probability.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Agent 评测实战：从连续全对率到校准裁判与失败归因</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-06-03-agent-eval-handbook</link>
+<description>单次成功率百分之八十的 Agent，连续跑五次稳定全对的概率只剩百分之三十三；一百条样本涨了四个百分点，很可能只是随机噪声。结合《Agent 评测面试手册》，拆透三层评测对象、多次取一与连续全对的本质差异、代码断言的假阳性陷阱、大模型裁判的偏差与校准，以及配对检验、开放编码失败归因和确定性代码兜底。</description>
+<content:encoded><![CDATA[<p>单次成功率百分之八十的 Agent，连续跑五次稳定全对的概率只剩百分之三十三；一百条样本涨了四个百分点，很可能只是随机噪声。结合《Agent 评测面试手册》，拆透三层评测对象、多次取一与连续全对的本质差异、代码断言的假阳性陷阱、大模型裁判的偏差与校准，以及配对检验、开放编码失败归因和确定性代码兜底。</p><p>章节</p><ul><li>00:00:00 开场：百分之八十的成功率，为什么上线就挨骂</li><li>00:01:27 Agent 评测难在哪：三层对象、轨迹与连续全对率</li><li>00:05:27 打分器怎么选：能写代码就别用大模型</li><li>00:07:01 造一个靠谱的大模型裁判，再亲手校准它</li><li>00:10:51 工程闭环：配对检验、开放编码归因与代码兜底</li><li>00:15:14 收尾：把玄学拉回软件工程</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/427d45e5266781eaa65ed1adad7fe1c6">01 核心概念与指标</a></li><li><a href="https://app.notion.com/p/427d45e526678165b434f22563f422ab">03 打分器与 LLM-as-Judge</a></li><li><a href="https://app.notion.com/p/427d45e5266781a9b4d4e6b8f37158f1">04 运行、Trace 与失败归因</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-06-03-agent-eval-handbook</guid>
+<pubDate>Sun, 06 Dec 2026 18:35:31 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-06-03-agent-eval-handbook/2026-12-06-03-agent-eval-handbook.mp3" length="7679252" type="audio/mpeg"/>
+<itunes:duration>00:15:58</itunes:duration>
+<itunes:episode>52</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-06-03-agent-eval-handbook.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

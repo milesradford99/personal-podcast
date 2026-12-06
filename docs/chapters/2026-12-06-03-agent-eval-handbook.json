@@ -1,0 +1,35 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：百分之八十的成功率，为什么上线就挨骂",
+      "startTime": 0.0,
+      "endTime": 87.91
+    },
+    {
+      "title": "Agent 评测难在哪：三层对象、轨迹与连续全对率",
+      "startTime": 87.91,
+      "endTime": 327.25
+    },
+    {
+      "title": "打分器怎么选：能写代码就别用大模型",
+      "startTime": 327.25,
+      "endTime": 421.79
+    },
+    {
+      "title": "造一个靠谱的大模型裁判，再亲手校准它",
+      "startTime": 421.79,
+      "endTime": 651.1
+    },
+    {
+      "title": "工程闭环：配对检验、开放编码归因与代码兜底",
+      "startTime": 651.1,
+      "endTime": 914.04
+    },
+    {
+      "title": "收尾：把玄学拉回软件工程",
+      "startTime": 914.04,
+      "endTime": 958.66
+    }
+  ]
+}

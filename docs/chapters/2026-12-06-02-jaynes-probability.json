@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：同一批数据，两个相反的科学结论",
+      "startTime": 0.0,
+      "endTime": 96.13
+    },
+    {
+      "title": "警察的直觉与推理机器人的三条底线",
+      "startTime": 96.13,
+      "endTime": 265.7
+    },
+    {
+      "title": "考克斯定理与永远不要扔掉先验",
+      "startTime": 265.7,
+      "endTime": 469.26
+    },
+    {
+      "title": "坛子抽球与心智投射谬误",
+      "startTime": 469.26,
+      "endTime": 598.83
+    },
+    {
+      "title": "图灵的分贝记账法、备择假说与继承法则",
+      "startTime": 598.83,
+      "endTime": 846.2
+    },
+    {
+      "title": "最大熵赋先验，与对频率派的正面清算",
+      "startTime": 846.2,
+      "endTime": 1088.19
+    },
+    {
+      "title": "收尾：局限、阅读路线与带走什么",
+      "startTime": 1088.19,
+      "endTime": 1183.58
+    }
+  ]
+}

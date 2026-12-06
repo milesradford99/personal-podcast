@@ -2955,5 +2955,175 @@
       }
     ],
     "published_at": "2026-12-06T00:15:53+00:00"
+  },
+  {
+    "id": "2026-12-06-01-ai-law-industry",
+    "seq": 50,
+    "title": "AI 行业落地观察｜法律：全员上车了，为什么账单反倒涨了？",
+    "description": "美国八成多律师、中国几乎全员受访法律人都在用 AI，但近六成企业法务觉得律所一边宣传 AI 一边涨价，只有百分之四看到工时减少。从按小时计费的激励错位、签字担责带来的核验黑洞，到 AI 武装的客户、消失的实习生练手活与本地自建工作台，拆透法律行业的 AI 落地真相。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "法律",
+        "url": "https://app.notion.com/p/420d45e52667819f946ee0c3fff68e91",
+        "last_edited": "2026-12-05T05:33:38Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-06-01-ai-law-industry/2026-12-06-01-ai-law-industry.mp3",
+    "bytes": 9235099,
+    "duration": 1152.9,
+    "chapters": [
+      {
+        "title": "开场：全员上车，为什么账单反倒涨了",
+        "startTime": 0.0,
+        "endTime": 93.07
+      },
+      {
+        "title": "第一道黑洞：按小时计费的激励错位",
+        "startTime": 93.07,
+        "endTime": 226.13
+      },
+      {
+        "title": "第二道黑洞：责任不能外包，核验比重写还慢",
+        "startTime": 226.13,
+        "endTime": 458.57
+      },
+      {
+        "title": "被机构叙事漏掉的暗流：客户反杀与练手活消失",
+        "startTime": 458.57,
+        "endTime": 684.0
+      },
+      {
+        "title": "两头逃逸的工具格局：大平台、模型厂与本地工作台",
+        "startTime": 684.0,
+        "endTime": 908.96
+      },
+      {
+        "title": "最会用的人在做什么，以及进场的真机会",
+        "startTime": 908.96,
+        "endTime": 1100.35
+      },
+      {
+        "title": "收尾：强责任行业的先行样本",
+        "startTime": 1100.35,
+        "endTime": 1152.92
+      }
+    ],
+    "published_at": "2026-12-06T18:35:31+00:00"
+  },
+  {
+    "id": "2026-12-06-02-jaynes-probability",
+    "seq": 51,
+    "title": "100本书｜04《概率论沉思录》：概率不是硬币频率，是理性的逻辑",
+    "description": "同一批十二次抛硬币、九正三反的数据，为什么按传统统计学能算出两个完全相反的结论？精读理论物理学家杰恩斯耗时四十余年写就的《概率论沉思录》，从推理机器人的三条底线、考克斯定理、心智投射谬误、图灵的分贝记账法，到最大熵原理与对频率派统计的尖锐清算。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "04 概率论沉思录",
+        "url": "https://app.notion.com/p/419d45e52667813da331f40b20e014d1",
+        "last_edited": "2026-11-28T03:49:01Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-06-02-jaynes-probability/2026-12-06-02-jaynes-probability.mp3",
+    "bytes": 9480426,
+    "duration": 1183.6,
+    "chapters": [
+      {
+        "title": "开场：同一批数据，两个相反的科学结论",
+        "startTime": 0.0,
+        "endTime": 96.13
+      },
+      {
+        "title": "警察的直觉与推理机器人的三条底线",
+        "startTime": 96.13,
+        "endTime": 265.7
+      },
+      {
+        "title": "考克斯定理与永远不要扔掉先验",
+        "startTime": 265.7,
+        "endTime": 469.26
+      },
+      {
+        "title": "坛子抽球与心智投射谬误",
+        "startTime": 469.26,
+        "endTime": 598.83
+      },
+      {
+        "title": "图灵的分贝记账法、备择假说与继承法则",
+        "startTime": 598.83,
+        "endTime": 846.2
+      },
+      {
+        "title": "最大熵赋先验，与对频率派的正面清算",
+        "startTime": 846.2,
+        "endTime": 1088.19
+      },
+      {
+        "title": "收尾：局限、阅读路线与带走什么",
+        "startTime": 1088.19,
+        "endTime": 1183.58
+      }
+    ],
+    "published_at": "2026-12-06T18:35:31+00:00"
+  },
+  {
+    "id": "2026-12-06-03-agent-eval-handbook",
+    "seq": 52,
+    "title": "Agent 评测实战：从连续全对率到校准裁判与失败归因",
+    "description": "单次成功率百分之八十的 Agent，连续跑五次稳定全对的概率只剩百分之三十三；一百条样本涨了四个百分点，很可能只是随机噪声。结合《Agent 评测面试手册》，拆透三层评测对象、多次取一与连续全对的本质差异、代码断言的假阳性陷阱、大模型裁判的偏差与校准，以及配对检验、开放编码失败归因和确定性代码兜底。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "01 核心概念与指标",
+        "url": "https://app.notion.com/p/427d45e5266781eaa65ed1adad7fe1c6",
+        "last_edited": "2026-11-29T07:54:24Z"
+      },
+      {
+        "title": "03 打分器与 LLM-as-Judge",
+        "url": "https://app.notion.com/p/427d45e526678165b434f22563f422ab",
+        "last_edited": "2026-11-29T07:54:24Z"
+      },
+      {
+        "title": "04 运行、Trace 与失败归因",
+        "url": "https://app.notion.com/p/427d45e5266781a9b4d4e6b8f37158f1",
+        "last_edited": "2026-11-29T07:54:24Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-06-03-agent-eval-handbook/2026-12-06-03-agent-eval-handbook.mp3",
+    "bytes": 7679252,
+    "duration": 958.7,
+    "chapters": [
+      {
+        "title": "开场：百分之八十的成功率，为什么上线就挨骂",
+        "startTime": 0.0,
+        "endTime": 87.91
+      },
+      {
+        "title": "Agent 评测难在哪：三层对象、轨迹与连续全对率",
+        "startTime": 87.91,
+        "endTime": 327.25
+      },
+      {
+        "title": "打分器怎么选：能写代码就别用大模型",
+        "startTime": 327.25,
+        "endTime": 421.79
+      },
+      {
+        "title": "造一个靠谱的大模型裁判，再亲手校准它",
+        "startTime": 421.79,
+        "endTime": 651.1
+      },
+      {
+        "title": "工程闭环：配对检验、开放编码归因与代码兜底",
+        "startTime": 651.1,
+        "endTime": 914.04
+      },
+      {
+        "title": "收尾：把玄学拉回软件工程",
+        "startTime": 914.04,
+        "endTime": 958.66
+      }
+    ],
+    "published_at": "2026-12-06T18:35:31+00:00"
   }
 ]
