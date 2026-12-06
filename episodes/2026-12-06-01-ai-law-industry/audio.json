@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-06-01-ai-law-industry/2026-12-06-01-ai-law-industry.mp3",
+  "bytes": 9235099,
+  "duration": 1152.9,
+  "chapters": [
+    {
+      "title": "开场：全员上车，为什么账单反倒涨了",
+      "startTime": 0.0,
+      "endTime": 93.07
+    },
+    {
+      "title": "第一道黑洞：按小时计费的激励错位",
+      "startTime": 93.07,
+      "endTime": 226.13
+    },
+    {
+      "title": "第二道黑洞：责任不能外包，核验比重写还慢",
+      "startTime": 226.13,
+      "endTime": 458.57
+    },
+    {
+      "title": "被机构叙事漏掉的暗流：客户反杀与练手活消失",
+      "startTime": 458.57,
+      "endTime": 684.0
+    },
+    {
+      "title": "两头逃逸的工具格局：大平台、模型厂与本地工作台",
+      "startTime": 684.0,
+      "endTime": 908.96
+    },
+    {
+      "title": "最会用的人在做什么，以及进场的真机会",
+      "startTime": 908.96,
+      "endTime": 1100.35
+    },
+    {
+      "title": "收尾：强责任行业的先行样本",
+      "startTime": 1100.35,
+      "endTime": 1152.92
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "ede08cc3485383f6ec128376b62cddcb5d3d2bac36196180f4b395c9a49834f2",
+  "rendered_at": "2026-12-06T18:33:43+00:00"
+}

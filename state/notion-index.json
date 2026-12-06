@@ -761,10 +761,551 @@
           "made_from_edit": "2026-11-23T05:02:38Z"
         }
       ]
+    },
+    "418d45e5266780a8bf98dc6a15ab0c73": {
+      "title": "01 逻辑学导论",
+      "category": "100 books",
+      "url": "https://app.notion.com/p/418d45e5266780a8bf98dc6a15ab0c73",
+      "last_edited": "2026-11-24T12:56:45Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book01-intro-logic",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-24T12:56:45Z"
+        }
+      ]
+    },
+    "419d45e526678181a473c4c2b879b70a": {
+      "title": "15 芯片战争：世界最关键技术的争夺战",
+      "category": "100 books",
+      "url": "https://app.notion.com/p/419d45e526678181a473c4c2b879b70a",
+      "last_edited": "2026-11-21T07:02:32Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book15-chip-war",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-21T07:02:32Z"
+        }
+      ]
+    },
+    "419d45e52667815590e9dd9cde7a57eb": {
+      "title": "28 资治通鉴",
+      "category": "100 books",
+      "url": "https://app.notion.com/p/419d45e52667815590e9dd9cde7a57eb",
+      "last_edited": "2026-11-16T00:45:47Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book28-zizhi-tongjian",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-16T00:45:47Z"
+        }
+      ]
+    },
+    "419d45e52667815e8242ce111838d2ad": {
+      "title": "44 黄河边的中国：一个学者对乡村社会的观察与思考",
+      "category": "100 books",
+      "url": "https://app.notion.com/p/419d45e52667815e8242ce111838d2ad",
+      "last_edited": "2026-11-16T00:57:32Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book44-yellow-river",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-16T00:57:32Z"
+        }
+      ]
+    },
+    "419d45e52667817dbcd7fa2aeb25cf17": {
+      "title": "56 论语新解",
+      "category": "100 books",
+      "url": "https://app.notion.com/p/419d45e52667817dbcd7fa2aeb25cf17",
+      "last_edited": "2026-11-16T05:09:11Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book56-lunyu",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-16T05:09:11Z"
+        }
+      ]
+    },
+    "419d45e526678169a989e3bf8f894042": {
+      "title": "71 杜甫诗选注",
+      "category": "100 books",
+      "url": "https://app.notion.com/p/419d45e526678169a989e3bf8f894042",
+      "last_edited": "2026-11-16T05:25:09Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book71-dufu",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-16T05:25:09Z"
+        }
+      ]
+    },
+    "419d45e5266781cfbb0cf8c43d6dda3b": {
+      "title": "89 哥德尔、艾舍尔、巴赫：集异璧之大成",
+      "category": "100 books",
+      "url": "https://app.notion.com/p/419d45e5266781cfbb0cf8c43d6dda3b",
+      "last_edited": "2026-11-24T08:47:22Z",
+      "episodes": [
+        {
+          "id": "2026-12-01-book89-geb",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-24T08:47:22Z"
+        }
+      ]
+    },
+    "420d45e52667819f946ee0c3fff68e91": {
+      "title": "法律",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e52667819f946ee0c3fff68e91",
+      "last_edited": "2026-12-05T05:33:38Z",
+      "episodes": [
+        {
+          "id": "2026-12-06-01-ai-law-industry",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-05T05:33:38Z"
+        }
+      ]
+    },
+    "419d45e52667813da331f40b20e014d1": {
+      "title": "04 概率论沉思录",
+      "category": "100 books / 模块一 破妄与祛魅",
+      "url": "https://app.notion.com/p/419d45e52667813da331f40b20e014d1",
+      "last_edited": "2026-11-28T03:49:01Z",
+      "episodes": [
+        {
+          "id": "2026-12-06-02-jaynes-probability",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-28T03:49:01Z"
+        }
+      ]
+    },
+    "427d45e5266781eaa65ed1adad7fe1c6": {
+      "title": "01 核心概念与指标",
+      "category": "Agent 评测面试手册",
+      "url": "https://app.notion.com/p/427d45e5266781eaa65ed1adad7fe1c6",
+      "last_edited": "2026-11-29T07:54:24Z",
+      "episodes": [
+        {
+          "id": "2026-12-06-03-agent-eval-handbook",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-29T07:54:24Z"
+        }
+      ]
+    },
+    "427d45e526678165b434f22563f422ab": {
+      "title": "03 打分器与 LLM-as-Judge",
+      "category": "Agent 评测面试手册",
+      "url": "https://app.notion.com/p/427d45e526678165b434f22563f422ab",
+      "last_edited": "2026-11-29T07:54:24Z",
+      "episodes": [
+        {
+          "id": "2026-12-06-03-agent-eval-handbook",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-29T07:54:24Z"
+        }
+      ]
+    },
+    "427d45e5266781a9b4d4e6b8f37158f1": {
+      "title": "04 运行、Trace 与失败归因",
+      "category": "Agent 评测面试手册",
+      "url": "https://app.notion.com/p/427d45e5266781a9b4d4e6b8f37158f1",
+      "last_edited": "2026-11-29T07:54:24Z",
+      "episodes": [
+        {
+          "id": "2026-12-06-03-agent-eval-handbook",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-29T07:54:24Z"
+        }
+      ]
+    },
+    "420d45e5266781049efffa40e9b1c5ca": {
+      "title": "医疗健康｜医药研发",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781049efffa40e9b1c5ca",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e526678156ac4fea17afe7f264": {
+      "title": "教育与知识｜学术科研",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e526678156ac4fea17afe7f264",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e52667816d9abaf7f428a1ec6d": {
+      "title": "内容与创意｜游戏",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e52667816d9abaf7f428a1ec6d",
+      "last_edited": "2026-12-05T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e526678170b5ebeb092c880070": {
+      "title": "科技与软件｜IT 运维与安全",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e526678170b5ebeb092c880070",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e526678173830dc5f157d27837": {
+      "title": "内容与创意｜短剧与影视",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e526678173830dc5f157d27837",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e52667817c8ff7eccd3352940e": {
+      "title": "工业与实体｜物流与供应链",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e52667817c8ff7eccd3352940e",
+      "last_edited": "2026-12-05T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e52667817db85aee4edb44f2de": {
+      "title": "金融｜银行",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e52667817db85aee4edb44f2de",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781869f67ebe56bc436f3": {
+      "title": "商业与消费｜客户服务",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781869f67ebe56bc436f3",
+      "last_edited": "2026-12-05T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e526678190ba9de9bd23c14874": {
+      "title": "医疗健康｜医院与临床",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e526678190ba9de9bd23c14874",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e526678196b8a6feb83b987791": {
+      "title": "专业服务｜人力资源与招聘",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e526678196b8a6feb83b987791",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781979534c9cfbe7fbe81": {
+      "title": "商业与消费｜电商",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781979534c9cfbe7fbe81",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e526678198ab16d1821f870567": {
+      "title": "工业与实体｜制造",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e526678198ab16d1821f870567",
+      "last_edited": "2026-12-05T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e52667819eabebcf830271f26f": {
+      "title": "内容与创意｜广告与营销",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e52667819eabebcf830271f26f",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e52667819eb774cdfa39d5aeff": {
+      "title": "工业与实体｜农业",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e52667819eb774cdfa39d5aeff",
+      "last_edited": "2026-12-05T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781cabe56f2b4fd88ff63": {
+      "title": "金融｜保险",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781cabe56f2b4fd88ff63",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781d7912cc5952f97701b": {
+      "title": "工业与实体｜能源与电力",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781d7912cc5952f97701b",
+      "last_edited": "2026-12-05T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781e7be39e38cc24434be": {
+      "title": "专业服务｜会计、审计与税务",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781e7be39e38cc24434be",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781ee919de53c280d7e09": {
+      "title": "公共部门｜政务服务",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781ee919de53c280d7e09",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781ff9919c9804aff09c4": {
+      "title": "科技与软件｜软件开发",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781ff9919c9804aff09c4",
+      "last_edited": "2026-12-05T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781c29d6bed387f858dc2": {
+      "title": "教育与知识｜教育",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781c29d6bed387f858dc2",
+      "last_edited": "2026-12-05T00:00:00Z",
+      "episodes": []
+    },
+    "427d45e5266781df9403fdfb0ffc7016": {
+      "title": "02 评测集构建",
+      "category": "Agent 评测面试手册",
+      "url": "https://app.notion.com/p/427d45e5266781df9403fdfb0ffc7016",
+      "last_edited": "2026-11-29T07:54:24Z",
+      "episodes": []
+    },
+    "427d45e526678120b31df64c453a2be5": {
+      "title": "05 离线 / 在线评测与 CI 回归",
+      "category": "Agent 评测面试手册",
+      "url": "https://app.notion.com/p/427d45e526678120b31df64c453a2be5",
+      "last_edited": "2026-11-29T07:54:24Z",
+      "episodes": []
+    },
+    "427d45e5266781849389f08f76a0bcb7": {
+      "title": "06 场景专题：RAG、多轮、Coding、浏览器、安全",
+      "category": "Agent 评测面试手册",
+      "url": "https://app.notion.com/p/427d45e5266781849389f08f76a0bcb7",
+      "last_edited": "2026-11-29T07:54:24Z",
+      "episodes": []
+    },
+    "427d45e5266781438028e0c5cdbc2194": {
+      "title": "07 开源工具与基准速查",
+      "category": "Agent 评测面试手册",
+      "url": "https://app.notion.com/p/427d45e5266781438028e0c5cdbc2194",
+      "last_edited": "2026-11-29T07:54:24Z",
+      "episodes": []
+    },
+    "427d45e5266781c98862f2adf9a5d964": {
+      "title": "08 高频面试题与参考答案",
+      "category": "Agent 评测面试手册",
+      "url": "https://app.notion.com/p/427d45e5266781c98862f2adf9a5d964",
+      "last_edited": "2026-11-29T07:54:24Z",
+      "episodes": []
+    },
+    "427d45e5266781daa371fc43187d796f": {
+      "title": "09 项目讲述模板与简历写法",
+      "category": "Agent 评测面试手册",
+      "url": "https://app.notion.com/p/427d45e5266781daa371fc43187d796f",
+      "last_edited": "2026-11-29T07:54:24Z",
+      "episodes": []
+    },
+    "423d45e52667811caa71f1739463380b": {
+      "title": "01-分布式理论与一致性模型",
+      "category": "05-分布式系统与中间件",
+      "url": "https://app.notion.com/p/423d45e52667811caa71f1739463380b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "423d45e526678179b56fdcc0b29a3286": {
+      "title": "02-共识算法与Raft生产工程",
+      "category": "05-分布式系统与中间件",
+      "url": "https://app.notion.com/p/423d45e526678179b56fdcc0b29a3286",
+      "last_edited": null,
+      "episodes": []
+    },
+    "41fd45e5266781b2925bcbbca5c74a00": {
+      "title": "大语言模型是怎么造出来的：不用数学也能看懂的通俗版",
+      "category": "独立技术教程",
+      "url": "https://app.notion.com/p/41fd45e5266781b2925bcbbca5c74a00",
+      "last_edited": "2026-11-21T15:01:00Z",
+      "episodes": []
+    },
+    "420d45e52667815c9dcec4d0e94b28d7": {
+      "title": "Pi Agent 源码精读：从 agent loop 到能扛住面试",
+      "category": "独立技术教程",
+      "url": "https://app.notion.com/p/420d45e52667815c9dcec4d0e94b28d7",
+      "last_edited": null,
+      "episodes": []
+    },
+    "420d45e5266781ef85a3f16b246c3967": {
+      "title": "DeepSeek Harness 源码级教程：从 agent loop 到能扛住面试",
+      "category": "独立技术教程",
+      "url": "https://app.notion.com/p/420d45e5266781ef85a3f16b246c3967",
+      "last_edited": null,
+      "episodes": []
+    },
+    "420d45e52667819389bae5c2c3795906": {
+      "title": "Linger 源码级教程：从“知道 coding agent”到能扛住面试拷问",
+      "category": "独立技术教程",
+      "url": "https://app.notion.com/p/420d45e52667819389bae5c2c3795906",
+      "last_edited": null,
+      "episodes": []
+    },
+    "420d45e526678141a730e39482b237b5": {
+      "title": "Personal Agent 深度教程：从 coding agent 到 Muse / Dots / Duet / OpenClaw / Hermes 的源码级原理",
+      "category": "独立技术教程",
+      "url": "https://app.notion.com/p/420d45e526678141a730e39482b237b5",
+      "last_edited": "2026-11-25T15:17:00Z",
+      "episodes": []
+    },
+    "420d45e52667815ca015d13e5b04170c": {
+      "title": "Agent 沙箱从原理到源码：一篇面试级教程（2026-11）",
+      "category": "独立技术教程",
+      "url": "https://app.notion.com/p/420d45e52667815ca015d13e5b04170c",
+      "last_edited": "2026-11-25T14:05:00Z",
+      "episodes": []
+    },
+    "424d45e526678114a9bcf50297dbfc86": {
+      "title": "故都的秋｜郁达夫",
+      "category": "语文教材文学经典重读库",
+      "url": "https://app.notion.com/p/424d45e526678114a9bcf50297dbfc86",
+      "last_edited": "2026-11-26T03:33:50Z",
+      "episodes": []
+    },
+    "424d45e526678108907cc64fa727ed00": {
+      "title": "我与地坛（节选）｜史铁生",
+      "category": "语文教材文学经典重读库",
+      "url": "https://app.notion.com/p/424d45e526678108907cc64fa727ed00",
+      "last_edited": "2026-11-26T03:33:53Z",
+      "episodes": []
+    },
+    "424d45e52667815db6e3cb838aeb20e7": {
+      "title": "老舍三篇：济南的冬天・草原・北京的春节",
+      "category": "语文教材文学经典重读库",
+      "url": "https://app.notion.com/p/424d45e52667815db6e3cb838aeb20e7",
+      "last_edited": "2026-11-26T11:26:00Z",
+      "episodes": []
+    },
+    "424d45e52667811fa607f34ce8826591": {
+      "title": "人间烟火与生活美学：腊八粥・端午的鸭蛋・昆明的雨",
+      "category": "语文教材文学经典重读库",
+      "url": "https://app.notion.com/p/424d45e52667811fa607f34ce8826591",
+      "last_edited": "2026-11-26T11:29:00Z",
+      "episodes": []
+    },
+    "424d45e5266781919ca0c1bd5872163e": {
+      "title": "秋天的怀念｜史铁生",
+      "category": "语文教材文学经典重读库",
+      "url": "https://app.notion.com/p/424d45e5266781919ca0c1bd5872163e",
+      "last_edited": "2026-11-26T11:20:00Z",
+      "episodes": []
+    },
+    "424d45e5266781e7851fec80fcb7454b": {
+      "title": "美学与阅读方法论四篇：谈读书・山水画的意境・无言之美・驱遣我们的想象",
+      "category": "语文教材文学经典重读库",
+      "url": "https://app.notion.com/p/424d45e5266781e7851fec80fcb7454b",
+      "last_edited": "2026-11-26T11:29:00Z",
+      "episodes": []
+    },
+    "419d45e5266781979e31d0238a17a609": {
+      "title": "03 统计学",
+      "category": "100 books / 模块一 破妄与祛魅",
+      "url": "https://app.notion.com/p/419d45e5266781979e31d0238a17a609",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e526678184ba1ce7dc47ace249": {
+      "title": "05 不确定状况下的判断：启发式和偏差",
+      "category": "100 books / 模块一 破妄与祛魅",
+      "url": "https://app.notion.com/p/419d45e526678184ba1ce7dc47ace249",
+      "last_edited": "2026-11-24T13:03:00Z",
+      "episodes": []
+    },
+    "419d45e526678129b9ceecb9bfa9d2f9": {
+      "title": "06 为什么：关于因果关系的新科学",
+      "category": "100 books / 模块一 破妄与祛魅",
+      "url": "https://app.notion.com/p/419d45e526678129b9ceecb9bfa9d2f9",
+      "last_edited": "2026-11-24T13:03:00Z",
+      "episodes": []
+    },
+    "419d45e5266781deafa6cbde187cc6df": {
+      "title": "09 猜想与反驳：科学知识的增长",
+      "category": "100 books / 模块一 破妄与祛魅",
+      "url": "https://app.notion.com/p/419d45e5266781deafa6cbde187cc6df",
+      "last_edited": "2026-11-24T13:06:00Z",
+      "episodes": []
+    },
+    "419d45e5266781e2af3dedde4a5d8092": {
+      "title": "10 科学革命的结构",
+      "category": "100 books / 模块一 破妄与祛魅",
+      "url": "https://app.notion.com/p/419d45e5266781e2af3dedde4a5d8092",
+      "last_edited": "2026-11-24T12:42:00Z",
+      "episodes": []
+    },
+    "419d45e52667810c9cc0f6d0aa7a8af5": {
+      "title": "11 公众舆论",
+      "category": "100 books / 模块一 破妄与祛魅",
+      "url": "https://app.notion.com/p/419d45e52667810c9cc0f6d0aa7a8af5",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e5266781a5af54d14534e85874": {
+      "title": "14 坟·华盖集·而已集",
+      "category": "100 books / 模块一 破妄与祛魅",
+      "url": "https://app.notion.com/p/419d45e5266781a5af54d14534e85874",
+      "last_edited": null,
+      "episodes": []
+    },
+    "419d45e52667818daf2cc5fe40132ae5": {
+      "title": "22 国家的视角",
+      "category": "100 books / 模块二 系统、博弈与全球结构",
+      "url": "https://app.notion.com/p/419d45e52667818daf2cc5fe40132ae5",
+      "last_edited": "2026-11-21T07:03:00Z",
+      "episodes": []
+    },
+    "419d45e526678127bd3ae85b87355b99": {
+      "title": "24 大转型：我们时代的政治与经济起源",
+      "category": "100 books / 模块二 系统、博弈与全球结构",
+      "url": "https://app.notion.com/p/419d45e526678127bd3ae85b87355b99",
+      "last_edited": "2026-11-21T07:03:00Z",
+      "episodes": []
+    },
+    "419d45e526678189aceef7b3a3b43be2": {
+      "title": "27 漫长的20世纪：金钱、权力与我们社会的根源",
+      "category": "100 books / 模块二 系统、博弈与全球结构",
+      "url": "https://app.notion.com/p/419d45e526678189aceef7b3a3b43be2",
+      "last_edited": "2026-11-21T04:37:00Z",
+      "episodes": []
+    },
+    "419d45e5266781178378dda19a8d7d99": {
+      "title": "46 跨越边界的社区：北京“浙江村”的生活史",
+      "category": "100 books / 模块四 当代中国现场",
+      "url": "https://app.notion.com/p/419d45e5266781178378dda19a8d7d99",
+      "last_edited": "2026-11-16T00:59:00Z",
+      "episodes": []
+    },
+    "419d45e52667815bbf24e342df816caf": {
+      "title": "65 艾希曼在耶路撒冷：一份关于平庸的恶的报告",
+      "category": "100 books / 模块五 人格底盘",
+      "url": "https://app.notion.com/p/419d45e52667815bbf24e342df816caf",
+      "last_edited": "2026-11-16T05:18:00Z",
+      "episodes": []
+    },
+    "419d45e526678119afd0f68b06ce20ef": {
+      "title": "66 被淹没与被拯救的",
+      "category": "100 books / 模块五 人格底盘",
+      "url": "https://app.notion.com/p/419d45e526678119afd0f68b06ce20ef",
+      "last_edited": "2026-11-16T05:19:00Z",
+      "episodes": []
+    },
+    "419d45e5266781edb8eac0df406410f8": {
+      "title": "82 小径分岔的花园",
+      "category": "100 books / 模块六 审美标尺",
+      "url": "https://app.notion.com/p/419d45e5266781edb8eac0df406410f8",
+      "last_edited": "2026-11-16T05:40:00Z",
+      "episodes": []
+    },
+    "419d45e5266781f68291e0608fbd9183": {
+      "title": "84 艺术与错觉：图画再现的心理学研究",
+      "category": "100 books / 模块六 审美标尺",
+      "url": "https://app.notion.com/p/419d45e5266781f68291e0608fbd9183",
+      "last_edited": "2026-11-16T05:43:00Z",
+      "episodes": []
     }
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "09-源码精读"
+    "last_category": "Agent 评测面试手册"
   }
 }
