@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Sun, 06 Dec 2026 18:35:31 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 18:00:26 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -744,6 +744,48 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-06-03-agent-eval-handbook.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从摆摊到上市（一）：一杯咖啡、定价陷阱与单位经济</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-07-01-build-company-ch0-3</link>
+<description>新系列《从摆摊到上市：重建一家公司》第一期，精读第零章到第三章。从阿满摆摊第一天收款一百六十五块却时薪十一块聊起，拆解需求四因子、妈妈测试、定价三条线、暴雪雪铲公平感，以及盈亏平衡、沉没成本和咖啡机瓶颈思维。</description>
+<content:encoded><![CDATA[<p>新系列《从摆摊到上市：重建一家公司》第一期，精读第零章到第三章。从阿满摆摊第一天收款一百六十五块却时薪十一块聊起，拆解需求四因子、妈妈测试、定价三条线、暴雪雪铲公平感，以及盈亏平衡、沉没成本和咖啡机瓶颈思维。</p><p>章节</p><ul><li>00:00:00 开场：收款一百六十五块，为什么时薪只有十一块</li><li>00:01:40 第零章：为什么先摆摊，最小的交易怎么算账</li><li>00:05:48 第一章：卖不动的时候，别急着降价和加新品</li><li>00:10:21 第二章：定价的三条线、漏算的牛奶和暴雪雪铲</li><li>00:15:18 第三章：三杯还是三十杯，边际贡献与沉没成本</li><li>00:20:01 瓶颈思维与收尾：为什么早高峰美式比拿铁赚钱一倍</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/42fd45e52667810ab983d23f96bafe16">第 0 章　一个人、一个客户、一笔交易</a></li><li><a href="https://app.notion.com/p/42fd45e526678170ac0cc6ebf1ca1663">第 1 章　卖给谁、卖什么</a></li><li><a href="https://app.notion.com/p/42fd45e5266781dd8b3deae3694a0b16">第 2 章　定价</a></li><li><a href="https://app.notion.com/p/42fd45e52667811aa1a1fa1629a82595">第 3 章　单位经济与盈亏平衡</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-07-01-build-company-ch0-3</guid>
+<pubDate>Mon, 07 Dec 2026 18:00:26 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-07-01-build-company-ch0-3/2026-12-07-01-build-company-ch0-3.mp3" length="10485780" type="audio/mpeg"/>
+<itunes:duration>00:21:49</itunes:duration>
+<itunes:episode>53</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-07-01-build-company-ch0-3.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>数据库离线同步 Hive 与批量 ETL：怎么把业务库搬进数仓而不打挂线上</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-07-02-hive-offline-etl</link>
+<description>半夜增量同步全程绿灯，一周后怎么悄悄少了上千条订单？拆解从业务库同步到 Hive 的全局链路、引擎选型、全量增量与拉链表、Parquet 列存与分桶调优，以及跨零点长事务、稀疏主键切片倾斜和 HDFS 小文件等实战暗坑。</description>
+<content:encoded><![CDATA[<p>半夜增量同步全程绿灯，一周后怎么悄悄少了上千条订单？拆解从业务库同步到 Hive 的全局链路、引擎选型、全量增量与拉链表、Parquet 列存与分桶调优，以及跨零点长事务、稀疏主键切片倾斜和 HDFS 小文件等实战暗坑。</p><p>章节</p><ul><li>00:00:00 开场：全程绿灯却丢了上千条订单的半夜同步</li><li>00:01:23 全局链路与同步引擎选型：从 Sqoop 到 SeaTunnel</li><li>00:03:48 三种核心同步模式：全量、增量与拉链表</li><li>00:07:19 底层存储调优：列存、压缩、分区与分桶</li><li>00:09:31 四大实战暗坑：从打挂从库到跨零点幽灵窗口</li><li>00:13:53 进阶三问与收尾：分库分表、幂等质检与湖仓共存</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/42ed45e52667819190a9cccc83f5baed">12-数据库离线同步Hive与批量ETL架构</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-07-02-hive-offline-etl</guid>
+<pubDate>Mon, 07 Dec 2026 18:00:26 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-07-02-hive-offline-etl/2026-12-07-02-hive-offline-etl.mp3" length="7930951" type="audio/mpeg"/>
+<itunes:duration>00:16:30</itunes:duration>
+<itunes:episode>54</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-07-02-hive-offline-etl.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>大规模离线对账系统：从日切假告警到三层幂等闭环</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-07-03-offline-reconciliation</link>
+<description>承接上一期数据入仓，拆解亿级日流水下的金融级离线对账系统：三道对账防线、用在线缓冲池清零跨零点假告警、Spark 全外连接与防重复扣款倾斜的暗坑、金额不平红线与三层幂等防重跑，以及配置化中台与准实时止血双层防线。</description>
+<content:encoded><![CDATA[<p>承接上一期数据入仓，拆解亿级日流水下的金融级离线对账系统：三道对账防线、用在线缓冲池清零跨零点假告警、Spark 全外连接与防重复扣款倾斜的暗坑、金额不平红线与三层幂等防重跑，以及配置化中台与准实时止血双层防线。</p><p>章节</p><ul><li>00:00:00 开场：两万条假告警、一分不差的假平账，和重跑赔掉几十万</li><li>00:01:30 全景认知：三道对账防线与五层架构</li><li>00:03:21 日切与在途缓冲池：把百分之九十的假告警清零</li><li>00:05:45 亿级核对引擎：Spark 全外连接与两个隐蔽暗坑</li><li>00:08:45 脏数据三连坑：文件传一半、格式乱、部分退款</li><li>00:10:44 差错处置红线、三层幂等与双层防线收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/42ed45e5266781cabb9ed2de20a7d726">14-大规模离线对账系统设计与工程实践</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-07-03-offline-reconciliation</guid>
+<pubDate>Mon, 07 Dec 2026 18:00:26 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-07-03-offline-reconciliation/2026-12-07-03-offline-reconciliation.mp3" length="7421571" type="audio/mpeg"/>
+<itunes:duration>00:15:26</itunes:duration>
+<itunes:episode>55</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-07-03-offline-reconciliation.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

@@ -3125,5 +3125,170 @@
       }
     ],
     "published_at": "2026-12-06T18:35:31+00:00"
+  },
+  {
+    "id": "2026-12-07-01-build-company-ch0-3",
+    "seq": 53,
+    "title": "从摆摊到上市（一）：一杯咖啡、定价陷阱与单位经济",
+    "description": "新系列《从摆摊到上市：重建一家公司》第一期，精读第零章到第三章。从阿满摆摊第一天收款一百六十五块却时薪十一块聊起，拆解需求四因子、妈妈测试、定价三条线、暴雪雪铲公平感，以及盈亏平衡、沉没成本和咖啡机瓶颈思维。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "第 0 章　一个人、一个客户、一笔交易",
+        "url": "https://app.notion.com/p/42fd45e52667810ab983d23f96bafe16",
+        "last_edited": "2026-12-07T06:29:38Z"
+      },
+      {
+        "title": "第 1 章　卖给谁、卖什么",
+        "url": "https://app.notion.com/p/42fd45e526678170ac0cc6ebf1ca1663",
+        "last_edited": "2026-12-07T06:44:45Z"
+      },
+      {
+        "title": "第 2 章　定价",
+        "url": "https://app.notion.com/p/42fd45e5266781dd8b3deae3694a0b16",
+        "last_edited": "2026-12-07T07:28:43Z"
+      },
+      {
+        "title": "第 3 章　单位经济与盈亏平衡",
+        "url": "https://app.notion.com/p/42fd45e52667811aa1a1fa1629a82595",
+        "last_edited": "2026-12-07T06:43:28Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-07-01-build-company-ch0-3/2026-12-07-01-build-company-ch0-3.mp3",
+    "bytes": 10485780,
+    "duration": 1309.1,
+    "chapters": [
+      {
+        "title": "开场：收款一百六十五块，为什么时薪只有十一块",
+        "startTime": 0.0,
+        "endTime": 100.01
+      },
+      {
+        "title": "第零章：为什么先摆摊，最小的交易怎么算账",
+        "startTime": 100.01,
+        "endTime": 348.38
+      },
+      {
+        "title": "第一章：卖不动的时候，别急着降价和加新品",
+        "startTime": 348.38,
+        "endTime": 621.04
+      },
+      {
+        "title": "第二章：定价的三条线、漏算的牛奶和暴雪雪铲",
+        "startTime": 621.04,
+        "endTime": 918.43
+      },
+      {
+        "title": "第三章：三杯还是三十杯，边际贡献与沉没成本",
+        "startTime": 918.43,
+        "endTime": 1201.6
+      },
+      {
+        "title": "瓶颈思维与收尾：为什么早高峰美式比拿铁赚钱一倍",
+        "startTime": 1201.6,
+        "endTime": 1309.1
+      }
+    ],
+    "published_at": "2026-12-07T18:00:26+00:00"
+  },
+  {
+    "id": "2026-12-07-02-hive-offline-etl",
+    "seq": 54,
+    "title": "数据库离线同步 Hive 与批量 ETL：怎么把业务库搬进数仓而不打挂线上",
+    "description": "半夜增量同步全程绿灯，一周后怎么悄悄少了上千条订单？拆解从业务库同步到 Hive 的全局链路、引擎选型、全量增量与拉链表、Parquet 列存与分桶调优，以及跨零点长事务、稀疏主键切片倾斜和 HDFS 小文件等实战暗坑。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "12-数据库离线同步Hive与批量ETL架构",
+        "url": "https://app.notion.com/p/42ed45e52667819190a9cccc83f5baed",
+        "last_edited": "2026-12-06T14:01:55Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-07-02-hive-offline-etl/2026-12-07-02-hive-offline-etl.mp3",
+    "bytes": 7930951,
+    "duration": 990.1,
+    "chapters": [
+      {
+        "title": "开场：全程绿灯却丢了上千条订单的半夜同步",
+        "startTime": 0.0,
+        "endTime": 83.84
+      },
+      {
+        "title": "全局链路与同步引擎选型：从 Sqoop 到 SeaTunnel",
+        "startTime": 83.84,
+        "endTime": 228.26
+      },
+      {
+        "title": "三种核心同步模式：全量、增量与拉链表",
+        "startTime": 228.26,
+        "endTime": 439.3
+      },
+      {
+        "title": "底层存储调优：列存、压缩、分区与分桶",
+        "startTime": 439.3,
+        "endTime": 571.29
+      },
+      {
+        "title": "四大实战暗坑：从打挂从库到跨零点幽灵窗口",
+        "startTime": 571.29,
+        "endTime": 833.62
+      },
+      {
+        "title": "进阶三问与收尾：分库分表、幂等质检与湖仓共存",
+        "startTime": 833.62,
+        "endTime": 990.09
+      }
+    ],
+    "published_at": "2026-12-07T18:00:26+00:00"
+  },
+  {
+    "id": "2026-12-07-03-offline-reconciliation",
+    "seq": 55,
+    "title": "大规模离线对账系统：从日切假告警到三层幂等闭环",
+    "description": "承接上一期数据入仓，拆解亿级日流水下的金融级离线对账系统：三道对账防线、用在线缓冲池清零跨零点假告警、Spark 全外连接与防重复扣款倾斜的暗坑、金额不平红线与三层幂等防重跑，以及配置化中台与准实时止血双层防线。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "14-大规模离线对账系统设计与工程实践",
+        "url": "https://app.notion.com/p/42ed45e5266781cabb9ed2de20a7d726",
+        "last_edited": "2026-12-06T14:01:56Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-07-03-offline-reconciliation/2026-12-07-03-offline-reconciliation.mp3",
+    "bytes": 7421571,
+    "duration": 926.5,
+    "chapters": [
+      {
+        "title": "开场：两万条假告警、一分不差的假平账，和重跑赔掉几十万",
+        "startTime": 0.0,
+        "endTime": 90.65
+      },
+      {
+        "title": "全景认知：三道对账防线与五层架构",
+        "startTime": 90.65,
+        "endTime": 201.92
+      },
+      {
+        "title": "日切与在途缓冲池：把百分之九十的假告警清零",
+        "startTime": 201.92,
+        "endTime": 345.26
+      },
+      {
+        "title": "亿级核对引擎：Spark 全外连接与两个隐蔽暗坑",
+        "startTime": 345.26,
+        "endTime": 525.27
+      },
+      {
+        "title": "脏数据三连坑：文件传一半、格式乱、部分退款",
+        "startTime": 525.27,
+        "endTime": 644.69
+      },
+      {
+        "title": "差错处置红线、三层幂等与双层防线收尾",
+        "startTime": 644.69,
+        "endTime": 926.48
+      }
+    ],
+    "published_at": "2026-12-07T18:00:26+00:00"
   }
 ]
