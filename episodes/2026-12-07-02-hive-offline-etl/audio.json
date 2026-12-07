@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-07-02-hive-offline-etl/2026-12-07-02-hive-offline-etl.mp3",
+  "bytes": 7930951,
+  "duration": 990.1,
+  "chapters": [
+    {
+      "title": "开场：全程绿灯却丢了上千条订单的半夜同步",
+      "startTime": 0.0,
+      "endTime": 83.84
+    },
+    {
+      "title": "全局链路与同步引擎选型：从 Sqoop 到 SeaTunnel",
+      "startTime": 83.84,
+      "endTime": 228.26
+    },
+    {
+      "title": "三种核心同步模式：全量、增量与拉链表",
+      "startTime": 228.26,
+      "endTime": 439.3
+    },
+    {
+      "title": "底层存储调优：列存、压缩、分区与分桶",
+      "startTime": 439.3,
+      "endTime": 571.29
+    },
+    {
+      "title": "四大实战暗坑：从打挂从库到跨零点幽灵窗口",
+      "startTime": 571.29,
+      "endTime": 833.62
+    },
+    {
+      "title": "进阶三问与收尾：分库分表、幂等质检与湖仓共存",
+      "startTime": 833.62,
+      "endTime": 990.09
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "65b719a12ee9d4ff83fef237676a6c97492153aa544cde7cd67f83514d80b9d8",
+  "rendered_at": "2026-12-07T17:59:25+00:00"
+}

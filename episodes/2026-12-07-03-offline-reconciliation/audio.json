@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-07-03-offline-reconciliation/2026-12-07-03-offline-reconciliation.mp3",
+  "bytes": 7421571,
+  "duration": 926.5,
+  "chapters": [
+    {
+      "title": "开场：两万条假告警、一分不差的假平账，和重跑赔掉几十万",
+      "startTime": 0.0,
+      "endTime": 90.65
+    },
+    {
+      "title": "全景认知：三道对账防线与五层架构",
+      "startTime": 90.65,
+      "endTime": 201.92
+    },
+    {
+      "title": "日切与在途缓冲池：把百分之九十的假告警清零",
+      "startTime": 201.92,
+      "endTime": 345.26
+    },
+    {
+      "title": "亿级核对引擎：Spark 全外连接与两个隐蔽暗坑",
+      "startTime": 345.26,
+      "endTime": 525.27
+    },
+    {
+      "title": "脏数据三连坑：文件传一半、格式乱、部分退款",
+      "startTime": 525.27,
+      "endTime": 644.69
+    },
+    {
+      "title": "差错处置红线、三层幂等与双层防线收尾",
+      "startTime": 644.69,
+      "endTime": 926.48
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "42a6d9ca8129ba344a3b43a9ee43bac9bb43f69fe1206ea78084a7db5a99f59a",
+  "rendered_at": "2026-12-07T17:59:52+00:00"
+}

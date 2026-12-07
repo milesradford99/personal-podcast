@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-07-01-build-company-ch0-3/2026-12-07-01-build-company-ch0-3.mp3",
+  "bytes": 10485780,
+  "duration": 1309.1,
+  "chapters": [
+    {
+      "title": "开场：收款一百六十五块，为什么时薪只有十一块",
+      "startTime": 0.0,
+      "endTime": 100.01
+    },
+    {
+      "title": "第零章：为什么先摆摊，最小的交易怎么算账",
+      "startTime": 100.01,
+      "endTime": 348.38
+    },
+    {
+      "title": "第一章：卖不动的时候，别急着降价和加新品",
+      "startTime": 348.38,
+      "endTime": 621.04
+    },
+    {
+      "title": "第二章：定价的三条线、漏算的牛奶和暴雪雪铲",
+      "startTime": 621.04,
+      "endTime": 918.43
+    },
+    {
+      "title": "第三章：三杯还是三十杯，边际贡献与沉没成本",
+      "startTime": 918.43,
+      "endTime": 1201.6
+    },
+    {
+      "title": "瓶颈思维与收尾：为什么早高峰美式比拿铁赚钱一倍",
+      "startTime": 1201.6,
+      "endTime": 1309.1
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "1835904083c16014c063c1ed24fce2a2720b2a321cd812ac807fc0d7c6364664",
+  "rendered_at": "2026-12-07T17:58:58+00:00"
+}

@@ -1302,10 +1302,186 @@
       "url": "https://app.notion.com/p/419d45e5266781f68291e0608fbd9183",
       "last_edited": "2026-11-16T05:43:00Z",
       "episodes": []
+    },
+    "42fd45e52667810ab983d23f96bafe16": {
+      "title": "第 0 章　一个人、一个客户、一笔交易",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667810ab983d23f96bafe16",
+      "last_edited": "2026-12-07T06:29:38Z",
+      "episodes": [
+        {
+          "id": "2026-12-07-01-build-company-ch0-3",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-07T07:28:43Z"
+        }
+      ]
+    },
+    "42fd45e526678170ac0cc6ebf1ca1663": {
+      "title": "第 1 章　卖给谁、卖什么",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678170ac0cc6ebf1ca1663",
+      "last_edited": "2026-12-07T06:44:45Z",
+      "episodes": [
+        {
+          "id": "2026-12-07-01-build-company-ch0-3",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-07T07:28:43Z"
+        }
+      ]
+    },
+    "42fd45e5266781dd8b3deae3694a0b16": {
+      "title": "第 2 章　定价",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781dd8b3deae3694a0b16",
+      "last_edited": "2026-12-07T07:28:43Z",
+      "episodes": [
+        {
+          "id": "2026-12-07-01-build-company-ch0-3",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-07T07:28:43Z"
+        }
+      ]
+    },
+    "42fd45e52667811aa1a1fa1629a82595": {
+      "title": "第 3 章　单位经济与盈亏平衡",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667811aa1a1fa1629a82595",
+      "last_edited": "2026-12-07T06:43:28Z",
+      "episodes": [
+        {
+          "id": "2026-12-07-01-build-company-ch0-3",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-07T07:28:43Z"
+        }
+      ]
+    },
+    "42fd45e5266781229b22d1cdcaf33a17": {
+      "title": "第 4 章　记账",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781229b22d1cdcaf33a17",
+      "last_edited": "2026-12-07T06:05:57Z",
+      "episodes": []
+    },
+    "42fd45e52667818a87c0c019ea8ffb91": {
+      "title": "第 5 章　赚钱却没钱",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667818a87c0c019ea8ffb91",
+      "last_edited": "2026-12-07T06:05:57Z",
+      "episodes": []
+    },
+    "42fd45e52667813bb637f2d8514e1259": {
+      "title": "第 6 章　回头客",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667813bb637f2d8514e1259",
+      "last_edited": "2026-12-07T06:05:57Z",
+      "episodes": []
+    },
+    "42fd45e5266781ef8232fa71adfa9fa6": {
+      "title": "第 7 章　获客",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781ef8232fa71adfa9fa6",
+      "last_edited": "2026-12-07T06:05:57Z",
+      "episodes": []
+    },
+    "42fd45e5266781f7800df479a98a3d12": {
+      "title": "第 8 章　合规第一课",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781f7800df479a98a3d12",
+      "last_edited": "2026-12-07T06:05:57Z",
+      "episodes": []
+    },
+    "42fd45e526678156ae97f34164d4afc7": {
+      "title": "第 9 章　第一个员工",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678156ae97f34164d4afc7",
+      "last_edited": "2026-12-07T06:05:57Z",
+      "episodes": []
+    },
+    "42ed45e52667819190a9cccc83f5baed": {
+      "title": "12-数据库离线同步Hive与批量ETL架构",
+      "category": "04-数据库与存储引擎",
+      "url": "https://app.notion.com/p/42ed45e52667819190a9cccc83f5baed",
+      "last_edited": "2026-12-06T14:01:55Z",
+      "episodes": [
+        {
+          "id": "2026-12-07-02-hive-offline-etl",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-06T14:01:55Z"
+        }
+      ]
+    },
+    "42ed45e5266781cabb9ed2de20a7d726": {
+      "title": "14-大规模离线对账系统设计与工程实践",
+      "category": "07-系统设计",
+      "url": "https://app.notion.com/p/42ed45e5266781cabb9ed2de20a7d726",
+      "last_edited": "2026-12-06T14:01:56Z",
+      "episodes": [
+        {
+          "id": "2026-12-07-03-offline-reconciliation",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-06T14:01:56Z"
+        }
+      ]
+    },
+    "420d45e52667810b8da8d092ceec5283": {
+      "title": "金融｜证券与资管",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e52667810b8da8d092ceec5283",
+      "last_edited": "2026-12-07T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781618990f47bd065a10a": {
+      "title": "工业与实体｜建筑与工程",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781618990f47bd065a10a",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781689405f13ec07d5fd5": {
+      "title": "内容与创意｜新闻媒体",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781689405f13ec07d5fd5",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e526678186ac8cd25ec94e3534": {
+      "title": "内容与创意｜设计",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e526678186ac8cd25ec94e3534",
+      "last_edited": "2026-12-07T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781a88d2aca5bb25c99b6": {
+      "title": "内容与创意｜网文",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781a88d2aca5bb25c99b6",
+      "last_edited": "2026-12-07T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781d1882cd853897af716": {
+      "title": "商业与消费｜零售与餐饮",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781d1882cd853897af716",
+      "last_edited": "2026-12-06T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781eeacb8d9f97b90131b": {
+      "title": "公共部门｜司法",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781eeacb8d9f97b90131b",
+      "last_edited": "2026-12-07T00:00:00Z",
+      "episodes": []
+    },
+    "420d45e5266781f8977bf3ba0bda2791": {
+      "title": "专业服务｜管理咨询",
+      "category": "AI 行业落地研究 / 行业报告库",
+      "url": "https://app.notion.com/p/420d45e5266781f8977bf3ba0bda2791",
+      "last_edited": "2026-12-07T00:00:00Z",
+      "episodes": []
     }
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "Agent 评测面试手册"
+    "last_category": "07-系统设计"
   }
 }
