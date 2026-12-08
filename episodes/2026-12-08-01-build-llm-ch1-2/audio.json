@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-08-01-build-llm-ch1-2/2026-12-08-01-build-llm-ch1-2.mp3",
+  "bytes": 9805162,
+  "duration": 1224.1,
+  "chapters": [
+    {
+      "title": "开场：一句“你讨厌雨”，怎么把语言模型炸成无穷大",
+      "startTime": 0.0,
+      "endTime": 83.71
+    },
+    {
+      "title": "数次数怎么造句，以及用“惊讶”量化好坏",
+      "startTime": 83.71,
+      "endTime": 327.74
+    },
+    {
+      "title": "四十年精妙补丁，为什么还是救不了计数表",
+      "startTime": 327.74,
+      "endTime": 531.64
+    },
+    {
+      "title": "换轨：从开关孤岛到会自己移动的坐标地图",
+      "startTime": 531.64,
+      "endTime": 766.3
+    },
+    {
+      "title": "发动机：反向传播的三条分锅铁律",
+      "startTime": 766.3,
+      "endTime": 951.35
+    },
+    {
+      "title": "拆开黑盒：猫的坐标怎么自己动起来，以及消融实验",
+      "startTime": 951.35,
+      "endTime": 1161.75
+    },
+    {
+      "title": "收尾：今天的大模型还留着什么，以及下一堵墙",
+      "startTime": 1161.75,
+      "endTime": 1224.12
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "218c2af26de65e66e1d02ed3fe2778c7cbe741a1a1b0ec0d0506a7f90f1d65ad",
+  "rendered_at": "2026-12-08T17:51:48+00:00"
+}

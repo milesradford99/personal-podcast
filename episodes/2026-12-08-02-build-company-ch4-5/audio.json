@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-08-02-build-company-ch4-5/2026-12-08-02-build-company-ch4-5.mp3",
+  "bytes": 7860455,
+  "duration": 981.3,
+  "chapters": [
+    {
+      "title": "开场：账面赚了一万一，为什么半夜借三千交房租",
+      "startTime": 0.0,
+      "endTime": 90.32
+    },
+    {
+      "title": "主体分离：先把生意和你自己拆成两个人",
+      "startTime": 90.32,
+      "endTime": 195.8
+    },
+    {
+      "title": "复式记账：每件事问两面，以及财务造假的源头",
+      "startTime": 195.8,
+      "endTime": 456.53
+    },
+    {
+      "title": "赚钱却没钱：钱没有丢，只是变形了",
+      "startTime": 456.53,
+      "endTime": 585.83
+    },
+    {
+      "title": "现金循环周期、黑字倒闭与爆单陷阱",
+      "startTime": 585.83,
+      "endTime": 812.18
+    },
+    {
+      "title": "两条保命规矩与大公司的三张报表",
+      "startTime": 812.18,
+      "endTime": 931.02
+    },
+    {
+      "title": "收尾",
+      "startTime": 931.02,
+      "endTime": 981.29
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "58afeb920fe6f7d9da49ae4124d129de1d867c13d226702dfda3aa722dc52a46",
+  "rendered_at": "2026-12-08T17:52:16+00:00"
+}

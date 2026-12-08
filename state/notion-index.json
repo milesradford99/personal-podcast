@@ -1167,8 +1167,14 @@
       "title": "我与地坛（节选）｜史铁生",
       "category": "语文教材文学经典重读库",
       "url": "https://app.notion.com/p/424d45e526678108907cc64fa727ed00",
-      "last_edited": "2026-11-26T03:33:53Z",
-      "episodes": []
+      "last_edited": "2026-11-26T03:33:53.284Z",
+      "episodes": [
+        {
+          "id": "2026-12-08-03-shitiesheng-ditan",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-26T03:33:53.284Z"
+        }
+      ]
     },
     "424d45e52667815db6e3cb838aeb20e7": {
       "title": "老舍三篇：济南的冬天・草原・北京的春节",
@@ -1188,8 +1194,14 @@
       "title": "秋天的怀念｜史铁生",
       "category": "语文教材文学经典重读库",
       "url": "https://app.notion.com/p/424d45e5266781919ca0c1bd5872163e",
-      "last_edited": "2026-11-26T11:20:00Z",
-      "episodes": []
+      "last_edited": "2026-11-26T11:20:14.696Z",
+      "episodes": [
+        {
+          "id": "2026-12-08-03-shitiesheng-ditan",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-26T11:20:14.696Z"
+        }
+      ]
     },
     "424d45e5266781e7851fec80fcb7454b": {
       "title": "美学与阅读方法论四篇：谈读书・山水画的意境・无言之美・驱遣我们的想象",
@@ -1359,15 +1371,27 @@
       "title": "第 4 章　记账",
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e5266781229b22d1cdcaf33a17",
-      "last_edited": "2026-12-07T06:05:57Z",
-      "episodes": []
+      "last_edited": "2026-12-07T07:11:58.070Z",
+      "episodes": [
+        {
+          "id": "2026-12-08-02-build-company-ch4-5",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-07T07:11:58.070Z"
+        }
+      ]
     },
     "42fd45e52667818a87c0c019ea8ffb91": {
       "title": "第 5 章　赚钱却没钱",
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e52667818a87c0c019ea8ffb91",
-      "last_edited": "2026-12-07T06:05:57Z",
-      "episodes": []
+      "last_edited": "2026-12-07T06:57:12.087Z",
+      "episodes": [
+        {
+          "id": "2026-12-08-02-build-company-ch4-5",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-07T06:57:12.087Z"
+        }
+      ]
     },
     "42fd45e52667813bb637f2d8514e1259": {
       "title": "第 6 章　回头客",
@@ -1478,10 +1502,162 @@
       "url": "https://app.notion.com/p/420d45e5266781f8977bf3ba0bda2791",
       "last_edited": "2026-12-07T00:00:00Z",
       "episodes": []
+    },
+    "430d45e5266781548566ed74f4f07134": {
+      "title": "第 1 章 · 数一数，猜下一个：计数模型与它的死胡同",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e5266781548566ed74f4f07134",
+      "last_edited": "2026-12-08T11:33:56.968Z",
+      "episodes": [
+        {
+          "id": "2026-12-08-01-build-llm-ch1-2",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-08T11:33:56.968Z"
+        }
+      ]
+    },
+    "430d45e5266781aab629c656b619a359": {
+      "title": "第 2 章 · 从查表到学习：词向量、矩阵与反向传播",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e5266781aab629c656b619a359",
+      "last_edited": "2026-12-08T13:14:08.531Z",
+      "episodes": [
+        {
+          "id": "2026-12-08-01-build-llm-ch1-2",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-08T13:14:08.531Z"
+        }
+      ]
+    },
+    "430d45e52667810eb9cde5affdba1535": {
+      "title": "第 3 章 · 把词表封口：字节级子词切分（BPE）",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e52667810eb9cde5affdba1535",
+      "last_edited": "2026-12-08T09:43:00Z",
+      "episodes": []
+    },
+    "430d45e526678108a65ce612690ea35c": {
+      "title": "第 4 章 · 带着记忆往下读：RNN、梯度消失与 LSTM",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e526678108a65ce612690ea35c",
+      "last_edited": "2026-12-08T09:44:00Z",
+      "episodes": []
+    },
+    "430d45e5266781309dd2f16a4a264250": {
+      "title": "第 5 章 · 直接回头看：从注意力到掩码自注意力",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e5266781309dd2f16a4a264250",
+      "last_edited": "2026-12-08T09:44:00Z",
+      "episodes": []
+    },
+    "430d45e52667814792c5e4c87864679f": {
+      "title": "第 6 章 · 组装一个完整的 Transformer 块",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e52667814792c5e4c87864679f",
+      "last_edited": "2026-12-08T09:44:00Z",
+      "episodes": []
+    },
+    "430d45e5266781f0bc51ed3f4823b257": {
+      "title": "第 7 章 · 先读遍天下书：预训练与现代训练工程",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e5266781f0bc51ed3f4823b257",
+      "last_edited": "2026-12-08T09:44:00Z",
+      "episodes": []
+    },
+    "430d45e5266781f0af81ddd1c84470f0": {
+      "title": "第 8 章 · 规模定律与数据工程：预算与燃料怎么配",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e5266781f0af81ddd1c84470f0",
+      "last_edited": "2026-12-08T09:44:00Z",
+      "episodes": []
+    },
+    "430d45e526678111bd83dc2a947467c7": {
+      "title": "第 9 章 · 面向百层训练的现代架构升级",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e526678111bd83dc2a947467c7",
+      "last_edited": "2026-12-08T09:45:00Z",
+      "episodes": []
+    },
+    "430d45e52667818e8e67c56ac662cc09": {
+      "title": "第 10 章 · 从会续写到会听话：对齐（SFT → RLHF → DPO）",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e52667818e8e67c56ac662cc09",
+      "last_edited": "2026-12-08T09:45:00Z",
+      "episodes": []
+    },
+    "430d45e5266781069d08fffc0be52334": {
+      "title": "第 11 章 · 从听话到会思考：思维链与可验证强化学习",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e5266781069d08fffc0be52334",
+      "last_edited": "2026-12-08T09:45:00Z",
+      "episodes": []
+    },
+    "430d45e5266781a289ace449c1586d2c": {
+      "title": "第 12 章 · 单请求加速：KV 缓存、GQA、量化与 FlashAttention",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e5266781a289ace449c1586d2c",
+      "last_edited": "2026-12-08T09:45:00Z",
+      "episodes": []
+    },
+    "430d45e526678173bcbdc397cdddcb72": {
+      "title": "第 13 章 · 同时服务千万人：连续批处理、分页注意力与投机解码",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e526678173bcbdc397cdddcb72",
+      "last_edited": "2026-12-08T09:45:00Z",
+      "episodes": []
+    },
+    "430d45e52667817c8a7ef2feec9aa2f8": {
+      "title": "第 14 章 · 总装演练：一个 token 从进来到出去的完整旅程",
+      "category": "从零造出大语言模型：一份建造者演进教程",
+      "url": "https://app.notion.com/p/430d45e52667817c8a7ef2feec9aa2f8",
+      "last_edited": "2026-12-08T09:45:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781448c59dc4d73c97aff": {
+      "title": "第 10 章　劳动关系",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781448c59dc4d73c97aff",
+      "last_edited": "2026-12-08T11:50:00Z",
+      "episodes": []
+    },
+    "42fd45e526678179a810fc3cd722d34a": {
+      "title": "第 11 章　第二家店",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678179a810fc3cd722d34a",
+      "last_edited": "2026-12-08T11:50:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781ee8264e5b0c103f50d": {
+      "title": "第 12 章　合伙人与股权",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781ee8264e5b0c103f50d",
+      "last_edited": "2026-12-08T11:50:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781729bc3dd5d067dfa5a": {
+      "title": "第 13 章　注册公司",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781729bc3dd5d067dfa5a",
+      "last_edited": "2026-12-08T11:52:00Z",
+      "episodes": []
+    },
+    "42fd45e52667815198bee984e38730e8": {
+      "title": "第 14 章　财税规范",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667815198bee984e38730e8",
+      "last_edited": "2026-12-08T11:52:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781ddb43cd75410a6eabe": {
+      "title": "第 15 章　第一次被抄：商标、配方与商业秘密",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781ddb43cd75410a6eabe",
+      "last_edited": "2026-12-08T11:52:00Z",
+      "episodes": []
     }
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "07-系统设计"
+    "last_category": "语文教材文学经典重读库"
   }
 }
