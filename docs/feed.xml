@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Mon, 07 Dec 2026 18:00:26 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 17:53:06 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -786,6 +786,48 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-07-03-offline-reconciliation.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从零造大模型（1-2）：从数次数到词向量与反向传播</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-08-01-build-llm-ch1-2</link>
+<description>从一句没见过的“你讨厌雨”把计数模型炸成无穷大讲起，沿着建造者的因果压力，拆解条件概率、交叉熵与困惑度、统计派四十年的平滑补丁、词向量坐标地图、Softmax 与反向传播三条分锅铁律。</description>
+<content:encoded><![CDATA[<p>从一句没见过的“你讨厌雨”把计数模型炸成无穷大讲起，沿着建造者的因果压力，拆解条件概率、交叉熵与困惑度、统计派四十年的平滑补丁、词向量坐标地图、Softmax 与反向传播三条分锅铁律。</p><p>章节</p><ul><li>00:00:00 开场：一句“你讨厌雨”，怎么把语言模型炸成无穷大</li><li>00:01:23 数次数怎么造句，以及用“惊讶”量化好坏</li><li>00:05:27 四十年精妙补丁，为什么还是救不了计数表</li><li>00:08:51 换轨：从开关孤岛到会自己移动的坐标地图</li><li>00:12:46 发动机：反向传播的三条分锅铁律</li><li>00:15:51 拆开黑盒：猫的坐标怎么自己动起来，以及消融实验</li><li>00:19:21 收尾：今天的大模型还留着什么，以及下一堵墙</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/430d45e5266781548566ed74f4f07134">第 1 章 · 数一数，猜下一个：计数模型与它的死胡同</a></li><li><a href="https://app.notion.com/p/430d45e5266781aab629c656b619a359">第 2 章 · 从查表到学习：词向量、矩阵与反向传播</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-08-01-build-llm-ch1-2</guid>
+<pubDate>Tue, 08 Dec 2026 17:53:06 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-08-01-build-llm-ch1-2/2026-12-08-01-build-llm-ch1-2.mp3" length="9805162" type="audio/mpeg"/>
+<itunes:duration>00:20:24</itunes:duration>
+<itunes:episode>56</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-08-01-build-llm-ch1-2.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从摆摊到上市（4-5）：复式记账与为什么赚钱却没钱</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-08-02-build-company-ch4-5</link>
+<description>从咖啡摊主账面赚了一万一却半夜借三千交房租讲起，拆解主体分离、复式记账与财务造假四大手法，再顺着现金循环周期、黑字倒闭、小红书定金与电商爆单吃现金，搭起三张财务报表的底层直觉。</description>
+<content:encoded><![CDATA[<p>从咖啡摊主账面赚了一万一却半夜借三千交房租讲起，拆解主体分离、复式记账与财务造假四大手法，再顺着现金循环周期、黑字倒闭、小红书定金与电商爆单吃现金，搭起三张财务报表的底层直觉。</p><p>章节</p><ul><li>00:00:00 开场：账面赚了一万一，为什么半夜借三千交房租</li><li>00:01:30 主体分离：先把生意和你自己拆成两个人</li><li>00:03:15 复式记账：每件事问两面，以及财务造假的源头</li><li>00:07:36 赚钱却没钱：钱没有丢，只是变形了</li><li>00:09:45 现金循环周期、黑字倒闭与爆单陷阱</li><li>00:13:32 两条保命规矩与大公司的三张报表</li><li>00:15:31 收尾</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/42fd45e5266781229b22d1cdcaf33a17">第 4 章　记账</a></li><li><a href="https://app.notion.com/p/42fd45e52667818a87c0c019ea8ffb91">第 5 章　赚钱却没钱</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-08-02-build-company-ch4-5</guid>
+<pubDate>Tue, 08 Dec 2026 17:53:06 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-08-02-build-company-ch4-5/2026-12-08-02-build-company-ch4-5.mp3" length="7860455" type="audio/mpeg"/>
+<itunes:duration>00:16:21</itunes:duration>
+<itunes:episode>57</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-08-02-build-company-ch4-5.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>经典重读｜史铁生《秋天的怀念》与《我与地坛》：废墟里的生与迟到的懂</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-08-03-shitiesheng-ditan</link>
+<description>撕掉中学语文的标准答案，把间隔近十年的《秋天的怀念》与《我与地坛》并排重读：从母亲硬撑五年的隐忍与说漏嘴的瞬间，到地坛十五年里的微生命与生死转折，听懂史铁生如何把“为什么偏偏是我”解成“既然活着，该怎么活”。</description>
+<content:encoded><![CDATA[<p>撕掉中学语文的标准答案，把间隔近十年的《秋天的怀念》与《我与地坛》并排重读：从母亲硬撑五年的隐忍与说漏嘴的瞬间，到地坛十五年里的微生命与生死转折，听懂史铁生如何把“为什么偏偏是我”解成“既然活着，该怎么活”。</p><p>章节</p><ul><li>00:00:00 开场：撕掉标准答案，从那场迟到的醒悟说起</li><li>00:01:31 《秋天的怀念》（上）：暴怒、忍住哭与看不见的五年</li><li>00:04:04 《秋天的怀念》（下）：说漏嘴的瞬间、诀别与北海菊花</li><li>00:07:06 十年后的《我与地坛》（上）：荒园、蝉蜕与不讲鸡汤的陪伴</li><li>00:09:22 生死突围：死是一个必然会降临的节日</li><li>00:11:08 回到园里的母亲：双倍苦难与“决意不喊她”</li><li>00:12:57 收尾：带着无法弥补的亏欠，把日子过下去</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/424d45e5266781919ca0c1bd5872163e">秋天的怀念｜史铁生</a></li><li><a href="https://app.notion.com/p/424d45e526678108907cc64fa727ed00">我与地坛（节选）｜史铁生</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-08-03-shitiesheng-ditan</guid>
+<pubDate>Tue, 08 Dec 2026 17:53:06 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-08-03-shitiesheng-ditan/2026-12-08-03-shitiesheng-ditan.mp3" length="6629746" type="audio/mpeg"/>
+<itunes:duration>00:13:47</itunes:duration>
+<itunes:episode>58</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-08-03-shitiesheng-ditan.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
