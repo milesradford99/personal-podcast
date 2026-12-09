@@ -922,8 +922,14 @@
       "title": "医疗健康｜医药研发",
       "category": "AI 行业落地研究 / 行业报告库",
       "url": "https://app.notion.com/p/420d45e5266781049efffa40e9b1c5ca",
-      "last_edited": "2026-12-06T00:00:00Z",
-      "episodes": []
+      "last_edited": "2026-12-06T12:43:21.053Z",
+      "episodes": [
+        {
+          "id": "2026-12-09-02-ai-pharma-rd",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-06T12:43:21.053Z"
+        }
+      ]
     },
     "420d45e526678156ac4fea17afe7f264": {
       "title": "教育与知识｜学术科研",
@@ -1228,8 +1234,14 @@
       "title": "06 为什么：关于因果关系的新科学",
       "category": "100 books / 模块一 破妄与祛魅",
       "url": "https://app.notion.com/p/419d45e526678129b9ceecb9bfa9d2f9",
-      "last_edited": "2026-11-24T13:03:00Z",
-      "episodes": []
+      "last_edited": "2026-11-24T13:03:30.665Z",
+      "episodes": [
+        {
+          "id": "2026-12-09-03-book06-the-book-of-why",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-24T13:03:30.665Z"
+        }
+      ]
     },
     "419d45e5266781deafa6cbde187cc6df": {
       "title": "09 猜想与反驳：科学知识的增长",
@@ -1533,15 +1545,27 @@
       "title": "第 3 章 · 把词表封口：字节级子词切分（BPE）",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e52667810eb9cde5affdba1535",
-      "last_edited": "2026-12-08T09:43:00Z",
-      "episodes": []
+      "last_edited": "2026-12-08T09:43:26.270Z",
+      "episodes": [
+        {
+          "id": "2026-12-09-01-build-llm-ch3-4",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-08T09:43:26.270Z"
+        }
+      ]
     },
     "430d45e526678108a65ce612690ea35c": {
       "title": "第 4 章 · 带着记忆往下读：RNN、梯度消失与 LSTM",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e526678108a65ce612690ea35c",
-      "last_edited": "2026-12-08T09:44:00Z",
-      "episodes": []
+      "last_edited": "2026-12-09T03:35:48.280Z",
+      "episodes": [
+        {
+          "id": "2026-12-09-01-build-llm-ch3-4",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-09T03:35:48.280Z"
+        }
+      ]
     },
     "430d45e5266781309dd2f16a4a264250": {
       "title": "第 5 章 · 直接回头看：从注意力到掩码自注意力",
@@ -1554,7 +1578,7 @@
       "title": "第 6 章 · 组装一个完整的 Transformer 块",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e52667814792c5e4c87864679f",
-      "last_edited": "2026-12-08T09:44:00Z",
+      "last_edited": "2026-12-09T04:10:00Z",
       "episodes": []
     },
     "430d45e5266781f0bc51ed3f4823b257": {
@@ -1575,7 +1599,7 @@
       "title": "第 9 章 · 面向百层训练的现代架构升级",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e526678111bd83dc2a947467c7",
-      "last_edited": "2026-12-08T09:45:00Z",
+      "last_edited": "2026-12-09T14:35:00Z",
       "episodes": []
     },
     "430d45e52667818e8e67c56ac662cc09": {
@@ -1658,6 +1682,6 @@
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "语文教材文学经典重读库"
+    "last_category": "100 books / 模块一 破妄与祛魅"
   }
 }

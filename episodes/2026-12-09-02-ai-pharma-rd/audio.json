@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-09-02-ai-pharma-rd/2026-12-09-02-ai-pharma-rd.mp3",
+  "bytes": 7690386,
+  "duration": 960.0,
+  "chapters": [
+    {
+      "title": "开场：五百亿估值与抓不住的小鼠",
+      "startTime": 0.0,
+      "endTime": 91.31
+    },
+    {
+      "title": "拆穿一期八成成功率：加速不等于药更容易成",
+      "startTime": 91.31,
+      "endTime": 215.1
+    },
+    {
+      "title": "行业账本与三方博弈：钱、专利悬崖与降本寒冬",
+      "startTime": 215.1,
+      "endTime": 387.18
+    },
+    {
+      "title": "卡点大转移：实验、数据、医院与稀缺人才",
+      "startTime": 387.18,
+      "endTime": 562.57
+    },
+    {
+      "title": "真正跑通的落地：十倍写文档，与一人管十一家实验室",
+      "startTime": 562.57,
+      "endTime": 765.45
+    },
+    {
+      "title": "证据盲区与进场指南：该做什么，千万别做什么",
+      "startTime": 765.45,
+      "endTime": 960.03
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "072c8358d6c1a1f4fa8522c1f9e18ee108fced7500f5cffa323378b959d1d39c",
+  "rendered_at": "2026-12-09T17:56:38+00:00"
+}
