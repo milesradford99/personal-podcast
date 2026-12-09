@@ -3470,5 +3470,175 @@
       }
     ],
     "published_at": "2026-12-08T17:53:06+00:00"
+  },
+  {
+    "id": "2026-12-09-01-build-llm-ch3-4",
+    "seq": 59,
+    "title": "从零造大模型（3-4）：把词表封口，与循环记忆的死胡同",
+    "description": "为什么千亿大模型连草莓里有几个字母都经常数错？从一九九四年的压缩算法 BPE 与字节级词表封口讲起，一路拆解循环网络 RNN 的梯度消失灾难、LSTM 的加法记忆通道，以及把整个行业逼向 Transformer 的两堵死墙。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "第 3 章 · 把词表封口：字节级子词切分（BPE）",
+        "url": "https://app.notion.com/p/430d45e52667810eb9cde5affdba1535",
+        "last_edited": "2026-12-08T09:43:26.270Z"
+      },
+      {
+        "title": "第 4 章 · 带着记忆往下读：RNN、梯度消失与 LSTM",
+        "url": "https://app.notion.com/p/430d45e526678108a65ce612690ea35c",
+        "last_edited": "2026-12-09T03:35:48.280Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-09-01-build-llm-ch3-4/2026-12-09-01-build-llm-ch3-4.mp3",
+    "bytes": 9355721,
+    "duration": 1168.0,
+    "chapters": [
+      {
+        "title": "开场：为什么千亿大模型数不清草莓的字母",
+        "startTime": 0.0,
+        "endTime": 75.38
+      },
+      {
+        "title": "词表的两难：一百万整词表和单字符为什么都行不通",
+        "startTime": 75.38,
+        "endTime": 206.1
+      },
+      {
+        "title": "把一九九四年的压缩算法搬进分词器：BPE 与字节级封口",
+        "startTime": 206.1,
+        "endTime": 462.57
+      },
+      {
+        "title": "BPE 的四个副作用：草莓数不对与中文账单",
+        "startTime": 462.57,
+        "endTime": 593.38
+      },
+      {
+        "title": "打破固定窗口：RNN 如何带着脑中印象往下读",
+        "startTime": 593.38,
+        "endTime": 746.66
+      },
+      {
+        "title": "四十九次连乘的灾难：梯度消失与爆炸",
+        "startTime": 746.66,
+        "endTime": 846.77
+      },
+      {
+        "title": "LSTM 的加法高速公路：上期黄金法则的第一次兑现",
+        "startTime": 846.77,
+        "endTime": 1027.27
+      },
+      {
+        "title": "循环记忆的两堵死墙，与收尾预告",
+        "startTime": 1027.27,
+        "endTime": 1167.97
+      }
+    ],
+    "published_at": "2026-12-09T17:57:52+00:00"
+  },
+  {
+    "id": "2026-12-09-02-ai-pharma-rd",
+    "seq": 60,
+    "title": "AI 行业落地｜医药研发：跑得最快的不是造药，是写文档和管外包",
+    "description": "无临床管线的公司估值冲到五百亿美元，另一边机械臂连实验小鼠都抓不住、实验猴涨到三十多万。基于二零二六年下半年财报、论文与一线声音，拆解 AI 医药研发的真实卡点、商业激励与当下最值得切入的落地赛道。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "医疗健康｜医药研发",
+        "url": "https://app.notion.com/p/420d45e5266781049efffa40e9b1c5ca",
+        "last_edited": "2026-12-06T12:43:21.053Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-09-02-ai-pharma-rd/2026-12-09-02-ai-pharma-rd.mp3",
+    "bytes": 7690386,
+    "duration": 960.0,
+    "chapters": [
+      {
+        "title": "开场：五百亿估值与抓不住的小鼠",
+        "startTime": 0.0,
+        "endTime": 91.31
+      },
+      {
+        "title": "拆穿一期八成成功率：加速不等于药更容易成",
+        "startTime": 91.31,
+        "endTime": 215.1
+      },
+      {
+        "title": "行业账本与三方博弈：钱、专利悬崖与降本寒冬",
+        "startTime": 215.1,
+        "endTime": 387.18
+      },
+      {
+        "title": "卡点大转移：实验、数据、医院与稀缺人才",
+        "startTime": 387.18,
+        "endTime": 562.57
+      },
+      {
+        "title": "真正跑通的落地：十倍写文档，与一人管十一家实验室",
+        "startTime": 562.57,
+        "endTime": 765.45
+      },
+      {
+        "title": "证据盲区与进场指南：该做什么，千万别做什么",
+        "startTime": 765.45,
+        "endTime": 960.03
+      }
+    ],
+    "published_at": "2026-12-09T17:57:52+00:00"
+  },
+  {
+    "id": "2026-12-09-03-book06-the-book-of-why",
+    "seq": 61,
+    "title": "100本书｜06《为什么》：为什么越控制变量，结论越离谱",
+    "description": "一百本书系列，精读图灵奖得主朱迪亚·珀尔《为什么：关于因果关系的新科学》。从“抽烟保护早产儿”和辛普森悖论切入，拆解因果关系之梯、链条/分叉/对撞三种基本结构，以及后门准则、前门准则与反事实归因。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "06 为什么：关于因果关系的新科学",
+        "url": "https://app.notion.com/p/419d45e526678129b9ceecb9bfa9d2f9",
+        "last_edited": "2026-11-24T13:03:30.665Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-09-03-book06-the-book-of-why/2026-12-09-03-book06-the-book-of-why.mp3",
+    "bytes": 9231139,
+    "duration": 1152.4,
+    "chapters": [
+      {
+        "title": "开场：抽烟保护早产儿？与统计学的百年禁区",
+        "startTime": 0.0,
+        "endTime": 123.2
+      },
+      {
+        "title": "因果关系之梯：看见、动手与如果当初",
+        "startTime": 123.2,
+        "endTime": 317.66
+      },
+      {
+        "title": "三种基础积木：为什么多控制变量反而更错",
+        "startTime": 317.66,
+        "endTime": 476.05
+      },
+      {
+        "title": "一键破案：低出生体重、伯克森与辛普森悖论",
+        "startTime": 476.05,
+        "endTime": 662.81
+      },
+      {
+        "title": "不做实验怎么算因果：后门准则、前门准则与吸烟致癌之争",
+        "startTime": 662.81,
+        "endTime": 888.05
+      },
+      {
+        "title": "登顶第三层：法庭判赔、归因与公平拆解",
+        "startTime": 888.05,
+        "endTime": 997.45
+      },
+      {
+        "title": "冷静看边界，与怎么亲手读这本书",
+        "startTime": 997.45,
+        "endTime": 1152.43
+      }
+    ],
+    "published_at": "2026-12-09T17:57:52+00:00"
   }
 ]

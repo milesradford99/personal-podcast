@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Tue, 08 Dec 2026 17:53:06 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 17:57:52 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -828,6 +828,48 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-08-03-shitiesheng-ditan.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从零造大模型（3-4）：把词表封口，与循环记忆的死胡同</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-09-01-build-llm-ch3-4</link>
+<description>为什么千亿大模型连草莓里有几个字母都经常数错？从一九九四年的压缩算法 BPE 与字节级词表封口讲起，一路拆解循环网络 RNN 的梯度消失灾难、LSTM 的加法记忆通道，以及把整个行业逼向 Transformer 的两堵死墙。</description>
+<content:encoded><![CDATA[<p>为什么千亿大模型连草莓里有几个字母都经常数错？从一九九四年的压缩算法 BPE 与字节级词表封口讲起，一路拆解循环网络 RNN 的梯度消失灾难、LSTM 的加法记忆通道，以及把整个行业逼向 Transformer 的两堵死墙。</p><p>章节</p><ul><li>00:00:00 开场：为什么千亿大模型数不清草莓的字母</li><li>00:01:15 词表的两难：一百万整词表和单字符为什么都行不通</li><li>00:03:26 把一九九四年的压缩算法搬进分词器：BPE 与字节级封口</li><li>00:07:42 BPE 的四个副作用：草莓数不对与中文账单</li><li>00:09:53 打破固定窗口：RNN 如何带着脑中印象往下读</li><li>00:12:26 四十九次连乘的灾难：梯度消失与爆炸</li><li>00:14:06 LSTM 的加法高速公路：上期黄金法则的第一次兑现</li><li>00:17:07 循环记忆的两堵死墙，与收尾预告</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/430d45e52667810eb9cde5affdba1535">第 3 章 · 把词表封口：字节级子词切分（BPE）</a></li><li><a href="https://app.notion.com/p/430d45e526678108a65ce612690ea35c">第 4 章 · 带着记忆往下读：RNN、梯度消失与 LSTM</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-09-01-build-llm-ch3-4</guid>
+<pubDate>Wed, 09 Dec 2026 17:57:52 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-09-01-build-llm-ch3-4/2026-12-09-01-build-llm-ch3-4.mp3" length="9355721" type="audio/mpeg"/>
+<itunes:duration>00:19:28</itunes:duration>
+<itunes:episode>59</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-09-01-build-llm-ch3-4.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>AI 行业落地｜医药研发：跑得最快的不是造药，是写文档和管外包</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-09-02-ai-pharma-rd</link>
+<description>无临床管线的公司估值冲到五百亿美元，另一边机械臂连实验小鼠都抓不住、实验猴涨到三十多万。基于二零二六年下半年财报、论文与一线声音，拆解 AI 医药研发的真实卡点、商业激励与当下最值得切入的落地赛道。</description>
+<content:encoded><![CDATA[<p>无临床管线的公司估值冲到五百亿美元，另一边机械臂连实验小鼠都抓不住、实验猴涨到三十多万。基于二零二六年下半年财报、论文与一线声音，拆解 AI 医药研发的真实卡点、商业激励与当下最值得切入的落地赛道。</p><p>章节</p><ul><li>00:00:00 开场：五百亿估值与抓不住的小鼠</li><li>00:01:31 拆穿一期八成成功率：加速不等于药更容易成</li><li>00:03:35 行业账本与三方博弈：钱、专利悬崖与降本寒冬</li><li>00:06:27 卡点大转移：实验、数据、医院与稀缺人才</li><li>00:09:22 真正跑通的落地：十倍写文档，与一人管十一家实验室</li><li>00:12:45 证据盲区与进场指南：该做什么，千万别做什么</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/420d45e5266781049efffa40e9b1c5ca">医疗健康｜医药研发</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-09-02-ai-pharma-rd</guid>
+<pubDate>Wed, 09 Dec 2026 17:57:52 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-09-02-ai-pharma-rd/2026-12-09-02-ai-pharma-rd.mp3" length="7690386" type="audio/mpeg"/>
+<itunes:duration>00:16:00</itunes:duration>
+<itunes:episode>60</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-09-02-ai-pharma-rd.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜06《为什么》：为什么越控制变量，结论越离谱</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-09-03-book06-the-book-of-why</link>
+<description>一百本书系列，精读图灵奖得主朱迪亚·珀尔《为什么：关于因果关系的新科学》。从“抽烟保护早产儿”和辛普森悖论切入，拆解因果关系之梯、链条/分叉/对撞三种基本结构，以及后门准则、前门准则与反事实归因。</description>
+<content:encoded><![CDATA[<p>一百本书系列，精读图灵奖得主朱迪亚·珀尔《为什么：关于因果关系的新科学》。从“抽烟保护早产儿”和辛普森悖论切入，拆解因果关系之梯、链条/分叉/对撞三种基本结构，以及后门准则、前门准则与反事实归因。</p><p>章节</p><ul><li>00:00:00 开场：抽烟保护早产儿？与统计学的百年禁区</li><li>00:02:03 因果关系之梯：看见、动手与如果当初</li><li>00:05:17 三种基础积木：为什么多控制变量反而更错</li><li>00:07:56 一键破案：低出生体重、伯克森与辛普森悖论</li><li>00:11:02 不做实验怎么算因果：后门准则、前门准则与吸烟致癌之争</li><li>00:14:48 登顶第三层：法庭判赔、归因与公平拆解</li><li>00:16:37 冷静看边界，与怎么亲手读这本书</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e526678129b9ceecb9bfa9d2f9">06 为什么：关于因果关系的新科学</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-09-03-book06-the-book-of-why</guid>
+<pubDate>Wed, 09 Dec 2026 17:57:52 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-09-03-book06-the-book-of-why/2026-12-09-03-book06-the-book-of-why.mp3" length="9231139" type="audio/mpeg"/>
+<itunes:duration>00:19:12</itunes:duration>
+<itunes:episode>61</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-09-03-book06-the-book-of-why.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

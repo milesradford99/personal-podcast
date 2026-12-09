@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：为什么千亿大模型数不清草莓的字母",
+      "startTime": 0.0,
+      "endTime": 75.38
+    },
+    {
+      "title": "词表的两难：一百万整词表和单字符为什么都行不通",
+      "startTime": 75.38,
+      "endTime": 206.1
+    },
+    {
+      "title": "把一九九四年的压缩算法搬进分词器：BPE 与字节级封口",
+      "startTime": 206.1,
+      "endTime": 462.57
+    },
+    {
+      "title": "BPE 的四个副作用：草莓数不对与中文账单",
+      "startTime": 462.57,
+      "endTime": 593.38
+    },
+    {
+      "title": "打破固定窗口：RNN 如何带着脑中印象往下读",
+      "startTime": 593.38,
+      "endTime": 746.66
+    },
+    {
+      "title": "四十九次连乘的灾难：梯度消失与爆炸",
+      "startTime": 746.66,
+      "endTime": 846.77
+    },
+    {
+      "title": "LSTM 的加法高速公路：上期黄金法则的第一次兑现",
+      "startTime": 846.77,
+      "endTime": 1027.27
+    },
+    {
+      "title": "循环记忆的两堵死墙，与收尾预告",
+      "startTime": 1027.27,
+      "endTime": 1167.97
+    }
+  ]
+}
