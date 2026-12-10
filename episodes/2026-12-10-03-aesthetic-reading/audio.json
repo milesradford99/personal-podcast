@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-10-03-aesthetic-reading/2026-12-10-03-aesthetic-reading.mp3",
+  "bytes": 6210387,
+  "duration": 775.2,
+  "chapters": [
+    {
+      "title": "开场：每个字都认识，为什么脑子里一片空白",
+      "startTime": 0.0,
+      "endTime": 80.4
+    },
+    {
+      "title": "培根《谈读书》：把书从神像拉回工具",
+      "startTime": 80.4,
+      "endTime": 247.13
+    },
+    {
+      "title": "李可染《山水画的意境》：高清风景照为什么很无聊",
+      "startTime": 247.13,
+      "endTime": 398.79
+    },
+    {
+      "title": "朱光潜《无言之美》：把话说满，美就死了",
+      "startTime": 398.79,
+      "endTime": 563.93
+    },
+    {
+      "title": "叶圣陶《驱遣我们的想象》：别蹲在桥头拆砖石",
+      "startTime": 563.93,
+      "endTime": 727.4
+    },
+    {
+      "title": "收尾：丢掉标准答案，这四篇才开始工作",
+      "startTime": 727.4,
+      "endTime": 775.22
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "bcc66234a164299e58775ea5a1f8ec31eabbc050b4606a3806afc7d7d61dcd63",
+  "rendered_at": "2026-12-10T18:04:38+00:00"
+}

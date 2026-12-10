@@ -1213,8 +1213,14 @@
       "title": "美学与阅读方法论四篇：谈读书・山水画的意境・无言之美・驱遣我们的想象",
       "category": "语文教材文学经典重读库",
       "url": "https://app.notion.com/p/424d45e5266781e7851fec80fcb7454b",
-      "last_edited": "2026-11-26T11:29:00Z",
-      "episodes": []
+      "last_edited": "2026-11-26T11:29:16.361Z",
+      "episodes": [
+        {
+          "id": "2026-12-10-03-aesthetic-reading",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-26T11:29:16.361Z"
+        }
+      ]
     },
     "419d45e5266781979e31d0238a17a609": {
       "title": "03 统计学",
@@ -1409,15 +1415,27 @@
       "title": "第 6 章　回头客",
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e52667813bb637f2d8514e1259",
-      "last_edited": "2026-12-07T06:05:57Z",
-      "episodes": []
+      "last_edited": "2026-12-07T07:09:24.187Z",
+      "episodes": [
+        {
+          "id": "2026-12-10-02-build-company-ch6-7",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-07T07:09:24.187Z"
+        }
+      ]
     },
     "42fd45e5266781ef8232fa71adfa9fa6": {
       "title": "第 7 章　获客",
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e5266781ef8232fa71adfa9fa6",
-      "last_edited": "2026-12-07T06:05:57Z",
-      "episodes": []
+      "last_edited": "2026-12-07T07:11:53.375Z",
+      "episodes": [
+        {
+          "id": "2026-12-10-02-build-company-ch6-7",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-07T07:11:53.375Z"
+        }
+      ]
     },
     "42fd45e5266781f7800df479a98a3d12": {
       "title": "第 8 章　合规第一课",
@@ -1571,28 +1589,40 @@
       "title": "第 5 章 · 直接回头看：从注意力到掩码自注意力",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e5266781309dd2f16a4a264250",
-      "last_edited": "2026-12-08T09:44:00Z",
-      "episodes": []
+      "last_edited": "2026-12-09T03:54:49.938Z",
+      "episodes": [
+        {
+          "id": "2026-12-10-01-build-llm-ch5-6",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-09T03:54:49.938Z"
+        }
+      ]
     },
     "430d45e52667814792c5e4c87864679f": {
       "title": "第 6 章 · 组装一个完整的 Transformer 块",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e52667814792c5e4c87864679f",
-      "last_edited": "2026-12-09T04:10:00Z",
-      "episodes": []
+      "last_edited": "2026-12-09T04:10:45.406Z",
+      "episodes": [
+        {
+          "id": "2026-12-10-01-build-llm-ch5-6",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-09T04:10:45.406Z"
+        }
+      ]
     },
     "430d45e5266781f0bc51ed3f4823b257": {
       "title": "第 7 章 · 先读遍天下书：预训练与现代训练工程",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e5266781f0bc51ed3f4823b257",
-      "last_edited": "2026-12-08T09:44:00Z",
+      "last_edited": "2026-12-09T04:18:00.000Z",
       "episodes": []
     },
     "430d45e5266781f0af81ddd1c84470f0": {
       "title": "第 8 章 · 规模定律与数据工程：预算与燃料怎么配",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e5266781f0af81ddd1c84470f0",
-      "last_edited": "2026-12-08T09:44:00Z",
+      "last_edited": "2026-12-09T14:09:00.000Z",
       "episodes": []
     },
     "430d45e526678111bd83dc2a947467c7": {
@@ -1682,6 +1712,6 @@
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "100 books / 模块一 破妄与祛魅"
+    "last_category": "语文教材文学经典重读库"
   }
 }

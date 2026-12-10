@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-10-02-build-company-ch6-7/2026-12-10-02-build-company-ch6-7.mp3",
+  "bytes": 7690939,
+  "duration": 960.1,
+  "chapters": [
+    {
+      "title": "开场：连下七天雨，照出那只漏水的桶",
+      "startTime": 0.0,
+      "endTime": 81.16
+    },
+    {
+      "title": "留存的复利，与先修自己的问题",
+      "startTime": 81.16,
+      "endTime": 204.37
+    },
+    {
+      "title": "储值卡的真账、星巴克“银行”与三道红线",
+      "startTime": 204.37,
+      "endTime": 498.62
+    },
+    {
+      "title": "整栋楼都买过了：小红书爆火怎么成了灾难",
+      "startTime": 498.62,
+      "endTime": 694.04
+    },
+    {
+      "title": "三条铁律、线上房租与拉新留存之争",
+      "startTime": 694.04,
+      "endTime": 863.73
+    },
+    {
+      "title": "收尾：撞上执照与发票两堵墙",
+      "startTime": 863.73,
+      "endTime": 960.11
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "b4f6548e764112de0960e1c85c2087fd74446c944c87cc78409c2eb8e2084009",
+  "rendered_at": "2026-12-10T18:04:15+00:00"
+}

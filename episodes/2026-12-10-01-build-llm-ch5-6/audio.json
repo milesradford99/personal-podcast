@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-10-01-build-llm-ch5-6/2026-12-10-01-build-llm-ch5-6.mp3",
+  "bytes": 8421260,
+  "duration": 1051.3,
+  "chapters": [
+    {
+      "title": "开场：把英文原句倒着喂，翻译反而变好了",
+      "startTime": 0.0,
+      "endTime": 130.39
+    },
+    {
+      "title": "为什么不能直接点积，非要拆出查询、键、值",
+      "startTime": 130.39,
+      "endTime": 327.51
+    },
+    {
+      "title": "两处救命修正：因果遮罩与除以根号维度",
+      "startTime": 327.51,
+      "endTime": 539.24
+    },
+    {
+      "title": "多头注意力与前馈层：搬运工和加工厂",
+      "startTime": 539.24,
+      "endTime": 741.2
+    },
+    {
+      "title": "叠深不崩与找回词序：残差、层归一与位置编码",
+      "startTime": 741.2,
+      "endTime": 995.41
+    },
+    {
+      "title": "收尾：骨架齐了，接下来怎么给它灌知识",
+      "startTime": 995.41,
+      "endTime": 1051.31
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "03e0ab4594208d21dfe64500eccd6f490e000062d34633fc6c1a1be72edc6d41",
+  "rendered_at": "2026-12-10T18:03:45+00:00"
+}
