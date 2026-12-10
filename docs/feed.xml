@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 09 Dec 2026 17:57:52 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 18:05:18 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -870,6 +870,48 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-09-03-book06-the-book-of-why.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从零造大模型（5-6）：从注意力到组装完整的 Transformer 块</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-10-01-build-llm-ch5-6</link>
+<description>从谷歌英译法把英文原句倒着喂的奇案切入，顺着建造者的压力一步步推演：为什么必须拆出查询、键、值，因果遮罩与除以根号维度各救了什么命，多头拆拼为什么不加总算力，以及前馈层、残差、层归一化和位置编码如何拼出完整 Transformer 块。</description>
+<content:encoded><![CDATA[<p>从谷歌英译法把英文原句倒着喂的奇案切入，顺着建造者的压力一步步推演：为什么必须拆出查询、键、值，因果遮罩与除以根号维度各救了什么命，多头拆拼为什么不加总算力，以及前馈层、残差、层归一化和位置编码如何拼出完整 Transformer 块。</p><p>章节</p><ul><li>00:00:00 开场：把英文原句倒着喂，翻译反而变好了</li><li>00:02:10 为什么不能直接点积，非要拆出查询、键、值</li><li>00:05:27 两处救命修正：因果遮罩与除以根号维度</li><li>00:08:59 多头注意力与前馈层：搬运工和加工厂</li><li>00:12:21 叠深不崩与找回词序：残差、层归一与位置编码</li><li>00:16:35 收尾：骨架齐了，接下来怎么给它灌知识</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/430d45e5266781309dd2f16a4a264250">第 5 章 · 直接回头看：从注意力到掩码自注意力</a></li><li><a href="https://app.notion.com/p/430d45e52667814792c5e4c87864679f">第 6 章 · 组装一个完整的 Transformer 块</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-10-01-build-llm-ch5-6</guid>
+<pubDate>Thu, 10 Dec 2026 18:05:18 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-10-01-build-llm-ch5-6/2026-12-10-01-build-llm-ch5-6.mp3" length="8421260" type="audio/mpeg"/>
+<itunes:duration>00:17:31</itunes:duration>
+<itunes:episode>62</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-10-01-build-llm-ch5-6.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从摆摊到上市（6-7）：回头客的真账，与获客不烧穿的底线</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-10-02-build-company-ch6-7</link>
+<description>一场连下七天的大雨，逼着阿满看清“往漏水桶里倒水”的真相。从留存复利、储值卡合同负债与跑路经济学，到用边际贡献 LTV 和获客成本 CAC 实测小红书、传单与老带新，拆透小生意留人与拉新的底线账。</description>
+<content:encoded><![CDATA[<p>一场连下七天的大雨，逼着阿满看清“往漏水桶里倒水”的真相。从留存复利、储值卡合同负债与跑路经济学，到用边际贡献 LTV 和获客成本 CAC 实测小红书、传单与老带新，拆透小生意留人与拉新的底线账。</p><p>章节</p><ul><li>00:00:00 开场：连下七天雨，照出那只漏水的桶</li><li>00:01:21 留存的复利，与先修自己的问题</li><li>00:03:24 储值卡的真账、星巴克“银行”与三道红线</li><li>00:08:18 整栋楼都买过了：小红书爆火怎么成了灾难</li><li>00:11:34 三条铁律、线上房租与拉新留存之争</li><li>00:14:23 收尾：撞上执照与发票两堵墙</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/42fd45e52667813bb637f2d8514e1259">第 6 章　回头客</a></li><li><a href="https://app.notion.com/p/42fd45e5266781ef8232fa71adfa9fa6">第 7 章　获客</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-10-02-build-company-ch6-7</guid>
+<pubDate>Thu, 10 Dec 2026 18:05:18 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-10-02-build-company-ch6-7/2026-12-10-02-build-company-ch6-7.mp3" length="7690939" type="audio/mpeg"/>
+<itunes:duration>00:16:00</itunes:duration>
+<itunes:episode>63</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-10-02-build-company-ch6-7.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>重读语文经典｜美学与阅读四篇：读进去，为什么靠的是“留白”和“想象”</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-10-03-aesthetic-reading</link>
+<description>重读部编版九年级下册第四单元：培根《谈读书》、李可染《山水画的意境》、朱光潜《无言之美》与叶圣陶《驱遣我们的想象》。甩开应试考点，聊聊成年人怎么在实用速读与慢下来凝视、留白和想象之间，重新找回阅读与审美主权。</description>
+<content:encoded><![CDATA[<p>重读部编版九年级下册第四单元：培根《谈读书》、李可染《山水画的意境》、朱光潜《无言之美》与叶圣陶《驱遣我们的想象》。甩开应试考点，聊聊成年人怎么在实用速读与慢下来凝视、留白和想象之间，重新找回阅读与审美主权。</p><p>章节</p><ul><li>00:00:00 开场：每个字都认识，为什么脑子里一片空白</li><li>00:01:20 培根《谈读书》：把书从神像拉回工具</li><li>00:04:07 李可染《山水画的意境》：高清风景照为什么很无聊</li><li>00:06:38 朱光潜《无言之美》：把话说满，美就死了</li><li>00:09:23 叶圣陶《驱遣我们的想象》：别蹲在桥头拆砖石</li><li>00:12:07 收尾：丢掉标准答案，这四篇才开始工作</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/424d45e5266781e7851fec80fcb7454b">美学与阅读方法论四篇：谈读书・山水画的意境・无言之美・驱遣我们的想象</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-10-03-aesthetic-reading</guid>
+<pubDate>Thu, 10 Dec 2026 18:05:18 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-10-03-aesthetic-reading/2026-12-10-03-aesthetic-reading.mp3" length="6210387" type="audio/mpeg"/>
+<itunes:duration>00:12:55</itunes:duration>
+<itunes:episode>64</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-10-03-aesthetic-reading.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

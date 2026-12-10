@@ -3640,5 +3640,165 @@
       }
     ],
     "published_at": "2026-12-09T17:57:52+00:00"
+  },
+  {
+    "id": "2026-12-10-01-build-llm-ch5-6",
+    "seq": 62,
+    "title": "从零造大模型（5-6）：从注意力到组装完整的 Transformer 块",
+    "description": "从谷歌英译法把英文原句倒着喂的奇案切入，顺着建造者的压力一步步推演：为什么必须拆出查询、键、值，因果遮罩与除以根号维度各救了什么命，多头拆拼为什么不加总算力，以及前馈层、残差、层归一化和位置编码如何拼出完整 Transformer 块。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "第 5 章 · 直接回头看：从注意力到掩码自注意力",
+        "url": "https://app.notion.com/p/430d45e5266781309dd2f16a4a264250",
+        "last_edited": "2026-12-09T03:54:49.938Z"
+      },
+      {
+        "title": "第 6 章 · 组装一个完整的 Transformer 块",
+        "url": "https://app.notion.com/p/430d45e52667814792c5e4c87864679f",
+        "last_edited": "2026-12-09T04:10:45.406Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-10-01-build-llm-ch5-6/2026-12-10-01-build-llm-ch5-6.mp3",
+    "bytes": 8421260,
+    "duration": 1051.3,
+    "chapters": [
+      {
+        "title": "开场：把英文原句倒着喂，翻译反而变好了",
+        "startTime": 0.0,
+        "endTime": 130.39
+      },
+      {
+        "title": "为什么不能直接点积，非要拆出查询、键、值",
+        "startTime": 130.39,
+        "endTime": 327.51
+      },
+      {
+        "title": "两处救命修正：因果遮罩与除以根号维度",
+        "startTime": 327.51,
+        "endTime": 539.24
+      },
+      {
+        "title": "多头注意力与前馈层：搬运工和加工厂",
+        "startTime": 539.24,
+        "endTime": 741.2
+      },
+      {
+        "title": "叠深不崩与找回词序：残差、层归一与位置编码",
+        "startTime": 741.2,
+        "endTime": 995.41
+      },
+      {
+        "title": "收尾：骨架齐了，接下来怎么给它灌知识",
+        "startTime": 995.41,
+        "endTime": 1051.31
+      }
+    ],
+    "published_at": "2026-12-10T18:05:18+00:00"
+  },
+  {
+    "id": "2026-12-10-02-build-company-ch6-7",
+    "seq": 63,
+    "title": "从摆摊到上市（6-7）：回头客的真账，与获客不烧穿的底线",
+    "description": "一场连下七天的大雨，逼着阿满看清“往漏水桶里倒水”的真相。从留存复利、储值卡合同负债与跑路经济学，到用边际贡献 LTV 和获客成本 CAC 实测小红书、传单与老带新，拆透小生意留人与拉新的底线账。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "第 6 章　回头客",
+        "url": "https://app.notion.com/p/42fd45e52667813bb637f2d8514e1259",
+        "last_edited": "2026-12-07T07:09:24.187Z"
+      },
+      {
+        "title": "第 7 章　获客",
+        "url": "https://app.notion.com/p/42fd45e5266781ef8232fa71adfa9fa6",
+        "last_edited": "2026-12-07T07:11:53.375Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-10-02-build-company-ch6-7/2026-12-10-02-build-company-ch6-7.mp3",
+    "bytes": 7690939,
+    "duration": 960.1,
+    "chapters": [
+      {
+        "title": "开场：连下七天雨，照出那只漏水的桶",
+        "startTime": 0.0,
+        "endTime": 81.16
+      },
+      {
+        "title": "留存的复利，与先修自己的问题",
+        "startTime": 81.16,
+        "endTime": 204.37
+      },
+      {
+        "title": "储值卡的真账、星巴克“银行”与三道红线",
+        "startTime": 204.37,
+        "endTime": 498.62
+      },
+      {
+        "title": "整栋楼都买过了：小红书爆火怎么成了灾难",
+        "startTime": 498.62,
+        "endTime": 694.04
+      },
+      {
+        "title": "三条铁律、线上房租与拉新留存之争",
+        "startTime": 694.04,
+        "endTime": 863.73
+      },
+      {
+        "title": "收尾：撞上执照与发票两堵墙",
+        "startTime": 863.73,
+        "endTime": 960.11
+      }
+    ],
+    "published_at": "2026-12-10T18:05:18+00:00"
+  },
+  {
+    "id": "2026-12-10-03-aesthetic-reading",
+    "seq": 64,
+    "title": "重读语文经典｜美学与阅读四篇：读进去，为什么靠的是“留白”和“想象”",
+    "description": "重读部编版九年级下册第四单元：培根《谈读书》、李可染《山水画的意境》、朱光潜《无言之美》与叶圣陶《驱遣我们的想象》。甩开应试考点，聊聊成年人怎么在实用速读与慢下来凝视、留白和想象之间，重新找回阅读与审美主权。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "美学与阅读方法论四篇：谈读书・山水画的意境・无言之美・驱遣我们的想象",
+        "url": "https://app.notion.com/p/424d45e5266781e7851fec80fcb7454b",
+        "last_edited": "2026-11-26T11:29:16.361Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-10-03-aesthetic-reading/2026-12-10-03-aesthetic-reading.mp3",
+    "bytes": 6210387,
+    "duration": 775.2,
+    "chapters": [
+      {
+        "title": "开场：每个字都认识，为什么脑子里一片空白",
+        "startTime": 0.0,
+        "endTime": 80.4
+      },
+      {
+        "title": "培根《谈读书》：把书从神像拉回工具",
+        "startTime": 80.4,
+        "endTime": 247.13
+      },
+      {
+        "title": "李可染《山水画的意境》：高清风景照为什么很无聊",
+        "startTime": 247.13,
+        "endTime": 398.79
+      },
+      {
+        "title": "朱光潜《无言之美》：把话说满，美就死了",
+        "startTime": 398.79,
+        "endTime": 563.93
+      },
+      {
+        "title": "叶圣陶《驱遣我们的想象》：别蹲在桥头拆砖石",
+        "startTime": 563.93,
+        "endTime": 727.4
+      },
+      {
+        "title": "收尾：丢掉标准答案，这四篇才开始工作",
+        "startTime": 727.4,
+        "endTime": 775.22
+      }
+    ],
+    "published_at": "2026-12-10T18:05:18+00:00"
   }
 ]
