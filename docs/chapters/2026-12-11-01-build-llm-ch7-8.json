@@ -1,0 +1,35 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：拼齐了发动机，一踩油门怎么就炸了",
+      "startTime": 0.0,
+      "endTime": 76.23
+    },
+    {
+      "title": "并行预训练：文本本身就是标准答案",
+      "startTime": 76.23,
+      "endTime": 232.46
+    },
+    {
+      "title": "现代训练三件套：AdamW、热身退火与梯度裁剪",
+      "startTime": 232.46,
+      "endTime": 461.36
+    },
+    {
+      "title": "路线分岔：单向续写为什么赢了双向填空",
+      "startTime": 461.36,
+      "endTime": 547.22
+    },
+    {
+      "title": "规模定律与预算配比：七百亿怎么反杀二千八百亿",
+      "startTime": 547.22,
+      "endTime": 775.0
+    },
+    {
+      "title": "数据工程与收尾：四级漏斗、MinHash 加分桶与下一堵墙",
+      "startTime": 775.0,
+      "endTime": 987.9
+    }
+  ]
+}

@@ -3800,5 +3800,165 @@
       }
     ],
     "published_at": "2026-12-10T18:05:18+00:00"
+  },
+  {
+    "id": "2026-12-11-01-build-llm-ch7-8",
+    "seq": 65,
+    "title": "从零造大模型（7-8）：预训练工程、规模定律与数据清洗",
+    "description": "发动机拼齐了为什么一踩油门就炸成 NaN？同样算力下七百亿参数的 Chinchilla 怎么反杀二千八百亿参数的 Gopher？拆透并行预训练、现代训练三件套、规模定律与四级数据清洗漏斗。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "第 7 章 · 先读遍天下书：预训练与现代训练工程",
+        "url": "https://app.notion.com/p/430d45e5266781f0bc51ed3f4823b257",
+        "last_edited": "2026-12-09T04:18:22.567Z"
+      },
+      {
+        "title": "第 8 章 · 规模定律与数据工程：预算与燃料怎么配",
+        "url": "https://app.notion.com/p/430d45e5266781f0af81ddd1c84470f0",
+        "last_edited": "2026-12-09T14:09:48.982Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-11-01-build-llm-ch7-8/2026-12-11-01-build-llm-ch7-8.mp3",
+    "bytes": 7913574,
+    "duration": 987.9,
+    "chapters": [
+      {
+        "title": "开场：拼齐了发动机，一踩油门怎么就炸了",
+        "startTime": 0.0,
+        "endTime": 76.23
+      },
+      {
+        "title": "并行预训练：文本本身就是标准答案",
+        "startTime": 76.23,
+        "endTime": 232.46
+      },
+      {
+        "title": "现代训练三件套：AdamW、热身退火与梯度裁剪",
+        "startTime": 232.46,
+        "endTime": 461.36
+      },
+      {
+        "title": "路线分岔：单向续写为什么赢了双向填空",
+        "startTime": 461.36,
+        "endTime": 547.22
+      },
+      {
+        "title": "规模定律与预算配比：七百亿怎么反杀二千八百亿",
+        "startTime": 547.22,
+        "endTime": 775.0
+      },
+      {
+        "title": "数据工程与收尾：四级漏斗、MinHash 加分桶与下一堵墙",
+        "startTime": 775.0,
+        "endTime": 987.9
+      }
+    ],
+    "published_at": "2026-12-11T18:10:25+00:00"
+  },
+  {
+    "id": "2026-12-11-02-build-company-ch8-9",
+    "seq": 66,
+    "title": "从摆摊到上市（8-9）：合规第一课，与招进第一个员工",
+    "description": "利润创下新高时薪反而跌了，开店后杯数翻倍利润反而少赚四千多——拆解阿满走出熟人圈必须补齐的四张证、以票控税与起征点悬崖，以及一场高烧逼出的实体店、经营杠杆、SOP 与协调成本。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "第 8 章　合规第一课",
+        "url": "https://app.notion.com/p/42fd45e5266781f7800df479a98a3d12",
+        "last_edited": "2026-12-11T09:17:00.227Z"
+      },
+      {
+        "title": "第 9 章　第一个员工",
+        "url": "https://app.notion.com/p/42fd45e526678156ae97f34164d4afc7",
+        "last_edited": "2026-12-11T09:17:01.571Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-11-02-build-company-ch8-9/2026-12-11-02-build-company-ch8-9.mp3",
+    "bytes": 7954555,
+    "duration": 993.0,
+    "chapters": [
+      {
+        "title": "开场：利润新高时薪反跌，杯数翻倍少赚四千",
+        "startTime": 0.0,
+        "endTime": 65.21
+      },
+      {
+        "title": "走出熟人圈：四张证回答四个陌生人的问题",
+        "startTime": 65.21,
+        "endTime": 228.63
+      },
+      {
+        "title": "税与发票的真账：起征点悬崖与以票控税",
+        "startTime": 228.63,
+        "endTime": 460.62
+      },
+      {
+        "title": "一场高烧逼出实体店，经营杠杆压薄安全垫",
+        "startTime": 460.62,
+        "endTime": 672.63
+      },
+      {
+        "title": "第一个员工：默会知识转 SOP 与轻工具压低协调成本",
+        "startTime": 672.63,
+        "endTime": 930.7
+      },
+      {
+        "title": "收尾：脱胎换骨之后的定时炸弹",
+        "startTime": 930.7,
+        "endTime": 993.02
+      }
+    ],
+    "published_at": "2026-12-11T18:10:25+00:00"
+  },
+  {
+    "id": "2026-12-11-03-ai-banking",
+    "seq": 67,
+    "title": "AI 行业落地｜银行：为什么最舍得花钱的行业，落地反而最克制",
+    "description": "招行报出七千人年、工行报出五万五千人年，利润表上却几乎看不出省钱；外资行客服裁掉七成，活下来的人绩效反而变差。结合中、美、英最新财报、央行调查与一线声音，拆透银行业 AI 记账期的真实账本。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "金融｜银行",
+        "url": "https://app.notion.com/p/420d45e52667817db85aee4edb44f2de",
+        "last_edited": "2026-12-06T00:27:42.883Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-11-03-ai-banking/2026-12-11-03-ai-banking.mp3",
+    "bytes": 7167770,
+    "duration": 894.8,
+    "chapters": [
+      {
+        "title": "开场：五万五千人年的数字员工，为什么没进利润表",
+        "startTime": 0.0,
+        "endTime": 107.36
+      },
+      {
+        "title": "钱花在哪，活落在了哪三块",
+        "startTime": 107.36,
+        "endTime": 256.98
+      },
+      {
+        "title": "总行账本与基层体感的四层温差",
+        "startTime": 256.98,
+        "endTime": 472.11
+      },
+      {
+        "title": "结构性变化：不裁员的换血与学徒制断层",
+        "startTime": 472.11,
+        "endTime": 578.74
+      },
+      {
+        "title": "谁真的用得好，以及谁在牌桌上赚钱",
+        "startTime": 578.74,
+        "endTime": 732.52
+      },
+      {
+        "title": "入场指南与收尾：别碰什么，该切哪里",
+        "startTime": 732.52,
+        "endTime": 894.79
+      }
+    ],
+    "published_at": "2026-12-11T18:10:25+00:00"
   }
 ]

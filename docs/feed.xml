@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Thu, 10 Dec 2026 18:05:18 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 18:10:25 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -912,6 +912,48 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-10-03-aesthetic-reading.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从零造大模型（7-8）：预训练工程、规模定律与数据清洗</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-11-01-build-llm-ch7-8</link>
+<description>发动机拼齐了为什么一踩油门就炸成 NaN？同样算力下七百亿参数的 Chinchilla 怎么反杀二千八百亿参数的 Gopher？拆透并行预训练、现代训练三件套、规模定律与四级数据清洗漏斗。</description>
+<content:encoded><![CDATA[<p>发动机拼齐了为什么一踩油门就炸成 NaN？同样算力下七百亿参数的 Chinchilla 怎么反杀二千八百亿参数的 Gopher？拆透并行预训练、现代训练三件套、规模定律与四级数据清洗漏斗。</p><p>章节</p><ul><li>00:00:00 开场：拼齐了发动机，一踩油门怎么就炸了</li><li>00:01:16 并行预训练：文本本身就是标准答案</li><li>00:03:52 现代训练三件套：AdamW、热身退火与梯度裁剪</li><li>00:07:41 路线分岔：单向续写为什么赢了双向填空</li><li>00:09:07 规模定律与预算配比：七百亿怎么反杀二千八百亿</li><li>00:12:55 数据工程与收尾：四级漏斗、MinHash 加分桶与下一堵墙</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/430d45e5266781f0bc51ed3f4823b257">第 7 章 · 先读遍天下书：预训练与现代训练工程</a></li><li><a href="https://app.notion.com/p/430d45e5266781f0af81ddd1c84470f0">第 8 章 · 规模定律与数据工程：预算与燃料怎么配</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-11-01-build-llm-ch7-8</guid>
+<pubDate>Fri, 11 Dec 2026 18:10:25 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-11-01-build-llm-ch7-8/2026-12-11-01-build-llm-ch7-8.mp3" length="7913574" type="audio/mpeg"/>
+<itunes:duration>00:16:27</itunes:duration>
+<itunes:episode>65</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-11-01-build-llm-ch7-8.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从摆摊到上市（8-9）：合规第一课，与招进第一个员工</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-11-02-build-company-ch8-9</link>
+<description>利润创下新高时薪反而跌了，开店后杯数翻倍利润反而少赚四千多——拆解阿满走出熟人圈必须补齐的四张证、以票控税与起征点悬崖，以及一场高烧逼出的实体店、经营杠杆、SOP 与协调成本。</description>
+<content:encoded><![CDATA[<p>利润创下新高时薪反而跌了，开店后杯数翻倍利润反而少赚四千多——拆解阿满走出熟人圈必须补齐的四张证、以票控税与起征点悬崖，以及一场高烧逼出的实体店、经营杠杆、SOP 与协调成本。</p><p>章节</p><ul><li>00:00:00 开场：利润新高时薪反跌，杯数翻倍少赚四千</li><li>00:01:05 走出熟人圈：四张证回答四个陌生人的问题</li><li>00:03:48 税与发票的真账：起征点悬崖与以票控税</li><li>00:07:40 一场高烧逼出实体店，经营杠杆压薄安全垫</li><li>00:11:12 第一个员工：默会知识转 SOP 与轻工具压低协调成本</li><li>00:15:30 收尾：脱胎换骨之后的定时炸弹</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/42fd45e5266781f7800df479a98a3d12">第 8 章　合规第一课</a></li><li><a href="https://app.notion.com/p/42fd45e526678156ae97f34164d4afc7">第 9 章　第一个员工</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-11-02-build-company-ch8-9</guid>
+<pubDate>Fri, 11 Dec 2026 18:10:25 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-11-02-build-company-ch8-9/2026-12-11-02-build-company-ch8-9.mp3" length="7954555" type="audio/mpeg"/>
+<itunes:duration>00:16:33</itunes:duration>
+<itunes:episode>66</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-11-02-build-company-ch8-9.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>AI 行业落地｜银行：为什么最舍得花钱的行业，落地反而最克制</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-11-03-ai-banking</link>
+<description>招行报出七千人年、工行报出五万五千人年，利润表上却几乎看不出省钱；外资行客服裁掉七成，活下来的人绩效反而变差。结合中、美、英最新财报、央行调查与一线声音，拆透银行业 AI 记账期的真实账本。</description>
+<content:encoded><![CDATA[<p>招行报出七千人年、工行报出五万五千人年，利润表上却几乎看不出省钱；外资行客服裁掉七成，活下来的人绩效反而变差。结合中、美、英最新财报、央行调查与一线声音，拆透银行业 AI 记账期的真实账本。</p><p>章节</p><ul><li>00:00:00 开场：五万五千人年的数字员工，为什么没进利润表</li><li>00:01:47 钱花在哪，活落在了哪三块</li><li>00:04:16 总行账本与基层体感的四层温差</li><li>00:07:52 结构性变化：不裁员的换血与学徒制断层</li><li>00:09:38 谁真的用得好，以及谁在牌桌上赚钱</li><li>00:12:12 入场指南与收尾：别碰什么，该切哪里</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/420d45e52667817db85aee4edb44f2de">金融｜银行</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-11-03-ai-banking</guid>
+<pubDate>Fri, 11 Dec 2026 18:10:25 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-11-03-ai-banking/2026-12-11-03-ai-banking.mp3" length="7167770" type="audio/mpeg"/>
+<itunes:duration>00:14:54</itunes:duration>
+<itunes:episode>67</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-11-03-ai-banking.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
