@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-11-02-build-company-ch8-9/2026-12-11-02-build-company-ch8-9.mp3",
+  "bytes": 7954555,
+  "duration": 993.0,
+  "chapters": [
+    {
+      "title": "开场：利润新高时薪反跌，杯数翻倍少赚四千",
+      "startTime": 0.0,
+      "endTime": 65.21
+    },
+    {
+      "title": "走出熟人圈：四张证回答四个陌生人的问题",
+      "startTime": 65.21,
+      "endTime": 228.63
+    },
+    {
+      "title": "税与发票的真账：起征点悬崖与以票控税",
+      "startTime": 228.63,
+      "endTime": 460.62
+    },
+    {
+      "title": "一场高烧逼出实体店，经营杠杆压薄安全垫",
+      "startTime": 460.62,
+      "endTime": 672.63
+    },
+    {
+      "title": "第一个员工：默会知识转 SOP 与轻工具压低协调成本",
+      "startTime": 672.63,
+      "endTime": 930.7
+    },
+    {
+      "title": "收尾：脱胎换骨之后的定时炸弹",
+      "startTime": 930.7,
+      "endTime": 993.02
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "391042e8b3e04b46b98e1f2aa23e5e6cf3efd7eb9f4abd714c84e452edd832ab",
+  "rendered_at": "2026-12-11T18:09:17+00:00"
+}

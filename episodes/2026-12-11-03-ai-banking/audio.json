@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-11-03-ai-banking/2026-12-11-03-ai-banking.mp3",
+  "bytes": 7167770,
+  "duration": 894.8,
+  "chapters": [
+    {
+      "title": "开场：五万五千人年的数字员工，为什么没进利润表",
+      "startTime": 0.0,
+      "endTime": 107.36
+    },
+    {
+      "title": "钱花在哪，活落在了哪三块",
+      "startTime": 107.36,
+      "endTime": 256.98
+    },
+    {
+      "title": "总行账本与基层体感的四层温差",
+      "startTime": 256.98,
+      "endTime": 472.11
+    },
+    {
+      "title": "结构性变化：不裁员的换血与学徒制断层",
+      "startTime": 472.11,
+      "endTime": 578.74
+    },
+    {
+      "title": "谁真的用得好，以及谁在牌桌上赚钱",
+      "startTime": 578.74,
+      "endTime": 732.52
+    },
+    {
+      "title": "入场指南与收尾：别碰什么，该切哪里",
+      "startTime": 732.52,
+      "endTime": 894.79
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "da740b20f616025ee4b3e9be0d58ac099b5eec3d5352b45608deed2232d22050",
+  "rendered_at": "2026-12-11T18:09:46+00:00"
+}

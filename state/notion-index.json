@@ -970,8 +970,14 @@
       "title": "金融｜银行",
       "category": "AI 行业落地研究 / 行业报告库",
       "url": "https://app.notion.com/p/420d45e52667817db85aee4edb44f2de",
-      "last_edited": "2026-12-06T00:00:00Z",
-      "episodes": []
+      "last_edited": "2026-12-06T00:27:42.883Z",
+      "episodes": [
+        {
+          "id": "2026-12-11-03-ai-banking",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-06T00:27:42.883Z"
+        }
+      ]
     },
     "420d45e5266781869f67ebe56bc436f3": {
       "title": "商业与消费｜客户服务",
@@ -1441,15 +1447,27 @@
       "title": "第 8 章　合规第一课",
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e5266781f7800df479a98a3d12",
-      "last_edited": "2026-12-07T06:05:57Z",
-      "episodes": []
+      "last_edited": "2026-12-11T09:17:00.227Z",
+      "episodes": [
+        {
+          "id": "2026-12-11-02-build-company-ch8-9",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-11T09:17:00.227Z"
+        }
+      ]
     },
     "42fd45e526678156ae97f34164d4afc7": {
       "title": "第 9 章　第一个员工",
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e526678156ae97f34164d4afc7",
-      "last_edited": "2026-12-07T06:05:57Z",
-      "episodes": []
+      "last_edited": "2026-12-11T09:17:01.571Z",
+      "episodes": [
+        {
+          "id": "2026-12-11-02-build-company-ch8-9",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-11T09:17:01.571Z"
+        }
+      ]
     },
     "42ed45e52667819190a9cccc83f5baed": {
       "title": "12-数据库离线同步Hive与批量ETL架构",
@@ -1615,15 +1633,27 @@
       "title": "第 7 章 · 先读遍天下书：预训练与现代训练工程",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e5266781f0bc51ed3f4823b257",
-      "last_edited": "2026-12-09T04:18:00.000Z",
-      "episodes": []
+      "last_edited": "2026-12-09T04:18:22.567Z",
+      "episodes": [
+        {
+          "id": "2026-12-11-01-build-llm-ch7-8",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-09T04:18:22.567Z"
+        }
+      ]
     },
     "430d45e5266781f0af81ddd1c84470f0": {
       "title": "第 8 章 · 规模定律与数据工程：预算与燃料怎么配",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e5266781f0af81ddd1c84470f0",
-      "last_edited": "2026-12-09T14:09:00.000Z",
-      "episodes": []
+      "last_edited": "2026-12-09T14:09:48.982Z",
+      "episodes": [
+        {
+          "id": "2026-12-11-01-build-llm-ch7-8",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-09T14:09:48.982Z"
+        }
+      ]
     },
     "430d45e526678111bd83dc2a947467c7": {
       "title": "第 9 章 · 面向百层训练的现代架构升级",
@@ -1708,10 +1738,241 @@
       "url": "https://app.notion.com/p/42fd45e5266781ddb43cd75410a6eabe",
       "last_edited": "2026-12-08T11:52:00Z",
       "episodes": []
+    },
+    "42fd45e526678107a158dc18e979bdef": {
+      "title": "第 16 章　线性的天花板",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678107a158dc18e979bdef",
+      "last_edited": "2026-12-11T09:15:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781f78fc4c888208da661": {
+      "title": "第 17 章　加盟还是直营",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781f78fc4c888208da661",
+      "last_edited": "2026-12-11T09:23:06Z",
+      "episodes": []
+    },
+    "42fd45e5266781ce9186ed4d841e529b": {
+      "title": "第 18 章　供应链才是真生意",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781ce9186ed4d841e529b",
+      "last_edited": "2026-12-11T09:23:06Z",
+      "episodes": []
+    },
+    "42fd45e526678162aa7ee621118362f6": {
+      "title": "第 19 章　最小可行产品",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678162aa7ee621118362f6",
+      "last_edited": "2026-12-11T09:23:06Z",
+      "episodes": []
+    },
+    "42fd45e52667812c80cde0abf58cbb1a": {
+      "title": "第 20 章　商业模式拼图",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667812c80cde0abf58cbb1a",
+      "last_edited": "2026-12-11T09:23:06Z",
+      "episodes": []
+    },
+    "42fd45e5266781e28894c5a00d965637": {
+      "title": "第 21 章　产品市场匹配（PMF）",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781e28894c5a00d965637",
+      "last_edited": "2026-12-11T09:23:06Z",
+      "episodes": []
+    },
+    "42fd45e526678122ad95e08b4153c3e1": {
+      "title": "第 22 章　竞争与护城河",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678122ad95e08b4153c3e1",
+      "last_edited": "2026-12-11T09:23:06Z",
+      "episodes": []
+    },
+    "42fd45e5266781c1af77dd4f98717aa4": {
+      "title": "第 23 章　战略：做什么，不做什么",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781c1af77dd4f98717aa4",
+      "last_edited": "2026-12-11T09:23:06Z",
+      "episodes": []
+    },
+    "42fd45e52667817686beebc173966d01": {
+      "title": "第 24 章　赊账：应收账款与客户信用",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667817686beebc173966d01",
+      "last_edited": "2026-12-11T09:23:06Z",
+      "episodes": []
+    },
+    "42fd45e52667817585eec963495a6fd3": {
+      "title": "第 25 章　钱从哪来：债、股与风险投资",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667817585eec963495a6fd3",
+      "last_edited": "2026-12-11T09:23:29Z",
+      "episodes": []
+    },
+    "42fd45e5266781e380b0ccc848ef7654": {
+      "title": "第 26 章　第三张表：资产负债表与收入确认",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781e380b0ccc848ef7654",
+      "last_edited": "2026-12-11T09:23:29Z",
+      "episodes": []
+    },
+    "42fd45e52667819a93d7e3ea42d9cb88": {
+      "title": "第 27 章　天使轮与 A 轮",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667819a93d7e3ea42d9cb88",
+      "last_edited": "2026-12-11T09:23:29Z",
+      "episodes": []
+    },
+    "42fd45e5266781f8bb7ff2cd3e423b77": {
+      "title": "第 28 章　投资条款",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781f8bb7ff2cd3e423b77",
+      "last_edited": "2026-12-11T09:23:29Z",
+      "episodes": []
+    },
+    "42fd45e526678181b8c6fa1121b2e21d": {
+      "title": "第 29 章　人民币还是美元",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678181b8c6fa1121b2e21d",
+      "last_edited": "2026-12-11T09:23:29Z",
+      "episodes": []
+    },
+    "42fd45e526678184ab53d8a44c2980b5": {
+      "title": "第 30 章　烧钱的纪律",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678184ab53d8a44c2980b5",
+      "last_edited": "2026-12-11T09:22:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781b9a4d3e7e754f3c0f8": {
+      "title": "第 31 章　第一个专职销售",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781b9a4d3e7e754f3c0f8",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e52667815c9d01f6d5a9d3db09": {
+      "title": "第 32 章　第一个产品经理",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667815c9d01f6d5a9d3db09",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e52667816e893af098ccded58e": {
+      "title": "第 33 章　第一个仓库与采购",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667816e893af098ccded58e",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e5266781edaff5d6f439f2bc3d": {
+      "title": "第 34 章　客户成功与续费",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781edaff5d6f439f2bc3d",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e526678154919aeebeddedf05a": {
+      "title": "第 35 章　第一次分出部门",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678154919aeebeddedf05a",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e526678149bb93ec3d91101de6": {
+      "title": "第 36 章　招聘体系",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678149bb93ec3d91101de6",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e5266781f99c43ffa44f6cb496": {
+      "title": "第 37 章　管理者的诞生",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781f99c43ffa44f6cb496",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781468dd2c065c7a8575d": {
+      "title": "第 38 章　目标与计划",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781468dd2c065c7a8575d",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e5266781db97eae83ad0a3d153": {
+      "title": "第 39 章　绩效评估第一版",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781db97eae83ad0a3d153",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e5266781528c72ca1731ae0abb": {
+      "title": "第 40 章　评完怎么分：奖金包、调薪与晋升",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781528c72ca1731ae0abb",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e526678130a554fdbab073a843": {
+      "title": "第 41 章　薪酬体系与职级",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678130a554fdbab073a843",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e5266781cebc1deb951df2661d": {
+      "title": "第 42 章　股权激励",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781cebc1deb951df2661d",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e5266781edaa96d4f8bf43054a": {
+      "title": "第 43 章　让人离开：PIP、辞退与裁员",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781edaa96d4f8bf43054a",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e526678126b474c31c135aa17d": {
+      "title": "第 44 章　流程与制度",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678126b474c31c135aa17d",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e526678166913fdbdf66a61014": {
+      "title": "第 45 章　汇报线与制衡",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678166913fdbdf66a61014",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e5266781abbfeac986fe7faa30": {
+      "title": "第 46 章　内部信息流",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781abbfeac986fe7faa30",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e5266781eaa860fc18e530c7c3": {
+      "title": "第 47 章　文化与价值观",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781eaa860fc18e530c7c3",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e5266781cf9513faa8ff3e71a9": {
+      "title": "第 48 章　危机：食品安全事故与系统宕机",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781cf9513faa8ff3e71a9",
+      "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
     }
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "语文教材文学经典重读库"
+    "last_category": "AI 行业落地研究 / 行业报告库"
   }
 }

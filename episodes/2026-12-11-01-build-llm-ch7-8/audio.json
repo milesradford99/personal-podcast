@@ -1,0 +1,41 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-11-01-build-llm-ch7-8/2026-12-11-01-build-llm-ch7-8.mp3",
+  "bytes": 7913574,
+  "duration": 987.9,
+  "chapters": [
+    {
+      "title": "开场：拼齐了发动机，一踩油门怎么就炸了",
+      "startTime": 0.0,
+      "endTime": 76.23
+    },
+    {
+      "title": "并行预训练：文本本身就是标准答案",
+      "startTime": 76.23,
+      "endTime": 232.46
+    },
+    {
+      "title": "现代训练三件套：AdamW、热身退火与梯度裁剪",
+      "startTime": 232.46,
+      "endTime": 461.36
+    },
+    {
+      "title": "路线分岔：单向续写为什么赢了双向填空",
+      "startTime": 461.36,
+      "endTime": 547.22
+    },
+    {
+      "title": "规模定律与预算配比：七百亿怎么反杀二千八百亿",
+      "startTime": 547.22,
+      "endTime": 775.0
+    },
+    {
+      "title": "数据工程与收尾：四级漏斗、MinHash 加分桶与下一堵墙",
+      "startTime": 775.0,
+      "endTime": 987.9
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "566344b37f17b0581710e4b2d2234c0c8ea38a0f353ae76541724a5244d7bff8",
+  "rendered_at": "2026-12-11T18:08:45+00:00"
+}
