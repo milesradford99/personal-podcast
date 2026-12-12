@@ -1,0 +1,31 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-12-03-book46-zhejiangcun/2026-12-12-03-book46-zhejiangcun.mp3",
+  "bytes": 6310444,
+  "duration": 787.7,
+  "chapters": [
+    {
+      "title": "开场：从网上被说烂的“附近”，聊回大红门的六年田野",
+      "startTime": 0.0,
+      "endTime": 100.81
+    },
+    {
+      "title": "拆透“系”：为什么偏不跟至亲合伙，却离不了亲戚",
+      "startTime": 100.81,
+      "endTime": 331.88
+    },
+    {
+      "title": "“逃”与“建”：大院、帮派与国家体制缝隙里的博弈",
+      "startTime": 331.88,
+      "endTime": 601.97
+    },
+    {
+      "title": "怎么真正走进“附近”，以及关系网的另一面",
+      "startTime": 601.97,
+      "endTime": 787.74
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "8fafa9f0b435a1071d518334aa1c969034ab9cefe1fd29900247626ce35f5705",
+  "rendered_at": "2026-12-12T17:54:15+00:00"
+}

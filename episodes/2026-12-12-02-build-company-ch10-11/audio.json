@@ -1,0 +1,31 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-12-02-build-company-ch10-11/2026-12-12-02-build-company-ch10-11.mp3",
+  "bytes": 7294219,
+  "duration": 910.6,
+  "chapters": [
+    {
+      "title": "开场：一句“试用期先不交社保”，差点赔出去一万一",
+      "startTime": 0.0,
+      "endTime": 131.54
+    },
+    {
+      "title": "五千五背后的两本账，和那些走不通的省钱歪招",
+      "startTime": 131.54,
+      "endTime": 457.99
+    },
+    {
+      "title": "扩成大店还是开二店？以及第一周的失控现场",
+      "startTime": 457.99,
+      "endTime": 658.64
+    },
+    {
+      "title": "提拔第一位店长：怎么让人既想多卖，又舍不得倒牛奶",
+      "startTime": 658.64,
+      "endTime": 910.6
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "db264ea3a0e3216fbed759563a06f4283e957966fe535a5ad6fdce3e157ee10d",
+  "rendered_at": "2026-12-12T17:53:48+00:00"
+}

@@ -1308,8 +1308,14 @@
       "title": "46 跨越边界的社区：北京“浙江村”的生活史",
       "category": "100 books / 模块四 当代中国现场",
       "url": "https://app.notion.com/p/419d45e5266781178378dda19a8d7d99",
-      "last_edited": "2026-11-16T00:59:00Z",
-      "episodes": []
+      "last_edited": "2026-11-16T00:59:08.115Z",
+      "episodes": [
+        {
+          "id": "2026-12-12-03-book46-zhejiangcun",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-16T00:59:08.115Z"
+        }
+      ]
     },
     "419d45e52667815bbf24e342df816caf": {
       "title": "65 艾希曼在耶路撒冷：一份关于平庸的恶的报告",
@@ -1659,15 +1665,27 @@
       "title": "第 9 章 · 面向百层训练的现代架构升级",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e526678111bd83dc2a947467c7",
-      "last_edited": "2026-12-09T14:35:00Z",
-      "episodes": []
+      "last_edited": "2026-12-09T14:35:13.496Z",
+      "episodes": [
+        {
+          "id": "2026-12-12-01-build-llm-ch9-10",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-09T14:35:13.496Z"
+        }
+      ]
     },
     "430d45e52667818e8e67c56ac662cc09": {
       "title": "第 10 章 · 从会续写到会听话：对齐（SFT → RLHF → DPO）",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e52667818e8e67c56ac662cc09",
-      "last_edited": "2026-12-08T09:45:00Z",
-      "episodes": []
+      "last_edited": "2026-12-08T09:45:11.440Z",
+      "episodes": [
+        {
+          "id": "2026-12-12-01-build-llm-ch9-10",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-08T09:45:11.440Z"
+        }
+      ]
     },
     "430d45e5266781069d08fffc0be52334": {
       "title": "第 11 章 · 从听话到会思考：思维链与可验证强化学习",
@@ -1701,15 +1719,27 @@
       "title": "第 10 章　劳动关系",
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e5266781448c59dc4d73c97aff",
-      "last_edited": "2026-12-08T11:50:00Z",
-      "episodes": []
+      "last_edited": "2026-12-11T09:18:47.015Z",
+      "episodes": [
+        {
+          "id": "2026-12-12-02-build-company-ch10-11",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-11T09:18:47.015Z"
+        }
+      ]
     },
     "42fd45e526678179a810fc3cd722d34a": {
       "title": "第 11 章　第二家店",
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e526678179a810fc3cd722d34a",
-      "last_edited": "2026-12-08T11:50:00Z",
-      "episodes": []
+      "last_edited": "2026-12-11T09:18:47.976Z",
+      "episodes": [
+        {
+          "id": "2026-12-12-02-build-company-ch10-11",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-11T09:18:47.976Z"
+        }
+      ]
     },
     "42fd45e5266781ee8264e5b0c103f50d": {
       "title": "第 12 章　合伙人与股权",
@@ -1968,6 +1998,188 @@
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e5266781cf9513faa8ff3e71a9",
       "last_edited": "2026-12-11T09:23:47Z",
+      "episodes": []
+    },
+    "42fd45e526678185929de5ea0b26a881": {
+      "title": "第 49 章　打破部门墙：矩阵、项目制与端到端流程",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678185929de5ea0b26a881",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781faa34ef6400db38e9f": {
+      "title": "第 50 章　从职能制到事业部",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781faa34ef6400db38e9f",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e52667810bbc02e62a4f6812a1": {
+      "title": "第 51 章　HR 与财务的进化",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667810bbc02e62a4f6812a1",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781f49c8bdb4d264d0b13": {
+      "title": "第 52 章　绩效制度的分岔路",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781f49c8bdb4d264d0b13",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e526678195b354c7ae89841588": {
+      "title": "第 53 章　管理会计",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678195b354c7ae89841588",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e52667811c9750f660658bfeb7": {
+      "title": "第 54 章　增长体系化：销售团队、CRM 与品牌",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667811c9750f660658bfeb7",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781c387c8e53d961aaf56": {
+      "title": "第 55 章　研发体系化",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781c387c8e53d961aaf56",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e52667812c9c34eaf06f35acee": {
+      "title": "第 56 章　供应链体系化",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667812c9c34eaf06f35acee",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e526678138a0c9f9f84c0e41dd": {
+      "title": "第 57 章　干部与中层",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678138a0c9f9f84c0e41dd",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e52667816ab5b2eadeea735325": {
+      "title": "第 58 章　内控与反舞弊",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667816ab5b2eadeea735325",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e526678192b10cc7b010e7c577": {
+      "title": "第 59 章　法务合规与数据",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678192b10cc7b010e7c577",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781b79ee2cef6169225af": {
+      "title": "第 60 章　战略管理与 CEO 的角色",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781b79ee2cef6169225af",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781ec96b0cc4f4c65f6c3": {
+      "title": "第 61 章　估值与后续轮次",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781ec96b0cc4f4c65f6c3",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781a3a601f335ddbf2f34": {
+      "title": "第 62 章　价格战与补贴战",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781a3a601f335ddbf2f34",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e52667812c8854ea22b42c0acf": {
+      "title": "第 63 章　第二曲线与中台（保留的弯路）",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667812c8854ea22b42c0acf",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e526678150a09ee96dbd3dcd07": {
+      "title": "第 64 章　并购",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678150a09ee96dbd3dcd07",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781ff9c02e17e583f4a67": {
+      "title": "第 65 章　大企业病与组织变革",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781ff9c02e17e583f4a67",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781b29dc4d6b6b60d7148": {
+      "title": "第 66 章　创始人控制权",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781b29dc4d6b6b60d7148",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781a5b656f88785664747": {
+      "title": "第 67 章　失败的路线（保留的弯路）",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781a5b656f88785664747",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e526678174aae3dde2cf4b4d59": {
+      "title": "第 68 章　为什么上市",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e526678174aae3dde2cf4b4d59",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781bd9f58f2359ffb90c1": {
+      "title": "第 69 章　股改与上市前规范化",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781bd9f58f2359ffb90c1",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781caa630f76636886f7e": {
+      "title": "第 70 章　去哪里上市",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781caa630f76636886f7e",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e52667810487e3eb2c6e747c6f": {
+      "title": "第 71 章　上市流程",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667810487e3eb2c6e747c6f",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e5266781c3a1f2f2ea559da607": {
+      "title": "第 72 章　上市之后",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e5266781c3a1f2f2ea559da607",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e52667813eb400e0eeec9d1bdf": {
+      "title": "第 73 章　倒着读一家上市公司",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667813eb400e0eeec9d1bdf",
+      "last_edited": "2026-12-11T09:24:00Z",
+      "episodes": []
+    },
+    "42fd45e52667815e987af25b32800d12": {
+      "title": "第 74 章　自己画下一张阶梯",
+      "category": "从摆摊到上市：重建一家公司",
+      "url": "https://app.notion.com/p/42fd45e52667815e987af25b32800d12",
+      "last_edited": "2026-12-11T09:24:00Z",
       "episodes": []
     }
   },
