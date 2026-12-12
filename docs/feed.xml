@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Fri, 11 Dec 2026 18:10:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 17:55:54 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -954,6 +954,48 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-11-03-ai-banking.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从零造大模型（9-10）：百层架构升级，与从续写到听话的对齐</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-12-01-build-llm-ch9-10</link>
+<description>原版 Transformer 叠到八十层为什么容易炸？RoPE 怎么把绝对位置变成指针夹角？用“三加四等于零七”极简微世界，把 Pre-Norm、RMSNorm、RoPE 与 SFT、RLHF、DPO 全部串成一条线。</description>
+<content:encoded><![CDATA[<p>原版 Transformer 叠到八十层为什么容易炸？RoPE 怎么把绝对位置变成指针夹角？用“三加四等于零七”极简微世界，把 Pre-Norm、RMSNorm、RoPE 与 SFT、RLHF、DPO 全部串成一条线。</p><p>章节</p><ul><li>00:00:00 开场：底座像复读机，开源架构怎么都长一张脸</li><li>00:01:47 拆掉高速路上的收费站：Pre-Norm 与 RMSNorm</li><li>00:05:16 把绝对编号变成指针夹角：RoPE 旋转位置编码</li><li>00:08:35 用“三加四等于零七”拆透 SFT 与 RLHF</li><li>00:13:57 DPO 怎么省掉半壁显存，以及它的真实暗坑</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/430d45e526678111bd83dc2a947467c7">第 9 章 · 面向百层训练的现代架构升级</a></li><li><a href="https://app.notion.com/p/430d45e52667818e8e67c56ac662cc09">第 10 章 · 从会续写到会听话：对齐（SFT → RLHF → DPO）</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-12-01-build-llm-ch9-10</guid>
+<pubDate>Sat, 12 Dec 2026 17:55:54 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-12-01-build-llm-ch9-10/2026-12-12-01-build-llm-ch9-10.mp3" length="7976425" type="audio/mpeg"/>
+<itunes:duration>00:16:35</itunes:duration>
+<itunes:episode>68</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-12-01-build-llm-ch9-10.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从摆摊到上市（10-11）：劳动关系的真实账，与第二家店为什么最容易翻车</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-12-02-build-company-ch10-11</link>
+<description>一句“试用期先不交社保”为什么差点赔出去一万一？拆开五千五工资条背后的两千四百元剪刀差、两全职加一兼职的弹性排班，以及阿满开出科技园二店后的崩溃第一周、店长可控利润激励与远程抽检。</description>
+<content:encoded><![CDATA[<p>一句“试用期先不交社保”为什么差点赔出去一万一？拆开五千五工资条背后的两千四百元剪刀差、两全职加一兼职的弹性排班，以及阿满开出科技园二店后的崩溃第一周、店长可控利润激励与远程抽检。</p><p>章节</p><ul><li>00:00:00 开场：一句“试用期先不交社保”，差点赔出去一万一</li><li>00:02:11 五千五背后的两本账，和那些走不通的省钱歪招</li><li>00:07:37 扩成大店还是开二店？以及第一周的失控现场</li><li>00:10:58 提拔第一位店长：怎么让人既想多卖，又舍不得倒牛奶</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/42fd45e5266781448c59dc4d73c97aff">第 10 章　劳动关系</a></li><li><a href="https://app.notion.com/p/42fd45e526678179a810fc3cd722d34a">第 11 章　第二家店</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-12-02-build-company-ch10-11</guid>
+<pubDate>Sat, 12 Dec 2026 17:55:54 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-12-02-build-company-ch10-11/2026-12-12-02-build-company-ch10-11.mp3" length="7294219" type="audio/mpeg"/>
+<itunes:duration>00:15:10</itunes:duration>
+<itunes:episode>69</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-12-02-build-company-ch10-11.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜46《跨越边界的社区》：北京“浙江村”里，没盖章的关系网怎么撑起一座十万人服装城</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-12-03-book46-zhejiangcun</link>
+<description>八九十年代，近十万温州人在北京南郊大红门聚成“浙江村”。没户口、没银行贷款、屡被清理，他们为什么偏偏不跟至亲合伙，却靠亲友圈担保生意？跟着项飙六年的田野现场，拆透“系”、大院、基层利益账与关系网的另一面。</description>
+<content:encoded><![CDATA[<p>八九十年代，近十万温州人在北京南郊大红门聚成“浙江村”。没户口、没银行贷款、屡被清理，他们为什么偏偏不跟至亲合伙，却靠亲友圈担保生意？跟着项飙六年的田野现场，拆透“系”、大院、基层利益账与关系网的另一面。</p><p>章节</p><ul><li>00:00:00 开场：从网上被说烂的“附近”，聊回大红门的六年田野</li><li>00:01:40 拆透“系”：为什么偏不跟至亲合伙，却离不了亲戚</li><li>00:05:31 “逃”与“建”：大院、帮派与国家体制缝隙里的博弈</li><li>00:10:01 怎么真正走进“附近”，以及关系网的另一面</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e5266781178378dda19a8d7d99">46 跨越边界的社区：北京“浙江村”的生活史</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-12-03-book46-zhejiangcun</guid>
+<pubDate>Sat, 12 Dec 2026 17:55:54 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-12-03-book46-zhejiangcun/2026-12-12-03-book46-zhejiangcun.mp3" length="6310444" type="audio/mpeg"/>
+<itunes:duration>00:13:07</itunes:duration>
+<itunes:episode>70</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-12-03-book46-zhejiangcun.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

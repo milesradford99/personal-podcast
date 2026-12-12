@@ -1,0 +1,30 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "开场：底座像复读机，开源架构怎么都长一张脸",
+      "startTime": 0.0,
+      "endTime": 107.28
+    },
+    {
+      "title": "拆掉高速路上的收费站：Pre-Norm 与 RMSNorm",
+      "startTime": 107.28,
+      "endTime": 316.55
+    },
+    {
+      "title": "把绝对编号变成指针夹角：RoPE 旋转位置编码",
+      "startTime": 316.55,
+      "endTime": 515.16
+    },
+    {
+      "title": "用“三加四等于零七”拆透 SFT 与 RLHF",
+      "startTime": 515.16,
+      "endTime": 837.85
+    },
+    {
+      "title": "DPO 怎么省掉半壁显存，以及它的真实暗坑",
+      "startTime": 837.85,
+      "endTime": 995.76
+    }
+  ]
+}
