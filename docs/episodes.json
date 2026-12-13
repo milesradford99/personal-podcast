@@ -4135,5 +4135,145 @@
       }
     ],
     "published_at": "2026-12-13T09:25:53+00:00"
+  },
+  {
+    "id": "2026-12-13-02-pg-attention-schedule",
+    "seq": 72,
+    "title": "Paul Graham 精读｜为什么一个会能毁掉整个下午，以及冲澡时你在想什么",
+    "description": "连读保罗·格雷厄姆三篇关于注意力的经典随笔：《创造者的日程，管理者的日程》《你脑中的首要念头》与《断开分心》。从下午两点半的一个半小时同步会聊起，拆解日程颗粒度冲突、后台默认进程如何被搞钱与争端劫持，以及为什么连他自己隔离上网的狠招后来也翻了车。",
+    "format": "双人对谈",
+    "sources": [
+      {
+        "title": "创造者的日程，管理者的日程",
+        "url": "https://app.notion.com/p/435d45e5266781f8a5c2ecf61b414d8f",
+        "last_edited": "2026-12-13T15:31:56.392Z"
+      },
+      {
+        "title": "你脑中的首要念头",
+        "url": "https://app.notion.com/p/435d45e5266781629cbac0f8a21fd6ef",
+        "last_edited": "2026-12-13T17:00:15.272Z"
+      },
+      {
+        "title": "断开分心",
+        "url": "https://app.notion.com/p/435d45e5266781c1a026c87723f4273d",
+        "last_edited": "2026-12-13T16:36:45.054Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-13-02-pg-attention-schedule/2026-12-13-02-pg-attention-schedule.mp3",
+    "bytes": 7993274,
+    "duration": 997.9,
+    "chapters": [
+      {
+        "title": "下午两点半的那个会，怎么把一整天都吃掉了",
+        "startTime": 0.0,
+        "endTime": 312.91
+      },
+      {
+        "title": "就算没人找你开会，脑子也在偷偷跑别的程序",
+        "startTime": 312.91,
+        "endTime": 672.25
+      },
+      {
+        "title": "为什么明知道要专注，手还是管不住点开浏览器",
+        "startTime": 672.25,
+        "endTime": 973.3
+      },
+      {
+        "title": "回到明天的日历和今晚的澡",
+        "startTime": 973.3,
+        "endTime": 997.89
+      }
+    ],
+    "published_at": "2026-12-13T17:51:49+00:00"
+  },
+  {
+    "id": "2026-12-13-03-build-llm-ch11-12",
+    "seq": 73,
+    "title": "从零造大模型（11-12）：从听话到会思考，与把单次推理压到极限",
+    "description": "为什么懂那么多知识的大模型，直接报答案连三位数乘法都会错？从思维链草稿纸、可验证强化学习与 GRPO 如何让模型自己长出反思，聊到推理背后的真实瓶颈——KV 缓存、GQA、量化离群值，以及为什么顶级显卡吐字时九成九的时间其实在等显存搬数据，最后拆解 FlashAttention 怎么用在线修正绕过长上下文显存墙。",
+    "format": "双人对谈",
+    "sources": [
+      {
+        "title": "第 11 章 · 从听话到会思考：思维链与可验证强化学习",
+        "url": "https://app.notion.com/p/430d45e5266781069d08fffc0be52334",
+        "last_edited": "2026-12-08T09:45:12.131Z"
+      },
+      {
+        "title": "第 12 章 · 单请求加速：KV 缓存、GQA、量化与 FlashAttention",
+        "url": "https://app.notion.com/p/430d45e5266781a289ace449c1586d2c",
+        "last_edited": "2026-12-08T09:45:42.632Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-13-03-build-llm-ch11-12/2026-12-13-03-build-llm-ch11-12.mp3",
+    "bytes": 7251690,
+    "duration": 905.3,
+    "chapters": [
+      {
+        "title": "为什么现在的大模型动不动先自己碎碎念半分钟",
+        "startTime": 0.0,
+        "endTime": 148.03
+      },
+      {
+        "title": "从请人教步骤，到让程序判卷自己长出反思",
+        "startTime": 148.03,
+        "endTime": 442.78
+      },
+      {
+        "title": "模型一爱思考，显卡其实九成九的时间都在发呆",
+        "startTime": 442.78,
+        "endTime": 742.26
+      },
+      {
+        "title": "长上下文怎么绕过显存墙",
+        "startTime": 742.26,
+        "endTime": 905.29
+      }
+    ],
+    "published_at": "2026-12-13T17:51:49+00:00"
+  },
+  {
+    "id": "2026-12-13-04-build-company-ch12-13",
+    "seq": 74,
+    "title": "从摆摊到上市（12-13）：合伙分股怎么谈，与注册公司后的真账",
+    "description": "朋友合伙创业，最容易栽在两个听起来最体面的直觉上：讲义气五五平分不设成熟期，以及注册公司时虚高填一千万注册资本、开了对公户却还拿个人微信收钱。顺着满杯咖啡迎来合伙人老周、从个体户升级有限公司的故事，把股权切分、四年成熟期、有限责任双面契约与新公司法五年实缴聊透。",
+    "format": "双人对谈",
+    "sources": [
+      {
+        "title": "第 12 章　合伙人与股权",
+        "url": "https://app.notion.com/p/42fd45e5266781ee8264e5b0c103f50d",
+        "last_edited": "2026-12-11T09:16:54.819Z"
+      },
+      {
+        "title": "第 13 章　注册公司",
+        "url": "https://app.notion.com/p/42fd45e5266781729bc3dd5d067dfa5a",
+        "last_edited": "2026-12-11T09:16:56.503Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-13-04-build-company-ch12-13/2026-12-13-04-build-company-ch12-13.mp3",
+    "bytes": 6646726,
+    "duration": 829.7,
+    "chapters": [
+      {
+        "title": "好兄弟合伙，为什么最不能五五分",
+        "startTime": 0.0,
+        "endTime": 232.79
+      },
+      {
+        "title": "干满大半年撤了，那三成股份能白白带走吗",
+        "startTime": 232.79,
+        "endTime": 421.56
+      },
+      {
+        "title": "刚要打钱却被叫停，个体户为什么装不下两个人的生意",
+        "startTime": 421.56,
+        "endTime": 578.52
+      },
+      {
+        "title": "新公司法五年实缴，与别亲手拆了防火墙",
+        "startTime": 578.52,
+        "endTime": 829.73
+      }
+    ],
+    "published_at": "2026-12-13T17:51:49+00:00"
   }
 ]
