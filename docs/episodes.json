@@ -4095,5 +4095,45 @@
       }
     ],
     "published_at": "2026-12-12T17:55:54+00:00"
+  },
+  {
+    "id": "2026-12-13-01-linear-method",
+    "seq": 71,
+    "title": "Linear Method：为什么工具越灵活，团队反而越累",
+    "description": "研发项目管理工具都在比谁更灵活、自定义字段更多，Linear 团队却在 Linear Method 里把主流敏捷做法挨个反着来：工具要带偏见、告别冲刺、不囤积压清单、直接封杀用户故事、让干活的人自己写任务，甚至产品没做完就连续发布。从日常填表吐槽出发，聊透这套反常规方法论背后的取舍与适用边界。",
+    "format": "双人对谈",
+    "sources": [
+      {
+        "title": "Linear Method 中文版",
+        "url": "https://linear-method.cn/",
+        "last_edited": "2026-12-13T00:00:00Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-13-01-linear-method/2026-12-13-01-linear-method.mp3",
+    "bytes": 8888752,
+    "duration": 1109.7,
+    "chapters": [
+      {
+        "title": "开场：工具怎么从帮手变成了祖宗",
+        "startTime": 0.0,
+        "endTime": 291.27
+      },
+      {
+        "title": "封杀“用户故事”，连设计师都跟着改做法",
+        "startTime": 291.27,
+        "endTime": 634.85
+      },
+      {
+        "title": "做大还是做小、听用户的还是听自己的",
+        "startTime": 634.85,
+        "endTime": 895.17
+      },
+      {
+        "title": "别等完美憋大招，公开往前滚",
+        "startTime": 895.17,
+        "endTime": 1109.71
+      }
+    ],
+    "published_at": "2026-12-13T09:25:53+00:00"
   }
 ]

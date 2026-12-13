@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Sat, 12 Dec 2026 17:55:54 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 09:25:53 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -996,6 +996,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-12-03-book46-zhejiangcun.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Linear Method：为什么工具越灵活，团队反而越累</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-13-01-linear-method</link>
+<description>研发项目管理工具都在比谁更灵活、自定义字段更多，Linear 团队却在 Linear Method 里把主流敏捷做法挨个反着来：工具要带偏见、告别冲刺、不囤积压清单、直接封杀用户故事、让干活的人自己写任务，甚至产品没做完就连续发布。从日常填表吐槽出发，聊透这套反常规方法论背后的取舍与适用边界。</description>
+<content:encoded><![CDATA[<p>研发项目管理工具都在比谁更灵活、自定义字段更多，Linear 团队却在 Linear Method 里把主流敏捷做法挨个反着来：工具要带偏见、告别冲刺、不囤积压清单、直接封杀用户故事、让干活的人自己写任务，甚至产品没做完就连续发布。从日常填表吐槽出发，聊透这套反常规方法论背后的取舍与适用边界。</p><p>章节</p><ul><li>00:00:00 开场：工具怎么从帮手变成了祖宗</li><li>00:04:51 封杀“用户故事”，连设计师都跟着改做法</li><li>00:10:34 做大还是做小、听用户的还是听自己的</li><li>00:14:55 别等完美憋大招，公开往前滚</li></ul><p>参考</p><ul><li><a href="https://linear-method.cn/">Linear Method 中文版</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-13-01-linear-method</guid>
+<pubDate>Sun, 13 Dec 2026 09:25:53 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-13-01-linear-method/2026-12-13-01-linear-method.mp3" length="8888752" type="audio/mpeg"/>
+<itunes:duration>00:18:29</itunes:duration>
+<itunes:episode>71</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-13-01-linear-method.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
