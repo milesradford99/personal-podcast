@@ -1,0 +1,31 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-13-04-build-company-ch12-13/2026-12-13-04-build-company-ch12-13.mp3",
+  "bytes": 6646726,
+  "duration": 829.7,
+  "chapters": [
+    {
+      "title": "好兄弟合伙，为什么最不能五五分",
+      "startTime": 0.0,
+      "endTime": 232.79
+    },
+    {
+      "title": "干满大半年撤了，那三成股份能白白带走吗",
+      "startTime": 232.79,
+      "endTime": 421.56
+    },
+    {
+      "title": "刚要打钱却被叫停，个体户为什么装不下两个人的生意",
+      "startTime": 421.56,
+      "endTime": 578.52
+    },
+    {
+      "title": "新公司法五年实缴，与别亲手拆了防火墙",
+      "startTime": 578.52,
+      "endTime": 829.73
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "8a83a4fb7bcadfb39489aff248bd11a6874b9a01faf6d1737e20b29d052ca305",
+  "rendered_at": "2026-12-13T17:51:18+00:00"
+}

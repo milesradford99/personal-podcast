@@ -1,0 +1,31 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-13-02-pg-attention-schedule/2026-12-13-02-pg-attention-schedule.mp3",
+  "bytes": 7993274,
+  "duration": 997.9,
+  "chapters": [
+    {
+      "title": "下午两点半的那个会，怎么把一整天都吃掉了",
+      "startTime": 0.0,
+      "endTime": 312.91
+    },
+    {
+      "title": "就算没人找你开会，脑子也在偷偷跑别的程序",
+      "startTime": 312.91,
+      "endTime": 672.25
+    },
+    {
+      "title": "为什么明知道要专注，手还是管不住点开浏览器",
+      "startTime": 672.25,
+      "endTime": 973.3
+    },
+    {
+      "title": "回到明天的日历和今晚的澡",
+      "startTime": 973.3,
+      "endTime": 997.89
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "5d17f129cbbdbba77e0217ca7e27e63b4a2f926c989e701cf5626691e38593ff",
+  "rendered_at": "2026-12-13T17:50:29+00:00"
+}

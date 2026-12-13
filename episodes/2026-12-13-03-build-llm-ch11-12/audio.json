@@ -1,0 +1,31 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-13-03-build-llm-ch11-12/2026-12-13-03-build-llm-ch11-12.mp3",
+  "bytes": 7251690,
+  "duration": 905.3,
+  "chapters": [
+    {
+      "title": "为什么现在的大模型动不动先自己碎碎念半分钟",
+      "startTime": 0.0,
+      "endTime": 148.03
+    },
+    {
+      "title": "从请人教步骤，到让程序判卷自己长出反思",
+      "startTime": 148.03,
+      "endTime": 442.78
+    },
+    {
+      "title": "模型一爱思考，显卡其实九成九的时间都在发呆",
+      "startTime": 442.78,
+      "endTime": 742.26
+    },
+    {
+      "title": "长上下文怎么绕过显存墙",
+      "startTime": 742.26,
+      "endTime": 905.29
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "4adf40d8475e4792c44942dacb1eb2ac8e999200701172ef2248629d0c6a859d",
+  "rendered_at": "2026-12-13T17:50:55+00:00"
+}
