@@ -43,7 +43,8 @@
     "OPTIMIZE": "optimize",
     "TABLE": "table",
     "VARBINARY": "var binary",
-    "RUM": "rum"
+    "RUM": "rum",
+    "交差": "交钗"
   },
   "letters": [
     "CPU", "GPU", "TPU", "KB", "MB", "GB", "TB", "QPS", "TCP", "UDP", "IP", "SDK", "LSM", "HTTP", "HTTPS", "AI", "ID",

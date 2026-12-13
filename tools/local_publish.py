@@ -38,7 +38,15 @@ def script_sha(ep_id):
     return hashlib.sha256((render.EPISODES_DIR / ep_id / "episode.json").read_bytes()).hexdigest()
 
 
-def pending(only):
+def pending(only, file_path=None):
+    if file_path:
+        f = Path(file_path)
+        if not f.exists():
+            sys.exit(f"找不到 {f}")
+        ep = json.loads(f.read_text(encoding="utf-8"))
+        if not render.ID_RE.match(ep.get("id", "")):
+            sys.exit(f"{f}: id 只能用小写字母、数字和连字符")
+        return [ep]
     done = {it["id"] for it in render.load_index()}
     eps = []
     for f in sorted(render.EPISODES_DIR.glob("*/episode.json")):
@@ -254,6 +262,7 @@ def commit_and_push(eps):
 def main():
     ap = argparse.ArgumentParser(description="本地配音并发布")
     ap.add_argument("--only", help="只做这一集")
+    ap.add_argument("--file", help="对独立路径的样板 episode.json 配音（自动强制 --no-upload）")
     ap.add_argument("--engine", choices=["qwen", "mlx", "edge", "dummy"], default=None,
                     help="默认看 podcast.json 的 local_engine，没有再看 engine")
     ap.add_argument("--model", default=None, help="Qwen/MLX 模型，默认看 podcast.json")
@@ -264,8 +273,10 @@ def main():
     ap.add_argument("--no-push", action="store_true", help="上传并写 audio.json，但不提交推送")
     args = ap.parse_args()
 
+    if args.file:
+        args.no_upload = True
     engine = args.engine or render.CONFIG.get("local_engine") or render.CONFIG.get("engine", "edge")
-    eps = pending(args.only)
+    eps = pending(args.only, args.file)
     if not eps:
         print("没有待发布的集。")
         return

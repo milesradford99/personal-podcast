@@ -19,8 +19,9 @@ from pathlib import Path
 
 MODEL_URL = ("https://github.com/k2-fsa/sherpa-onnx/releases/download/speaker-recongition-models/"
              "3dspeaker_speech_eres2net_base_sv_zh-cn_3dspeaker_16k.onnx")
-THRESHOLD = 0.5
-SHORT_THRESHOLD = 0.4   # 1.5 秒以下的短句
+THRESHOLD = 0.60
+SHORT_THRESHOLD = 0.48   # 1.5 秒以下的短句
+CROSS_MARGIN = 0.12      # 目标说话人相似度必须高于另一位主持人至少 0.12，严防男女串音
 SHORT_SECONDS = 1.5
 MIN_SECONDS = 0.6       # 再短（“嗯。”）声纹没意义，不检查
 
@@ -82,12 +83,16 @@ class VoiceChecker:
         return v / (np.linalg.norm(v) + 1e-9)
 
     def score(self, wav, sr, speaker):
-        """返回 (相似度, 是否通过)。太短的句子不检查，返回 (None, True)。"""
+        """返回 (相似度, 是否通过)。太短的句子不检查，返回 (None, True)。
+        同时要求与目标音色的相似度显著高于其他说话人，防止短句串音漏检。"""
         thr = threshold_for(len(wav) / sr)
         if thr is None:
             return None, True
-        sim = float(self.embed(wav, sr) @ self.refs[speaker])
-        return sim, sim >= thr
+        emb = self.embed(wav, sr)
+        sim = float(emb @ self.refs[speaker])
+        other_max = max((float(emb @ r) for k, r in self.refs.items() if k != speaker), default=-1.0)
+        ok = (sim >= thr) and (sim - other_max >= CROSS_MARGIN)
+        return sim, ok
 
 
 def synth_checked(generate, checker, speaker, seed, retries=3, first=None):

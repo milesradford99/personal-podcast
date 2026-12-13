@@ -40,22 +40,22 @@ RATE = 24000
 # 句间停顿（秒）。每句合成后首尾静音会裁掉，只留约 0.04 + 0.12 秒，实际听到的停顿再多这么一点。
 # podcast.json 的 "pauses" 可以覆盖其中任意一项；稿子里单句写 "gap" 仍然优先。
 PAUSES = {
-    "sentence": 0.25,       # 同一个人，句号、感叹号之后
-    "question": 0.3,        # 同一个人，问号之后
-    "clause": 0.15,         # 同一个人，分号之后（或一行以逗号收尾、下一行接着说）
-    "line": 0.35,           # 同一个人，换了一行（相当于换段）
-    "turn": 0.3,            # 换人说话
-    "turn_question": 0.4,   # 换人，且上一句是问句：留出“想一下”的时间
-    "interrupt": 0.05,      # 换人，上一句以破折号收尾（被打断）
-    "chapter": 1.2,         # 换章
+    "sentence": 0.12,       # 同一个人，句号之后（加上首尾保留的 0.16 秒，实听约 0.28 秒自然换气）
+    "question": 0.18,       # 同一个人，问号之后
+    "clause": 0.08,         # 同一个人，分号之后（或一行以逗号收尾、下一行接着说）
+    "line": 0.20,           # 同一个人，换了一行（相当于小换段）
+    "turn": 0.16,           # 换人接话（实听约 0.32 秒，贴近真人对谈衔接速度）
+    "turn_question": 0.24,  # 换人，且上一句是问句：留出轻微反应时间
+    "interrupt": 0.03,      # 换人，上一句以破折号收尾（抢话打断）
+    "chapter": 1.0,         # 换章
     **CONFIG.get("pauses", {}),
 }
 CHAPTER_GAP = PAUSES["chapter"]
 # 裁掉每句自带的首尾静音，停顿才能精确控制（抢话、思考停顿才有效果）。
-# 句尾多留一点（0.12 秒）再淡出，免得收尾的轻声被切得太硬，听着像和下一句连读。
+# 句尾阈值放宽到 -58dB 并留 0.16 秒淡出，防止“年/钱/人”等鼻音收尾被当成静音硬切掉。
 TRIM = ("silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.04,areverse,"
-        "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.12,"
-        "afade=t=in:d=0.04,areverse")
+        "silenceremove=start_periods=1:start_threshold=-58dB:start_silence=0.16,"
+        "afade=t=in:d=0.06,areverse")
 PRONOUNCE_FILE = ROOT / "pronounce.json"
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{2,80}$")
 
@@ -125,17 +125,37 @@ LATIN_START = re.compile(r"^[\s\"“'‘（(]*[A-Za-z]")
 
 
 def split_sentences(text):
-    """按句末标点切开。英文开头的句子并回前一句：Qwen 克隆在英文开头的句子上容易变声。"""
-    out = []
+    """按句末标点切开。
+    1) 英文开头的句子并回前一句：Qwen 克隆在英文开头的句子上容易变声。
+    2) 14 字以内的短起头句（如“对。”“怪就怪在这。”“还不光是国内。”）并入下一句一起合成，
+       避免单独切出 1 秒孤立短音频导致播音式断气。"""
+    raw = []
     for m in SENT_RE.finditer(text):
         s = m.group(0).strip()
         if not s:
             continue
-        if out and LATIN_START.match(s):
-            out[-1] += s
+        if raw and LATIN_START.match(s):
+            raw[-1] += s
+        else:
+            raw.append(s)
+    if not raw:
+        return [text]
+    out = []
+    buf = ""
+    for s in raw:
+        if buf:
+            s = buf + s
+            buf = ""
+        if len(s) <= 14 and not s.rstrip("”’」』）) ").endswith(("？", "?", "—", "-")):
+            buf = s
         else:
             out.append(s)
-    return out or [text]
+    if buf:
+        if out:
+            out[-1] += buf
+        else:
+            out.append(buf)
+    return out
 
 
 def _tail(text):
@@ -172,16 +192,29 @@ def apply_pronounce(text, words):
     return re.sub(pat, lambda m: words[m.group(0)], text)
 
 
+def _natural_pause(base, prev_script, key_str):
+    """在基础停顿上叠加轻微句长换气量与确定性微随机抖动（±12%），消除机器节拍器感；重跑结果完全一致。"""
+    p = float(base)
+    plen = len(prev_script)
+    if plen > 38:
+        p += 0.04  # 较长句说完轻微多换半口气
+    elif plen <= 12:
+        p *= 0.80  # 短促反问/接茬后面接得更紧
+    h = int.from_bytes(hashlib.md5(key_str.encode("utf-8")).digest()[:2], "big")
+    jitter = ((h / 65535.0) * 2.0 - 1.0) * 0.12  # [-0.12, +0.12]
+    return round(max(0.04, p * (1.0 + jitter)), 2)
+
+
 def merge_turns(ep):
     """把稿子拆成逐句合成的单元，并算好每句之前的停顿（item["pause"]，秒）。
 
     以前同一个人连续的几句合成一次，句号处停多久全由模型决定，实测只有 0.05 到 0.2 秒，
-    听着像两句连读。现在按句末标点切开逐句合成，停顿由 PAUSES 精确控制。
+    听着像两句连读。现在按句末标点切开逐句合成，停顿由 PAUSES 加自然呼吸抖动精确控制。
     返回 [(章节序号, line)]，line["text"] 是替换过读音词典的合成文本，line["script"] 是原文。"""
     words = pronounce_map(ep)
     flat = []
     for ci, ch in enumerate(ep["chapters"]):
-        for line in ch["lines"]:
+        for li, line in enumerate(ch["lines"]):
             text = line.get("text", "").strip()
             if not text:
                 continue
@@ -195,14 +228,17 @@ def merge_turns(ep):
                     pause = line["gap"]
                 else:
                     end = _tail(prev["script"])
-                    if prev["speaker"] != line["speaker"]:
-                        pause = (PAUSES["turn_question"] if end in "？?" else
-                                 PAUSES["interrupt"] if end in "—-" else PAUSES["turn"])
-                    elif k == 0:
-                        pause = max(PAUSES["line"], PAUSES["question"]) if end in "？?" else PAUSES["line"]
+                    if prev["speaker"] != line["speaker"] and end in "—-":
+                        pause = PAUSES["interrupt"]
                     else:
-                        pause = (PAUSES["question"] if end in "？?" else
-                                 PAUSES["clause"] if end in "；;，,、：:" else PAUSES["sentence"])
+                        if prev["speaker"] != line["speaker"]:
+                            base = PAUSES["turn_question"] if end in "？?" else PAUSES["turn"]
+                        elif k == 0:
+                            base = max(PAUSES["line"], PAUSES["question"]) if end in "？?" else PAUSES["line"]
+                        else:
+                            base = (PAUSES["question"] if end in "？?" else
+                                    PAUSES["clause"] if end in "；;，,、：:" else PAUSES["sentence"])
+                        pause = _natural_pause(base, prev["script"], f"{ci}:{li}:{k}:{sent}")
                 flat.append((ci, dict(line, text=apply_pronounce(sent, words), script=sent, pause=pause)))
     return flat
 
@@ -214,12 +250,30 @@ CAPS_RE = re.compile(r"(?<![A-Za-z0-9_])[A-Z][A-Z0-9]{2,}(?![A-Za-z0-9_])")
 
 
 def lint(ep):
-    """朗读稿里容易读错的地方（只提醒，不拦）"""
+    """朗读稿里容易读错的地方 + 播客对话质感体检（只提醒，不拦）"""
     out, words, letters = [], pronounce_map(ep), known_letters()
     caps, poly = {}, {}
+    turns = []  # [(speaker, merged_text, ch_title)]
+    cur_spk, cur_txt, cur_ch = None, "", ""
+    gap_count, dash_count, ordinal_count = 0, 0, 0
+
     for ch in ep["chapters"]:
+        ch_title = ch.get("title", "")
         for line in ch["lines"]:
             t = line.get("text", "")
+            spk = line.get("speaker", "")
+            if "gap" in line:
+                gap_count += 1
+            if t.rstrip("”’」』）) ").endswith(("——", "—")):
+                dash_count += 1
+            ordinal_count += len(re.findall(r"第[一二三四五六七八][，、：个点条层步块招类项]|其[一二三四][，、：]|一来[，、]|二来[，、]", t))
+            if spk == cur_spk:
+                cur_txt += t
+            else:
+                if cur_spk is not None:
+                    turns.append((cur_spk, cur_txt, cur_ch))
+                cur_spk, cur_txt, cur_ch = spk, t, ch_title
+
             for m in re.findall(r"(?<![A-Za-z])\d[\d.,%]*", t):
                 out.append(f"阿拉伯数字「{m}」：{t[:20]}")
             for m in re.findall(r"(?<![A-Za-z])[A-Za-z](?![A-Za-z0-9-])", t):
@@ -240,6 +294,34 @@ def lint(ep):
                 w = said[m.start() - 1:m.end()] if m.group(0) in POLY_SECOND and m.start() else said[m.start():m.end() + 1]
                 if re.fullmatch(r"[\u4e00-\u9fff]+", w):
                     poly[w] = poly.get(w, 0) + 1
+    if cur_spk is not None:
+        turns.append((cur_spk, cur_txt, cur_ch))
+
+    # --- 播客对话质感与人味门禁 ---
+    if turns:
+        a_turns = [t for s, t, _ in turns if s == "A"]
+        if a_turns:
+            a_q = sum(1 for t in a_turns if "？" in t or "?" in t)
+            ratio = a_q / len(a_turns)
+            if ratio > 0.38:
+                out.append(f"对话人味提醒：搭档 A 带问号轮次占比 {ratio:.0%}（{a_q}/{len(a_turns)}，建议 <=35%，"
+                           "减少报幕式提问，改用接茬算账、抬杠吐槽或抢接半句）")
+        short_turns = sum(1 for _, t, _ in turns if len(t) <= 22)
+        s_ratio = short_turns / len(turns)
+        if s_ratio < 0.11:
+            out.append(f"对话节奏提醒：短平快反应轮次（<=22字）仅占 {s_ratio:.0%}（{short_turns}/{len(turns)}，"
+                       "建议 >=12%，每章穿插 3~4 轮短句快接）")
+        for s, t, ch_t in turns:
+            if len(t) > 250:
+                out.append(f"独白过长提醒：{s} 在「{ch_t[:12]}」连续独白 {len(t)} 字未换人（建议 <=220 字插入搭档反应）：{t[:22]}…")
+        if ordinal_count > 3:
+            out.append(f"清单腔提醒：全集出现 {ordinal_count} 处序数词（第一/第二/一来/二来，建议 <=3 处，避免有声 PPT 感）")
+        ack_turns = sum(1 for _, t, _ in turns if re.match(r"^(对[，。啊呀]|没错[，。]|确实[，。是]|是这个理|就是这)", t))
+        if ack_turns / len(turns) > 0.20:
+            out.append(f"AI 盖章起手式提醒：{ack_turns}/{len(turns)} 轮（{ack_turns/len(turns):.0%}）以“对/没错/确实”开头（建议 <=18%，直接顺着话头接）")
+        if gap_count == 0 and dash_count == 0:
+            out.append("呼吸节奏提醒：全集未使用 gap 或破折号抢话（建议在抢话处用 —— 配 gap:0.05，在思考/反转前配 gap:0.65~0.8）")
+
     for m, n in caps.items():
         out.append(f"全大写单词「{m}」×{n} 会被逐个字母读：要整词读就在 pronounce.json 的 words 里写读法"
                    f"（如 \"QUIC\": \"quick\"），确实按字母读就加进 letters")
@@ -492,8 +574,24 @@ def main():
     ap.add_argument("--tts", choices=["edge", "dummy", "files"], default=None,
                     help="默认看 podcast.json 的 engine：edge 用 edge-tts，qwen 用 Kaggle 取回的逐句音频")
     ap.add_argument("--only", help="只渲染指定 id")
+    ap.add_argument("--file", help="直接检查或试听指定路径的 episode.json（不登记到 docs/）")
     ap.add_argument("--lint", action="store_true", help="只检查朗读稿，不渲染")
     args = ap.parse_args()
+
+    if args.file:
+        ep = json.loads(Path(args.file).read_text(encoding="utf-8"))
+        if args.lint:
+            warns = lint(ep)
+            for w in warns:
+                print(f"{ep.get('id')}：{w}")
+            print(f"共 {len(warns)} 处提醒")
+            return
+        tts = args.tts or ("files" if CONFIG.get("engine") == "qwen" else "edge")
+        for w in lint(ep):
+            print("  提醒：" + w)
+        mp3, total, chapters = asyncio.run(render_episode(ep, tts))
+        print(f"  试听完成：{mp3}（{total / 60:.1f} 分钟，{len(chapters)} 章）")
+        return
 
     if args.lint:
         n = 0
