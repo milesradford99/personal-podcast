@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Sun, 13 Dec 2026 17:51:49 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 18:00:20 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1052,6 +1052,48 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-13-04-build-company-ch12-13.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Paul Graham 精读｜为什么越认真做五年规划，反而越容易耽误正事</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-14-01-pg-great-work</link>
+<description>精读保罗·格雷厄姆快两万字的长文《如何做出伟大的工作》。从翻出三年前跑偏的五年职业规划聊起，拆解保持在上风处、以项目为单位的拖延、留住前沿的困惑与打破规则，以及为什么懒得演高人的人更容易做成事，也顺带聊聊普通人怎么消化硅谷式的精英雄心。</description>
+<content:encoded><![CDATA[<p>精读保罗·格雷厄姆快两万字的长文《如何做出伟大的工作》。从翻出三年前跑偏的五年职业规划聊起，拆解保持在上风处、以项目为单位的拖延、留住前沿的困惑与打破规则，以及为什么懒得演高人的人更容易做成事，也顺带聊聊普通人怎么消化硅谷式的精英雄心。</p><p>章节</p><ul><li>00:00:00 翻出三年前的五年规划，怎么越认真忙越容易跑偏</li><li>00:04:44 好想法不是憋出来的，是先留住那个让人难受的不对劲</li><li>00:09:10 懒得演高人的人，为什么反而更容易做成事</li><li>00:13:26 撕掉谦虚和恐惧的封条，落回周末的小脚本</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/436d45e5266781238434c980ed559a18">如何做出伟大的工作</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-14-01-pg-great-work</guid>
+<pubDate>Mon, 14 Dec 2026 18:00:20 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-14-01-pg-great-work/2026-12-14-01-pg-great-work.mp3" length="7713613" type="audio/mpeg"/>
+<itunes:duration>00:16:03</itunes:duration>
+<itunes:episode>75</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-14-01-pg-great-work.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从零造大模型（13-14）：同时服务千万人，与七百亿参数的大总装</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-14-02-build-llm-ch13-14</link>
+<description>为什么大模型半夜吐字飞快、白天高峰却一顿一顿，账单里命中缓存还能直接打一折？从连续批处理、预填充与解码干扰，到借鉴操作系统虚拟内存分页的 PagedAttention 与前缀共享，再拆解投机解码如何用残差补采实现数学上严格无损的单用户提速。最后把整套架构装回一台七百亿参数真机，聊透温度与核采样、超过八成二参数住在前馈层引出的混合专家，以及今天还没啃下的真实边界。</description>
+<content:encoded><![CDATA[<p>为什么大模型半夜吐字飞快、白天高峰却一顿一顿，账单里命中缓存还能直接打一折？从连续批处理、预填充与解码干扰，到借鉴操作系统虚拟内存分页的 PagedAttention 与前缀共享，再拆解投机解码如何用残差补采实现数学上严格无损的单用户提速。最后把整套架构装回一台七百亿参数真机，聊透温度与核采样、超过八成二参数住在前馈层引出的混合专家，以及今天还没啃下的真实边界。</p><p>章节</p><ul><li>00:00:00 白天卡顿半夜丝滑，拼车背后的调度坑</li><li>00:03:43 显存碎片吃掉七成容量，和一折缓存的底气</li><li>00:07:24 单人吐字怎么打破四十七毫秒上限</li><li>00:11:59 大总装演练：七百亿参数到底住在哪里</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/430d45e526678173bcbdc397cdddcb72">第 13 章 · 同时服务千万人：连续批处理、分页注意力与投机解码</a></li><li><a href="https://app.notion.com/p/430d45e52667817c8a7ef2feec9aa2f8">第 14 章 · 总装演练：一个 token 从进来到出去的完整旅程</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-14-02-build-llm-ch13-14</guid>
+<pubDate>Mon, 14 Dec 2026 18:00:20 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-14-02-build-llm-ch13-14/2026-12-14-02-build-llm-ch13-14.mp3" length="8470202" type="audio/mpeg"/>
+<itunes:duration>00:17:37</itunes:duration>
+<itunes:episode>76</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-14-02-build-llm-ch13-14.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>从摆摊到上市（14-15）：财税真账怎么算，与第一次被抄作业</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-14-03-build-company-ch14-15</link>
+<description>小店刚办好有限公司营业执照，老板最本能的几条省钱和防身直觉往往都是坑。顺着满杯咖啡年营收冲到一百八十万后遇到的财税难题与被离职店员抢注抄配方风波，把一般纳税人抵扣真账、无票采购双杀、商标申请在先与第三十五类暗坑，以及商业秘密和竞业限制聊透。</description>
+<content:encoded><![CDATA[<p>小店刚办好有限公司营业执照，老板最本能的几条省钱和防身直觉往往都是坑。顺着满杯咖啡年营收冲到一百八十万后遇到的财税难题与被离职店员抢注抄配方风波，把一般纳税人抵扣真账、无票采购双杀、商标申请在先与第三十五类暗坑，以及商业秘密和竞业限制聊透。</p><p>章节</p><ul><li>00:00:00 扫码进老板私人微信，为什么一张专票卡住了小店</li><li>00:04:19 买便宜无票货和搞两套账，为什么越省越亏</li><li>00:08:46 营业执照挂墙上，为什么挡不住斜对面的“满杯鲜咖”</li><li>00:12:45 贴在吧台墙上的配方，靠专利和竞业协议拦得住吗</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/42fd45e52667815198bee984e38730e8">第 14 章　财税规范</a></li><li><a href="https://app.notion.com/p/42fd45e5266781ddb43cd75410a6eabe">第 15 章　第一次被抄：商标、配方与商业秘密</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-14-03-build-company-ch14-15</guid>
+<pubDate>Mon, 14 Dec 2026 18:00:20 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-14-03-build-company-ch14-15/2026-12-14-03-build-company-ch14-15.mp3" length="9055353" type="audio/mpeg"/>
+<itunes:duration>00:18:50</itunes:duration>
+<itunes:episode>77</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-14-03-build-company-ch14-15.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

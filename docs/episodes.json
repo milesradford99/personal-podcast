@@ -4275,5 +4275,135 @@
       }
     ],
     "published_at": "2026-12-13T17:51:49+00:00"
+  },
+  {
+    "id": "2026-12-14-01-pg-great-work",
+    "seq": 75,
+    "title": "Paul Graham 精读｜为什么越认真做五年规划，反而越容易耽误正事",
+    "description": "精读保罗·格雷厄姆快两万字的长文《如何做出伟大的工作》。从翻出三年前跑偏的五年职业规划聊起，拆解保持在上风处、以项目为单位的拖延、留住前沿的困惑与打破规则，以及为什么懒得演高人的人更容易做成事，也顺带聊聊普通人怎么消化硅谷式的精英雄心。",
+    "format": "双人对谈",
+    "sources": [
+      {
+        "title": "如何做出伟大的工作",
+        "url": "https://app.notion.com/p/436d45e5266781238434c980ed559a18",
+        "last_edited": "2026-12-14T07:02:29.910Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-14-01-pg-great-work/2026-12-14-01-pg-great-work.mp3",
+    "bytes": 7713613,
+    "duration": 963.0,
+    "chapters": [
+      {
+        "title": "翻出三年前的五年规划，怎么越认真忙越容易跑偏",
+        "startTime": 0.0,
+        "endTime": 284.65
+      },
+      {
+        "title": "好想法不是憋出来的，是先留住那个让人难受的不对劲",
+        "startTime": 284.65,
+        "endTime": 550.9
+      },
+      {
+        "title": "懒得演高人的人，为什么反而更容易做成事",
+        "startTime": 550.9,
+        "endTime": 806.16
+      },
+      {
+        "title": "撕掉谦虚和恐惧的封条，落回周末的小脚本",
+        "startTime": 806.16,
+        "endTime": 962.97
+      }
+    ],
+    "published_at": "2026-12-14T18:00:20+00:00"
+  },
+  {
+    "id": "2026-12-14-02-build-llm-ch13-14",
+    "seq": 76,
+    "title": "从零造大模型（13-14）：同时服务千万人，与七百亿参数的大总装",
+    "description": "为什么大模型半夜吐字飞快、白天高峰却一顿一顿，账单里命中缓存还能直接打一折？从连续批处理、预填充与解码干扰，到借鉴操作系统虚拟内存分页的 PagedAttention 与前缀共享，再拆解投机解码如何用残差补采实现数学上严格无损的单用户提速。最后把整套架构装回一台七百亿参数真机，聊透温度与核采样、超过八成二参数住在前馈层引出的混合专家，以及今天还没啃下的真实边界。",
+    "format": "双人对谈",
+    "sources": [
+      {
+        "title": "第 13 章 · 同时服务千万人：连续批处理、分页注意力与投机解码",
+        "url": "https://app.notion.com/p/430d45e526678173bcbdc397cdddcb72",
+        "last_edited": "2026-12-08T09:45:43.294Z"
+      },
+      {
+        "title": "第 14 章 · 总装演练：一个 token 从进来到出去的完整旅程",
+        "url": "https://app.notion.com/p/430d45e52667817c8a7ef2feec9aa2f8",
+        "last_edited": "2026-12-08T09:45:43.954Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-14-02-build-llm-ch13-14/2026-12-14-02-build-llm-ch13-14.mp3",
+    "bytes": 8470202,
+    "duration": 1057.4,
+    "chapters": [
+      {
+        "title": "白天卡顿半夜丝滑，拼车背后的调度坑",
+        "startTime": 0.0,
+        "endTime": 223.07
+      },
+      {
+        "title": "显存碎片吃掉七成容量，和一折缓存的底气",
+        "startTime": 223.07,
+        "endTime": 444.52
+      },
+      {
+        "title": "单人吐字怎么打破四十七毫秒上限",
+        "startTime": 444.52,
+        "endTime": 719.04
+      },
+      {
+        "title": "大总装演练：七百亿参数到底住在哪里",
+        "startTime": 719.04,
+        "endTime": 1057.44
+      }
+    ],
+    "published_at": "2026-12-14T18:00:20+00:00"
+  },
+  {
+    "id": "2026-12-14-03-build-company-ch14-15",
+    "seq": 77,
+    "title": "从摆摊到上市（14-15）：财税真账怎么算，与第一次被抄作业",
+    "description": "小店刚办好有限公司营业执照，老板最本能的几条省钱和防身直觉往往都是坑。顺着满杯咖啡年营收冲到一百八十万后遇到的财税难题与被离职店员抢注抄配方风波，把一般纳税人抵扣真账、无票采购双杀、商标申请在先与第三十五类暗坑，以及商业秘密和竞业限制聊透。",
+    "format": "双人对谈",
+    "sources": [
+      {
+        "title": "第 14 章　财税规范",
+        "url": "https://app.notion.com/p/42fd45e52667815198bee984e38730e8",
+        "last_edited": "2026-12-11T09:16:58.450Z"
+      },
+      {
+        "title": "第 15 章　第一次被抄：商标、配方与商业秘密",
+        "url": "https://app.notion.com/p/42fd45e5266781ddb43cd75410a6eabe",
+        "last_edited": "2026-12-11T09:16:59.338Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-14-03-build-company-ch14-15/2026-12-14-03-build-company-ch14-15.mp3",
+    "bytes": 9055353,
+    "duration": 1130.5,
+    "chapters": [
+      {
+        "title": "扫码进老板私人微信，为什么一张专票卡住了小店",
+        "startTime": 0.0,
+        "endTime": 259.31
+      },
+      {
+        "title": "买便宜无票货和搞两套账，为什么越省越亏",
+        "startTime": 259.31,
+        "endTime": 526.49
+      },
+      {
+        "title": "营业执照挂墙上，为什么挡不住斜对面的“满杯鲜咖”",
+        "startTime": 526.49,
+        "endTime": 765.44
+      },
+      {
+        "title": "贴在吧台墙上的配方，靠专利和竞业协议拦得住吗",
+        "startTime": 765.44,
+        "endTime": 1130.5
+      }
+    ],
+    "published_at": "2026-12-14T18:00:20+00:00"
   }
 ]
