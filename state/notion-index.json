@@ -1717,15 +1717,27 @@
       "title": "第 13 章 · 同时服务千万人：连续批处理、分页注意力与投机解码",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e526678173bcbdc397cdddcb72",
-      "last_edited": "2026-12-08T09:45:00Z",
-      "episodes": []
+      "last_edited": "2026-12-08T09:45:43.294Z",
+      "episodes": [
+        {
+          "id": "2026-12-14-02-build-llm-ch13-14",
+          "format": "双人对谈",
+          "made_from_edit": "2026-12-08T09:45:43.294Z"
+        }
+      ]
     },
     "430d45e52667817c8a7ef2feec9aa2f8": {
       "title": "第 14 章 · 总装演练：一个 token 从进来到出去的完整旅程",
       "category": "从零造出大语言模型：一份建造者演进教程",
       "url": "https://app.notion.com/p/430d45e52667817c8a7ef2feec9aa2f8",
-      "last_edited": "2026-12-08T09:45:00Z",
-      "episodes": []
+      "last_edited": "2026-12-08T09:45:43.954Z",
+      "episodes": [
+        {
+          "id": "2026-12-14-02-build-llm-ch13-14",
+          "format": "双人对谈",
+          "made_from_edit": "2026-12-08T09:45:43.954Z"
+        }
+      ]
     },
     "42fd45e5266781448c59dc4d73c97aff": {
       "title": "第 10 章　劳动关系",
@@ -1783,15 +1795,27 @@
       "title": "第 14 章　财税规范",
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e52667815198bee984e38730e8",
-      "last_edited": "2026-12-08T11:52:00Z",
-      "episodes": []
+      "last_edited": "2026-12-11T09:16:58.450Z",
+      "episodes": [
+        {
+          "id": "2026-12-14-03-build-company-ch14-15",
+          "format": "双人对谈",
+          "made_from_edit": "2026-12-11T09:16:58.450Z"
+        }
+      ]
     },
     "42fd45e5266781ddb43cd75410a6eabe": {
       "title": "第 15 章　第一次被抄：商标、配方与商业秘密",
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e5266781ddb43cd75410a6eabe",
-      "last_edited": "2026-12-08T11:52:00Z",
-      "episodes": []
+      "last_edited": "2026-12-11T09:16:59.338Z",
+      "episodes": [
+        {
+          "id": "2026-12-14-03-build-company-ch14-15",
+          "format": "双人对谈",
+          "made_from_edit": "2026-12-11T09:16:59.338Z"
+        }
+      ]
     },
     "42fd45e526678107a158dc18e979bdef": {
       "title": "第 16 章　线性的天花板",
@@ -2154,7 +2178,7 @@
       "title": "第 67 章　失败的路线（保留的弯路）",
       "category": "从摆摊到上市：重建一家公司",
       "url": "https://app.notion.com/p/42fd45e5266781a5b656f88785664747",
-      "last_edited": "2026-12-11T09:24:00Z",
+      "last_edited": "2026-12-11T09:27:00.000Z",
       "episodes": []
     },
     "42fd45e526678174aae3dde2cf4b4d59": {
@@ -2607,6 +2631,1286 @@
           "made_from_edit": "2026-12-13T10:06:00Z"
         }
       ]
+    },
+    "435d45e5266781cfa240e62b7006d4a6": {
+      "title": "凯特在硅谷看到了什么",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781cfa240e62b7006d4a6",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781999248de64aa4c22ea": {
+      "title": "去哪里看硅谷",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781999248de64aa4c22ea",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781748d3cf6c9892382c7": {
+      "title": "创业究竟是什么样子",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781748d3cf6c9892382c7",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781808209e7611926b006": {
+      "title": "有机生长的创业点子",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781808209e7611926b006",
+      "last_edited": "2026-12-13T17:17:00.000Z",
+      "episodes": []
+    },
+    "435d45e5266781d5b14df14734f16e84": {
+      "title": "不屈不挠，千方百计",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781d5b14df14734f16e84",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678140bec4d3088d94e6f6": {
+      "title": "能买来一个硅谷吗？也许能。",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678140bec4d3088d94e6f6",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678168991de1576854bbcc": {
+      "title": "风投会成为这次衰退的牺牲品吗？",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678168991de1576854bbcc",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678119b919d83d4e902401": {
+      "title": "为什么要在经济不景时创业",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678119b919d83d4e902401",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781f09ec7cac99919fb0d": {
+      "title": "五位创始人",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781f09ec7cac99919fb0d",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781278e9dd763a5b20350": {
+      "title": "做个好人",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781278e9dd763a5b20350",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678180b4b1cfdcec776b74": {
+      "title": "人生来不是为了有个老板",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678180b4b1cfdcec776b74",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678121924ed6f74236a5dc": {
+      "title": "我从用户那里学到了什么",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678121924ed6f74236a5dc",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781e29153ec2a106b27b4": {
+      "title": "Airbnb 的创始人们",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781e29153ec2a106b27b4",
+      "last_edited": "2026-12-13T20:56:00.000Z",
+      "episodes": []
+    },
+    "435d45e5266781f2a62add7861b89af2": {
+      "title": "如今人们怎样致富",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781f2a62add7861b89af2",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678159bd5eef76eb3b096d": {
+      "title": "默认能活，还是默认会死？",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678159bd5eef76eb3b096d",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678122a8b1c1ef1686d062": {
+      "title": "让另外 95% 的优秀程序员进来",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678122a8b1c1ef1686d062",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781faa95dd2cd225c4330": {
+      "title": "致命钳形困境",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781faa95dd2cd225c4330",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678149a1dcd596dac32572": {
+      "title": "投资人的群体动力学",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678149a1dcd596dac32572",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781729022e82a19196f75": {
+      "title": "创业投资的趋势",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781729022e82a19196f75",
+      "last_edited": "2026-12-13T21:41:00.000Z",
+      "episodes": []
+    },
+    "435d45e526678179bbf8c6b9d302a1db": {
+      "title": "杰西卡·利文斯顿",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678179bbf8c6b9d302a1db",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678100986ecf8b6198a2ee": {
+      "title": "如何让匹兹堡成为创业中心",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678100986ecf8b6198a2ee",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667811dbdb0ddd130cc6d2a": {
+      "title": "言与机智者",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e52667811dbdb0ddd130cc6d2a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667814b83d3c79b2f2d1043": {
+      "title": "专利承诺",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e52667814b83d3c79b2f2d1043",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781bdbc39e0fc3094705e": {
+      "title": "主题：Airbnb",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781bdbc39e0fc3094705e",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678120b553e9e392ef7ae8": {
+      "title": "创始人控制权",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678120b553e9e392ef7ae8",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781e49bdafa8577f00276": {
+      "title": "快照：1998 年 6 月的 Viaweb",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781e49bdafa8577f00276",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678174a180fd1cbeba7e8a": {
+      "title": "创业中心为什么管用",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678174a180fd1cbeba7e8a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667816b97e6f0c8faacdd08": {
+      "title": "Y Combinator 是怎么开始的",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e52667816b97e6f0c8faacdd08",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781d29dafda3521e06e5b": {
+      "title": "养殖黑天鹅",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781d29dafda3521e06e5b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667815794b8df3e6564b82b": {
+      "title": "苦差盲区",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e52667815794b8df3e6564b82b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781f6bca4d0e2c7add3be": {
+      "title": "决心的解剖",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781f6bca4d0e2c7add3be",
+      "last_edited": "2026-12-13T22:44:00.000Z",
+      "episodes": []
+    },
+    "435d45e5266781dc8ea2ff108731c8b7": {
+      "title": "高分辨率融资",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781dc8ea2ff108731c8b7",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781afaef3d3d7c227e560": {
+      "title": "新的融资格局",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781afaef3d3d7c227e560",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781d59c71ca8011f543e2": {
+      "title": "创业融资的未来",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781d59c71ca8011f543e2",
+      "last_edited": "2026-12-13T23:11:00.000Z",
+      "episodes": []
+    },
+    "435d45e526678187b2e2ffd94340263d": {
+      "title": "一种新的风险投资动物",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678187b2e2ffd94340263d",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678127a67ef89acfc7948e": {
+      "title": "为什么要搬到创业中心",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678127a67ef89acfc7948e",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781799c44e3edb1603cff": {
+      "title": "为什么没有更多的谷歌",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e5266781799c44e3edb1603cff",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678106a518ecdf64d116d2": {
+      "title": "雅虎怎么了",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/435d45e526678106a518ecdf64d116d2",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678158a421e6612fe15eec": {
+      "title": "为什么不要不创业",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678158a421e6612fe15eec",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781d988b9e869d40d7932": {
+      "title": "硬件的复兴",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781d988b9e869d40d7932",
+      "last_edited": "2026-12-14T01:59:00.000Z",
+      "episodes": []
+    },
+    "436d45e526678103b249d1ea4084bc3b": {
+      "title": "亿万富翁靠的是创造",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678103b249d1ea4084bc3b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678159bda4daaae550a14a": {
+      "title": "创业公司 = 增长",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678159bda4daaae550a14a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781cbb536fc77983b2162": {
+      "title": "我们在创始人身上寻找什么",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781cbb536fc77983b2162",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667819aaad6f07040301e7e": {
+      "title": "怎样才能不死",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e52667819aaad6f07040301e7e",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a28886cae2ba5d31d7": {
+      "title": "令人生畏的雄心勃勃的创业点子",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781a28886cae2ba5d31d7",
+      "last_edited": "2026-12-14T02:26:00.000Z",
+      "episodes": []
+    },
+    "436d45e526678141aa03e93d48a9b864": {
+      "title": "大学生创业指南",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678141aa03e93d48a9b864",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a0b5f0c67cb2422447": {
+      "title": "为什么做 YC",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781a0b5f0c67cb2422447",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678131a15dc09624ce4c8d": {
+      "title": "向创始人学习",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678131a15dc09624ce4c8d",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667817198e9d5b1ac537ac7": {
+      "title": "如何融资",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e52667817198e9d5b1ac537ac7",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678120b9b8f7d7ebcc6f3b": {
+      "title": "去做不可规模化的事",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678120b9b8f7d7ebcc6f3b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781cab993e46f2acf4808": {
+      "title": "如何说服投资人",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781cab993e46f2acf4808",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667818eb978e482492fff74": {
+      "title": "风险共担的公司管理公司",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e52667818eb978e482492fff74",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678110929bfed0d2867024": {
+      "title": "融资求生指南",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678110929bfed0d2867024",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781f5819efa6949235f07": {
+      "title": "Web 创业的未来",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781f5819efa6949235f07",
+      "last_edited": "2026-12-14T03:30:00.000Z",
+      "episodes": []
+    },
+    "436d45e526678196a606c195b91918d3": {
+      "title": "股权方程式",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678196a606c195b91918d3",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781978b73dbf71fa644c6": {
+      "title": "如何向投资人做陈述",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781978b73dbf71fa644c6",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a79fa4e124008e063a": {
+      "title": "如何做天使投资人",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781a79fa4e124008e063a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781299c8ce8908ea276f2": {
+      "title": "葬送创业公司的 18 个错误",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781299c8ce8908ea276f2",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678128bacfe274b7a9862e": {
+      "title": "创业公司为何在美国凝结",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678128bacfe274b7a9862e",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667810fa2d6f1bd119a7e0c": {
+      "title": "如何成为硅谷",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e52667810fa2d6f1bd119a7e0c",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678125bfbafd9477f8b5d2": {
+      "title": "创业公司最难学会的几课",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678125bfbafd9477f8b5d2",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781d39ee6e2f63c1a9c18": {
+      "title": "黑客的投资人指南",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781d39ee6e2f63c1a9c18",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781b0be73ee16c96803be": {
+      "title": "创业之前",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781b0be73ee16c96803be",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a7ab51e8ea9da6f69e": {
+      "title": "如何获得创业点子",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781a7ab51e8ea9da6f69e",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667813799d9c709682287ff": {
+      "title": "如何为创业公司融资",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e52667813799d9c709682287ff",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667812ab016dc6a6dd4c6fc": {
+      "title": "风险投资的困境",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e52667812ab016dc6a6dd4c6fc",
+      "last_edited": "2026-12-14T07:41:00.000Z",
+      "episodes": []
+    },
+    "436d45e526678144ae09fd1529bdd7ba": {
+      "title": "关于创业点子",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678144ae09fd1529bdd7ba",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781369ed0e89238368f47": {
+      "title": "我这个夏天做了什么",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781369ed0e89238368f47",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a098b3f7239bf2f44c": {
+      "title": "招聘已经过时",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781a098b3f7239bf2f44c",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781f7ae60e96b84019667": {
+      "title": "为什么聪明人会有糟糕的点子",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781f7ae60e96b84019667",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a79d61f9fd9f9c7bdd": {
+      "title": "风投为何讨厌：一个统一理论",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781a79d61f9fd9f9c7bdd",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667818fb167f112518cb37a": {
+      "title": "如何创办一家创业公司",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e52667818fb167f112518cb37a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781c9acd0e6995f49a051": {
+      "title": "如何创造财富",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781c9acd0e6995f49a051",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678184b750cc0b1356a8c7": {
+      "title": "如何创办 Google",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678184b750cc0b1356a8c7",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781caa692d1e7513e8ef1": {
+      "title": "创始人模式",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781caa692d1e7513e8ef1",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667816ba2b1d1c953825582": {
+      "title": "Reddit 二人组",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e52667816ba2b1d1c953825582",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781e5a13bcedcbb56d773": {
+      "title": "如何赚到十亿美元",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781e5a13bcedcbb56d773",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781fea087c997bd47e2fb": {
+      "title": "大学应当如何培养创始人",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e5266781fea087c997bd47e2fb",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678117be03fc75139aae02": {
+      "title": "让创业公司更有力量",
+      "category": "Paul Graham 文集（中译） / 创业与投资",
+      "url": "https://app.notion.com/p/436d45e526678117be03fc75139aae02",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781aca4dbd7fd3de830da": {
+      "title": "“黑客”这个词",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/435d45e5266781aca4dbd7fd3de830da",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678156bf05ca89c0c1695e": {
+      "title": "关于语言设计的五个问题",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/435d45e526678156bf05ca89c0c1695e",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781b0ba71da9cf0b048d9": {
+      "title": "怪异的语言",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/435d45e5266781b0ba71da9cf0b048d9",
+      "last_edited": "2026-12-13T20:29:00.000Z",
+      "episodes": []
+    },
+    "435d45e5266781ad91e5cee8f00982cd": {
+      "title": "电视为什么输了",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/435d45e5266781ad91e5cee8f00982cd",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667810290a7c7d7242716c5": {
+      "title": "我从 Hacker News 学到了什么",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/435d45e52667810290a7c7d7242716c5",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667817988d5e47270f7849b": {
+      "title": "微软已死",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/435d45e52667817988d5e47270f7849b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667817196bcf719f18e196a": {
+      "title": "把程序装进脑子里",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e52667817196bcf719f18e196a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678190a3f9c71dca36180a": {
+      "title": "Web 2.0",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e526678190a3f9c71dca36180a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678101a9eec525ca03f472": {
+      "title": "软件专利邪恶吗？",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e526678101a9eec525ca03f472",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781e993cbc1afaa2d08cb": {
+      "title": "商业能从开源学到什么",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781e993cbc1afaa2d08cb",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781048c3dc4e3bdb44c57": {
+      "title": "泡沫做对了什么",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781048c3dc4e3bdb44c57",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678188a7b4fe63b95b3dc9": {
+      "title": "伟大的黑客",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e526678188a7b4fe63b95b3dc9",
+      "last_edited": "2026-12-14T08:54:00.000Z",
+      "episodes": []
+    },
+    "436d45e526678183980cd46b25570814": {
+      "title": "会反击的过滤器",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e526678183980cd46b25570814",
+      "last_edited": "2026-12-14T08:59:00.000Z",
+      "episodes": []
+    },
+    "436d45e52667816fa654c3067c06feb3": {
+      "title": "设计与研究",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e52667816fa654c3067c06feb3",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678187972ff9419ca48459": {
+      "title": "黑客与画家",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e526678187972ff9419ca48459",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781d3b313f807f802b30b": {
+      "title": "简洁即力量",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781d3b313f807f802b30b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781fe9712c5cc25bfc202": {
+      "title": "为什么 Arc 不怎么面向对象",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781fe9712c5cc25bfc202",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678120983dd1eb3cae3699": {
+      "title": "Lisp 与众不同之处",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e526678120983dd1eb3cae3699",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667815ebe43cb9c2c611738": {
+      "title": "用 Lisp 写 Web 应用",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e52667815ebe43cb9c2c611738",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667811d80ddf1263fbedb1d": {
+      "title": "百年语言",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e52667811d80ddf1263fbedb1d",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a489a8d0580d7dc5ec": {
+      "title": "更好的贝叶斯过滤",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781a489a8d0580d7dc5ec",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a88ecff701158fbaaf": {
+      "title": "应对垃圾邮件的一个计划",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781a88ecff701158fbaaf",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667812c98dfdb374e7662cb": {
+      "title": "自底向上编程",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e52667812c98dfdb374e7662cb",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781ce8c7fc962305d6c76": {
+      "title": "《ANSI Common Lisp》第一章：导论",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781ce8c7fc962305d6c76",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781859c76dfa79bb6aa4a": {
+      "title": "《ANSI Common Lisp》第二章：欢迎来到 Lisp",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781859c76dfa79bb6aa4a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781829da8f4a41f7b4eb6": {
+      "title": "胜过平均水平",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781829da8f4a41f7b4eb6",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667813f8b2ddcbd355c860c": {
+      "title": "Lisp 之根",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e52667813f8b2ddcbd355c860c",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781e78a11c2d5dd880421": {
+      "title": "流行之道",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781e78a11c2d5dd880421",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781d1b920f4883849a64f": {
+      "title": "书呆子的复仇",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781d1b920f4883849a64f",
+      "last_edited": "2026-12-14T13:01:00.000Z",
+      "episodes": []
+    },
+    "436d45e5266781368064e20251007276": {
+      "title": "另一条前方之路",
+      "category": "Paul Graham 文集（中译） / 编程与技术",
+      "url": "https://app.notion.com/p/436d45e5266781368064e20251007276",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667819ab44af3d0aa11a0f8": {
+      "title": "外星真理",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e52667819ab44af3d0aa11a0f8",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678167bc2bd5c26fa8002d": {
+      "title": "你（想要）* 想要的东西",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e526678167bc2bd5c26fa8002d",
+      "last_edited": "2026-12-13T18:14:00.000Z",
+      "episodes": []
+    },
+    "435d45e526678170b0f8db24c5643a86": {
+      "title": "世上有没有好品味这回事？",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e526678170b0f8db24c5643a86",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781a2aff7ec7f182308bb": {
+      "title": "为什么非读不可",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e5266781a2aff7ec7f182308bb",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781f68ca1e644cb35af3e": {
+      "title": "把想法写成文字",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e5266781f68ca1e644cb35af3e",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678165bae3e5edbdb744fc": {
+      "title": "疯狂的新想法",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e526678165bae3e5edbdb744fc",
+      "last_edited": "2026-12-13T20:29:00.000Z",
+      "episodes": []
+    },
+    "435d45e5266781449da6f52bb578be52": {
+      "title": "聪明之外",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e5266781449da6f52bb578be52",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667811ba798d096ace82b82": {
+      "title": "如何获得新想法",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e52667811ba798d096ace82b82",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781e2a760c407a9f88613": {
+      "title": "早期作品",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e5266781e2a760c407a9f88613",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667810f9ba1e0887475d85b": {
+      "title": "如何独立思考",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e52667810f9ba1e0887475d85b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781538032d366cdad0fa4": {
+      "title": "发现的风险",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e5266781538032d366cdad0fa4",
+      "last_edited": "2026-12-13T21:20:00.000Z",
+      "episodes": []
+    },
+    "435d45e526678185882bc8532ea6468e": {
+      "title": "天才的公交车票理论",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e526678185882bc8532ea6468e",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678135bca2e6a98a80bbb5": {
+      "title": "如何在变化的世界里当专家",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e526678135bca2e6a98a80bbb5",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781e78b28ccb63adcb84b": {
+      "title": "如何写出有用的文章",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e5266781e78b28ccb63adcb84b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667818baa1fea2716c91a2a": {
+      "title": "创造新事物的六条原则",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e52667818baa1fea2716c91a2a",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678185a49fcded6d72b13f": {
+      "title": "如何表达不同意见",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e526678185a49fcded6d72b13f",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781b99690ccb04a2e53cb": {
+      "title": "看见随机",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/435d45e5266781b99690ccb04a2e53cb",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667814cbfb7cc9ef2af8796": {
+      "title": "模仿你喜欢的东西",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e52667814cbfb7cc9ef2af8796",
+      "last_edited": "2026-12-14T01:27:00.000Z",
+      "episodes": []
+    },
+    "436d45e5266781c987fefa08aad35597": {
+      "title": "好的拖延与坏的拖延",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781c987fefa08aad35597",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667817eb76cfc947cb85268": {
+      "title": "边缘的力量",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e52667817eb76cfc947cb85268",
+      "last_edited": "2026-12-14T01:34:00.000Z",
+      "episodes": []
+    },
+    "436d45e5266781a1865ddbf9801ad9f0": {
+      "title": "做个有智慧的人值得吗？",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781a1865ddbf9801ad9f0",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678132bfddfcec4b4ba736": {
+      "title": "怎样做哲学",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e526678132bfddfcec4b4ba736",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781d6a6d6cbc443e30cf9": {
+      "title": "写作与演讲",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781d6a6d6cbc443e30cf9",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a18865e8468c27f458": {
+      "title": "艺术何以为好",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781a18865e8468c27f458",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781868f82fad551ef9599": {
+      "title": "超线性回报",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781868f82fad551ef9599",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781238434c980ed559a18": {
+      "title": "如何做出伟大的工作",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781238434c980ed559a18",
+      "last_edited": "2026-12-14T07:02:29.910Z",
+      "episodes": [
+        {
+          "id": "2026-12-14-01-pg-great-work",
+          "format": "双人对谈",
+          "made_from_edit": "2026-12-14T07:02:29.910Z"
+        }
+      ]
+    },
+    "436d45e52667817f9834e1534da135bf": {
+      "title": "随笔的时代",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e52667817f9834e1534da135bf",
+      "last_edited": "2026-12-14T08:49:00.000Z",
+      "episodes": []
+    },
+    "436d45e5266781e0ad85d12e816113f7": {
+      "title": "创造者的品味",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781e0ad85d12e816113f7",
+      "last_edited": "2026-12-14T11:42:00.000Z",
+      "episodes": []
+    },
+    "436d45e5266781cba3f8f0bb21c77131": {
+      "title": "不能说的话",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781cba3f8f0bb21c77131",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667818da87fcfa207c71c1c": {
+      "title": "1.0 版",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e52667818da87fcfa207c71c1c",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a59ddbeafc8e59a9c1": {
+      "title": "会写的人与不会写的人",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781a59ddbeafc8e59a9c1",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781718ca7e82326b230f4": {
+      "title": "文章领域的形状",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781718ca7e82326b230f4",
+      "last_edited": "2026-12-14T13:29:00.000Z",
+      "episodes": []
+    },
+    "436d45e5266781b58825cf6de5c73a8b": {
+      "title": "何时该做你热爱的事",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781b58825cf6de5c73a8b",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781d09912f95d3eb93d84": {
+      "title": "该做什么",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781d09912f95d3eb93d84",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781ba9aa5ed8d12775ad7": {
+      "title": "好的文字",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e5266781ba9aa5ed8d12775ad7",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667819eb5e5d2fea80ca03d": {
+      "title": "最好的文章",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e52667819eb5e5d2fea80ca03d",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667816e9218cbb44a1f7d27": {
+      "title": "对的那种固执",
+      "category": "Paul Graham 文集（中译） / 写作与思考",
+      "url": "https://app.notion.com/p/436d45e52667816e9218cbb44a1f7d27",
+      "last_edited": "2026-12-14T14:20:00.000Z",
+      "episodes": []
+    },
+    "435d45e5266781938fb6c1e241fce027": {
+      "title": "后文凭时代",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781938fb6c1e241fce027",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667811692b4d73b6d0d70b2": {
+      "title": "我的几位英雄",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e52667811692b4d73b6d0d70b2",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781aeb3e7ce93195d3dcc": {
+      "title": "城市与抱负",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781aeb3e7ce93195d3dcc",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781818ffbd65160f741cd": {
+      "title": "东西",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781818ffbd65160f741cd",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667818fbd2cc7589e7894e2": {
+      "title": "工会的另一种解释",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e52667818fbd2cc7589e7894e2",
+      "last_edited": "2026-12-13T18:08:00.000Z",
+      "episodes": []
+    },
+    "435d45e5266781de9a4dc40fcf318d85": {
+      "title": "异端",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781de9a4dc40fcf318d85",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e52667815e85f6c11aa2f40de8": {
+      "title": "凶猛的书呆子",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e52667815e85f6c11aa2f40de8",
+      "last_edited": "2026-12-13T20:39:00.000Z",
+      "episodes": []
+    },
+    "435d45e5266781ae8bdaed9669a4a6c2": {
+      "title": "来自前线的消息",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781ae8bdaed9669a4a6c2",
+      "last_edited": "2026-12-13T20:45:00.000Z",
+      "episodes": []
+    },
+    "435d45e52667810c813afda33f3b7c23": {
+      "title": "如何努力工作",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e52667810c813afda33f3b7c23",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781c6a302dabcc9b97a46": {
+      "title": "属于自己的项目",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781c6a302dabcc9b97a46",
+      "last_edited": "2026-12-13T21:01:00.000Z",
+      "episodes": []
+    },
+    "435d45e5266781e78a2ad2ba7cb23da5": {
+      "title": "正统特权",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781e78a2ad2ba7cb23da5",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781b6be5aeec3912cf545": {
+      "title": "一种检测偏见的方法",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781b6be5aeec3912cf545",
+      "last_edited": "2026-12-13T21:20:00.000Z",
+      "episodes": []
+    },
+    "435d45e5266781808935c89ea07e0e30": {
+      "title": "从众心理的四个象限",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781808935c89ea07e0e30",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781ee95a0d21cf9124747": {
+      "title": "有了孩子之后",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781ee95a0d21cf9124747",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e526678138aeacce0b8b05be7c": {
+      "title": "该忘掉的一课",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e526678138aeacce0b8b05be7c",
+      "last_edited": "2026-12-13T22:12:00.000Z",
+      "episodes": []
+    },
+    "435d45e5266781948ed7d643cc04a4cc": {
+      "title": "成瘾性的加速",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781948ed7d643cc04a4cc",
+      "last_edited": null,
+      "episodes": []
+    },
+    "435d45e5266781dfbc7ecfc6a6c56f9f": {
+      "title": "如何损失时间和金钱",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/435d45e5266781dfbc7ecfc6a6c56f9f",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667819a9b28d797c3d401c2": {
+      "title": "界定财产",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e52667819a9b28d797c3d401c2",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667815ba1f0cab3cd2ff24f": {
+      "title": "如何做你热爱的事",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e52667815ba1f0cab3cd2ff24f",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678120b1e8d6f4a57484ad": {
+      "title": "再碎片化",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e526678120b1e8d6f4a57484ad",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678192bab5f6bbd4832ea5": {
+      "title": "为财富税建个模型",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e526678192bab5f6bbd4832ea5",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667811186becab139753db7": {
+      "title": "我们对孩子说的谎",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e52667811186becab139753db7",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781cf94c4f1749f47b531": {
+      "title": "我做过的事",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e5266781cf94c4f1749f47b531",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781afb354f14b53d800da": {
+      "title": "经济不平等",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e5266781afb354f14b53d800da",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781ddb5fcf93e11434846": {
+      "title": "不平等与风险",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e5266781ddb5fcf93e11434846",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781808cd6f36f39cb632d": {
+      "title": "阶梯之后",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e5266781808cd6f36f39cb632d",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a8921de5a407b8d14e": {
+      "title": "潜艇",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e5266781a8921de5a407b8d14e",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781099f43cb0d9a6da464": {
+      "title": "笨蛋，是魅力",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e5266781099f43cb0d9a6da464",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678138b694c38a81bd7263": {
+      "title": "美国制造",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e526678138b694c38a81bd7263",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781a29c8aca3cb69d5fbc": {
+      "title": "本科生活",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e5266781a29c8aca3cb69d5fbc",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e52667811b9dbff9fcff1c6c51": {
+      "title": "将来你会希望早已知道的事",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e52667811b9dbff9fcff1c6c51",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781498090dec725219dca": {
+      "title": "书呆子为什么不受欢迎",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e5266781498090dec725219dca",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781829a24cd02f0511eb2": {
+      "title": "注意差距",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e5266781829a24cd02f0511eb2",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678141a740d392ab55d30d": {
+      "title": "如何在财富税与所得税之间换算",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e526678141a740d392ab55d30d",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e5266781daa2bdc403b4f8f748": {
+      "title": "品牌时代",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e5266781daa2bdc403b4f8f748",
+      "last_edited": null,
+      "episodes": []
+    },
+    "436d45e526678141b696c818fae0b476": {
+      "title": "觉醒主义的起源",
+      "category": "Paul Graham 文集（中译） / 人生与社会",
+      "url": "https://app.notion.com/p/436d45e526678141b696c818fae0b476",
+      "last_edited": "2026-12-14T16:25:00.000Z",
+      "episodes": []
     }
   },
   "rotation": {

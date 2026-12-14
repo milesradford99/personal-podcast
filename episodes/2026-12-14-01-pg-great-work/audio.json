@@ -1,0 +1,31 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-14-01-pg-great-work/2026-12-14-01-pg-great-work.mp3",
+  "bytes": 7713613,
+  "duration": 963.0,
+  "chapters": [
+    {
+      "title": "翻出三年前的五年规划，怎么越认真忙越容易跑偏",
+      "startTime": 0.0,
+      "endTime": 284.65
+    },
+    {
+      "title": "好想法不是憋出来的，是先留住那个让人难受的不对劲",
+      "startTime": 284.65,
+      "endTime": 550.9
+    },
+    {
+      "title": "懒得演高人的人，为什么反而更容易做成事",
+      "startTime": 550.9,
+      "endTime": 806.16
+    },
+    {
+      "title": "撕掉谦虚和恐惧的封条，落回周末的小脚本",
+      "startTime": 806.16,
+      "endTime": 962.97
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "c4028442089a7102161183ae26a965bab9c0974b5621f799ae998858699cdd03",
+  "rendered_at": "2026-12-14T17:58:35+00:00"
+}

@@ -1,0 +1,31 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-14-02-build-llm-ch13-14/2026-12-14-02-build-llm-ch13-14.mp3",
+  "bytes": 8470202,
+  "duration": 1057.4,
+  "chapters": [
+    {
+      "title": "白天卡顿半夜丝滑，拼车背后的调度坑",
+      "startTime": 0.0,
+      "endTime": 223.07
+    },
+    {
+      "title": "显存碎片吃掉七成容量，和一折缓存的底气",
+      "startTime": 223.07,
+      "endTime": 444.52
+    },
+    {
+      "title": "单人吐字怎么打破四十七毫秒上限",
+      "startTime": 444.52,
+      "endTime": 719.04
+    },
+    {
+      "title": "大总装演练：七百亿参数到底住在哪里",
+      "startTime": 719.04,
+      "endTime": 1057.44
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "443b285c5c4d9b4f2f0b3a3dd238669212fecfcb66e6584c24f70a1e32816615",
+  "rendered_at": "2026-12-14T17:59:09+00:00"
+}
