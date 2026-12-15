@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-15-01-ai-securities-am/2026-12-15-01-ai-securities-am.mp3",
+  "bytes": 40540921,
+  "duration": 5062.3,
+  "chapters": [
+    {
+      "title": "开场：上千个智能体之后，为什么签字的人反而更累了",
+      "startTime": 0.0,
+      "endTime": 655.09
+    },
+    {
+      "title": "卖方研究的交付革命：当研报的读者从人变成 AI",
+      "startTime": 655.09,
+      "endTime": 1388.91
+    },
+    {
+      "title": "签字的终极闸门：AI 进了投资论证，为何卡在组合决策门外",
+      "startTime": 1388.91,
+      "endTime": 2217.82
+    },
+    {
+      "title": "核验不对称与学徒制崩塌：初级不招了，五年后谁来审 AI",
+      "startTime": 2217.82,
+      "endTime": 2904.99
+    },
+    {
+      "title": "真高手的破局架构：把 AI 变成带锁的流水线与反方辩手",
+      "startTime": 2904.99,
+      "endTime": 3718.23
+    },
+    {
+      "title": "谁在卖铲子，以及散户端完全不同的景象",
+      "startTime": 3718.23,
+      "endTime": 4417.79
+    },
+    {
+      "title": "成年人的落地账本：第一刀该砍在哪，以及怎么识破表演",
+      "startTime": 4417.79,
+      "endTime": 5062.26
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "0e02451748f07517e7bd9f3b14e6bd166f1a6a192d8d0ebea2c6d1a5a13dc652",
+  "rendered_at": "2026-12-15T18:29:33+00:00"
+}
