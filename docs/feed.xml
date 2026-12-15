@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Mon, 14 Dec 2026 18:00:20 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 18:30:18 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1094,6 +1094,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-14-03-build-company-ch14-15.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>AI 行业落地｜证券与资管：上千个智能体之后，为什么签字的人反而更累了</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-15-01-ai-securities-am</link>
+<description>头部券商报出上千个智能体与每天百亿 Token，一线投行与资管却陷入每份核查超半小时的核验焦虑。结合中、美、欧监管铁律、公募降佣与欧盟 MiFID II 历史对照、华尔街与本土一线高手架构，拆透证券与资管行业 AI 落地的真实账本。</description>
+<content:encoded><![CDATA[<p>头部券商报出上千个智能体与每天百亿 Token，一线投行与资管却陷入每份核查超半小时的核验焦虑。结合中、美、欧监管铁律、公募降佣与欧盟 MiFID II 历史对照、华尔街与本土一线高手架构，拆透证券与资管行业 AI 落地的真实账本。</p><p>章节</p><ul><li>00:00:00 开场：上千个智能体之后，为什么签字的人反而更累了</li><li>00:10:55 卖方研究的交付革命：当研报的读者从人变成 AI</li><li>00:23:08 签字的终极闸门：AI 进了投资论证，为何卡在组合决策门外</li><li>00:36:57 核验不对称与学徒制崩塌：初级不招了，五年后谁来审 AI</li><li>00:48:24 真高手的破局架构：把 AI 变成带锁的流水线与反方辩手</li><li>01:01:58 谁在卖铲子，以及散户端完全不同的景象</li><li>01:13:37 成年人的落地账本：第一刀该砍在哪，以及怎么识破表演</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/420d45e52667810b8da8d092ceec5283">金融｜证券与资管</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-15-01-ai-securities-am</guid>
+<pubDate>Tue, 15 Dec 2026 18:30:18 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-15-01-ai-securities-am/2026-12-15-01-ai-securities-am.mp3" length="40540921" type="audio/mpeg"/>
+<itunes:duration>01:24:22</itunes:duration>
+<itunes:episode>78</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-15-01-ai-securities-am.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
