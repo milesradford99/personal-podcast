@@ -10,6 +10,7 @@
   python tools/local_publish.py --no-upload        # 只在 build/<id>.mp3 生成成品试听，不上传、不提交
   python tools/local_publish.py --no-push          # 上传并写 audio.json，但不 git 提交推送
   python tools/local_publish.py --engine mlx       # Apple 芯片用 MLX 本地配音（mlx-audio）
+  python tools/local_publish.py --engine colab     # 通过 google-colab-cli 调用 Colab GPU（默认 T4，batch=8）批量配音
   python tools/local_publish.py --engine edge      # 不用 GPU，改用 edge-tts（音色和 Qwen 不同）
   python tools/local_publish.py --engine dummy --no-upload   # 不下载模型，用静音跑通流程
 
@@ -263,9 +264,12 @@ def main():
     ap = argparse.ArgumentParser(description="本地配音并发布")
     ap.add_argument("--only", help="只做这一集")
     ap.add_argument("--file", help="对独立路径的样板 episode.json 配音（自动强制 --no-upload）")
-    ap.add_argument("--engine", choices=["qwen", "mlx", "edge", "dummy"], default=None,
+    ap.add_argument("--engine", choices=["qwen", "mlx", "colab", "edge", "dummy"], default=None,
                     help="默认看 podcast.json 的 local_engine，没有再看 engine")
     ap.add_argument("--model", default=None, help="Qwen/MLX 模型，默认看 podcast.json")
+    ap.add_argument("--gpu", default=None, choices=["T4", "L4", "G4", "A100", "H100"],
+                    help="engine=colab 时使用的 Colab GPU（默认 T4）")
+    ap.add_argument("--batch", type=int, default=None, help="engine=colab 时的并发句数上限（默认 8）")
     ap.add_argument("--device", default=None, help="cuda:0 / mps / cpu，默认自动")
     ap.add_argument("--dtype", default=None, choices=["bfloat16", "float16", "float32"])
     ap.add_argument("--no-check", action="store_true", help="不做合成后的音色检查（没装 sherpa-onnx 时用）")
@@ -292,7 +296,12 @@ def main():
     elif engine == "mlx":
         model_used = args.model or QW.get("mlx_model", "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit")
         synth_mlx(eps, model_used, check=not args.no_check)
-    backend = {"qwen": "files", "mlx": "files", "edge": "edge", "dummy": "dummy"}[engine]
+    elif engine == "colab":
+        import colab_job
+        model_used = args.model or QW["model"]
+        colab_job.synth_colab(eps, gpu=args.gpu, batch=args.batch, model_id=model_used,
+                              dtype=args.dtype, check=not args.no_check)
+    backend = {"qwen": "files", "mlx": "files", "colab": "files", "edge": "edge", "dummy": "dummy"}[engine]
 
     for ep in eps:
         print(f"拼接 {ep['id']} …", flush=True)
