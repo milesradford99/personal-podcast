@@ -50,7 +50,22 @@ python3 tools/local_publish.py --no-upload   # 只生成 build/<id>.mp3 试听
 
 参数：`--device cuda:0|mps|cpu`、`--dtype bfloat16|float16|float32` 覆盖自动选择；`--engine edge` 不用 GPU，改用 edge-tts（音色变成 Brian、Vivienne，和 Qwen 的两位主持人不一样）。
 
-两种模式可以混用：同一天有的集本地配，有的推上去让 Kaggle 配都行。
+### Colab GPU 远程配音模式（无头 CLI）
+
+如果本机不想占算力/风扇，且有 Google Colab 账号，可以用官方 [`google-colab-cli`](https://github.com/googlecolab/google-colab-cli) 无头调度 Colab GPU 批量合成，再自动拉回本地拼接上传：
+
+```bash
+uv tool install google-colab-cli                     # 一次性安装；首次运行 colab usage 完成 OAuth2 登录
+python3 tools/local_publish.py --engine colab        # Colab GPU 批量配音 → 本地拼接 → 上传 Release → 推送
+python3 tools/local_publish.py --engine colab --no-upload   # 只生成 build/<id>.mp3 试听
+python3 tools/colab_job.py --only <id> --max-turns 8        # 单独试跑前 8 句测速
+```
+
+- 默认使用 `T4` + `batch=8` + `bfloat16`（实测 60 秒音频合成约 53.5 秒，RTF 约 `0.88x`，费率约 1.32 算力点/小时；可用 `--gpu L4|G4|A100|T4`、`--batch N` 调整）。
+- 支持断点续跑、显存不足自动对半拆批、声纹质检，且无论成功或异常都会自动 `colab stop` 释放实例，避免空烧算力点。
+- 适合本机一键触发和本机定时任务（首次 OAuth2 授权后免登录）。
+
+两种模式可以混用：同一天有的集本地配，有的用 Colab 配，有的推上去让 Kaggle 配都行。
 
 ## 本地测试
 
@@ -67,7 +82,8 @@ python tools/render.py               # 用 edge-tts 真实合成到 build/
 - `episodes/<id>/episode.json`：每集脚本（章节 + 台词）。本地配音的集还有 `audio.json`。
 - `state/notion-index.json`：技能维护的 Notion 扫描状态和体裁轮换记录。
 - `tools/render.py`：合成与发布脚本。
-- `tools/local_publish.py`：本地配音模式，配音、上传、写 `audio.json`、推送一条龙。
+- `tools/local_publish.py`：本地配音模式，配音、上传、写 `audio.json`、推送一条龙（支持 `--engine mlx|qwen|colab|edge`）。
+- `tools/colab_job.py`：通过 `google-colab-cli` 把新集交给 Colab GPU 批量合成并自动释放实例。
 - `tools/kaggle_job.py`：把新集交给 Kaggle GPU 用 Qwen3-TTS 合成（需要仓库 secret `KAGGLE_API_TOKEN`）。
 - `voices/`：VoiceDesign 设计好的音色参考音频；描述原文在 `podcast.json` 的 `qwen.voices.*.design_instruct`。
 - `samples/voicedesign/`：VoiceDesign 音色试听配置，推送后生成试听到 `voicedesign-samples` Release。
