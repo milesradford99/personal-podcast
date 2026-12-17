@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Thu, 17 Dec 2026 01:55:49 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 18:41:39 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1122,6 +1122,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-01-book22-seeing-like-a-state.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>系统设计｜金融级支付与复式账务：为什么管钱的系统，绝不能只改余额</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-17-01-payment-ledger-reconciliation</link>
+<description>从高铁隧道里手抖连点扣两次钱聊起，一路拆透金融级支付与复式账务的底层设计：为什么金额绝不能用浮点数、三张表怎么搭出带快照链的防篡改复式账本、网络超时未知态与全链路幂等录音机、双十一热点账户从分桶缓冲到内存微批与单线程专用账务库、跨零点切日差与三方对账、部分退款防退超与央行断直连备付金合规红线，最后落到三方拉扯与大模型流式计费的迁移实践。</description>
+<content:encoded><![CDATA[<p>从高铁隧道里手抖连点扣两次钱聊起，一路拆透金融级支付与复式账务的底层设计：为什么金额绝不能用浮点数、三张表怎么搭出带快照链的防篡改复式账本、网络超时未知态与全链路幂等录音机、双十一热点账户从分桶缓冲到内存微批与单线程专用账务库、跨零点切日差与三方对账、部分退款防退超与央行断直连备付金合规红线，最后落到三方拉扯与大模型流式计费的迁移实践。</p><p>章节</p><ul><li>00:00:00 第一章：高铁隧道里的那次连点——为什么管钱绝不能只写一句改余额</li><li>00:13:12 第二章：把借和贷翻译成人话——三张表怎么搭出防篡改的复式账本</li><li>00:26:32 第三章：网络超时的黑洞——支付状态机、全链路幂等与迟到的回调</li><li>00:42:04 第四章：并发地狱与热点账户——当两万人同一秒冲向同一行余额</li><li>00:57:34 第五章：对账才是支付系统的真正生命线——准实时止血、次日抓鬼与跨零点切日差</li><li>01:08:57 第六章：为什么退款比收款难十倍——防退超、满减分摊尾差与合规备付金</li><li>01:22:35 第七章：成年人的金融架构权衡——三方拉扯、分库痛点与大模型计费迁移</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e52667810c9040f2029a934b62">12-金融级支付与复式账务对账系统设计</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-17-01-payment-ledger-reconciliation</guid>
+<pubDate>Thu, 17 Dec 2026 18:41:39 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-17-01-payment-ledger-reconciliation/2026-12-17-01-payment-ledger-reconciliation.mp3" length="45329422" type="audio/mpeg"/>
+<itunes:duration>01:34:20</itunes:duration>
+<itunes:episode>80</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-17-01-payment-ledger-reconciliation.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
