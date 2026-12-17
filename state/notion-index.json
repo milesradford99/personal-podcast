@@ -548,8 +548,14 @@
       "title": "12-金融级支付与复式账务对账系统设计",
       "category": "07-系统设计",
       "url": "https://app.notion.com/p/423d45e52667810c9040f2029a934b62",
-      "last_edited": "2026-11-25T07:04:00Z",
-      "episodes": []
+      "last_edited": "2026-12-06T14:01:58Z",
+      "episodes": [
+        {
+          "id": "2026-12-17-01-payment-ledger-reconciliation",
+          "format": "双人精读",
+          "made_from_edit": "2026-12-06T14:01:58Z"
+        }
+      ]
     },
     "423d45e5266781b8a79cf44be812eee5": {
       "title": "13-分布式任务调度与DurableExecution引擎设计",
@@ -3971,6 +3977,20 @@
       "category": "独立技术教程 / Personal Agent 深度教程",
       "url": "https://app.notion.com/p/420d45e5266781e1a405c4a43725ec3c",
       "last_edited": "2026-11-25T15:22:00Z",
+      "episodes": []
+    },
+    "418d45e52667815eaa3df9a6f11b03cd": {
+      "title": "02 怎样解题",
+      "category": "100 books / 模块一 破妄与祛魅",
+      "url": "https://app.notion.com/p/418d45e52667815eaa3df9a6f11b03cd",
+      "last_edited": "2026-11-24T12:56:00Z",
+      "episodes": []
+    },
+    "419d45e526678133b787e88370885fad": {
+      "title": "92 个人知识：迈向后批判哲学",
+      "category": "100 books / 模块七 人机边界与价值锚点",
+      "url": "https://app.notion.com/p/419d45e526678133b787e88370885fad",
+      "last_edited": "2026-11-24T08:49:00Z",
       "episodes": []
     }
   },
