@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-01-book22-seeing-like-a-state/2026-12-16-01-book22-seeing-like-a-state.mp3",
+  "bytes": 44724606,
+  "duration": 5584.6,
+  "chapters": [
+    {
+      "title": "第一章：小区菜地与普鲁士森林",
+      "startTime": 0.0,
+      "endTime": 826.92
+    },
+    {
+      "title": "第二章：国家是怎么长出眼睛的——度量衡、地籍图与强行发姓氏",
+      "startTime": 826.92,
+      "endTime": 1639.81
+    },
+    {
+      "title": "第三章：当善意撞上推土机——极端现代主义与灾难的四块拼图",
+      "startTime": 1639.81,
+      "endTime": 2341.52
+    },
+    {
+      "title": "第四章：从空中看最美、在地上最难活——奥斯曼、柯布西耶与巴西利亚",
+      "startTime": 2341.52,
+      "endTime": 3164.57
+    },
+    {
+      "title": "第五章：从蒙大拿麦田到坦桑尼亚公路边——跨体制的“大”与“齐”崇拜",
+      "startTime": 3164.57,
+      "endTime": 4014.8
+    },
+    {
+      "title": "第六章：为什么“按章工作”能当罢工用——米提斯与正式秩序的寄生关系",
+      "startTime": 4014.8,
+      "endTime": 4797.89
+    },
+    {
+      "title": "第七章：别把斯科特当成反规划圣经——天花根除、批评边界与现代人的尺子",
+      "startTime": 4797.89,
+      "endTime": 5584.63
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "c542eb39a17c1b49edac4ea4d73fb1220bb23b5c809e58d7aa3050b0cdc9966d",
+  "rendered_at": "2026-12-17T01:54:53+00:00"
+}

@@ -1284,10 +1284,10 @@
       "episodes": []
     },
     "419d45e52667818daf2cc5fe40132ae5": {
-      "title": "22 国家的视角",
+      "title": "18 集体行动的逻辑",
       "category": "100 books / 模块二 系统、博弈与全球结构",
       "url": "https://app.notion.com/p/419d45e52667818daf2cc5fe40132ae5",
-      "last_edited": "2026-11-21T07:03:00Z",
+      "last_edited": "2026-11-21T04:36:44Z",
       "episodes": []
     },
     "419d45e526678127bd3ae85b87355b99": {
@@ -3923,6 +3923,54 @@
       "category": "独立专题",
       "url": "https://app.notion.com/p/41bd45e52667819ca0afc91802cc745e",
       "last_edited": "2026-11-17T00:19:25.894Z",
+      "episodes": []
+    },
+    "419d45e52667819e9e4ecdacd73497c1": {
+      "title": "22 国家的视角",
+      "category": "100 books / 模块二 系统、博弈与全球结构",
+      "url": "https://app.notion.com/p/419d45e52667819e9e4ecdacd73497c1",
+      "last_edited": "2026-11-21T07:03:25Z",
+      "episodes": [
+        {
+          "id": "2026-12-16-01-book22-seeing-like-a-state",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-21T07:03:25Z"
+        }
+      ]
+    },
+    "419d45e52667814bbc7bde8d2db74a0f": {
+      "title": "16 冲突的战略",
+      "category": "100 books / 模块二 系统、博弈与全球结构",
+      "url": "https://app.notion.com/p/419d45e52667814bbc7bde8d2db74a0f",
+      "last_edited": "2026-11-21T07:02:45Z",
+      "episodes": []
+    },
+    "419d45e5266781e38092d934356a2033": {
+      "title": "17 合作的进化",
+      "category": "100 books / 模块二 系统、博弈与全球结构",
+      "url": "https://app.notion.com/p/419d45e5266781e38092d934356a2033",
+      "last_edited": "2026-11-21T07:02:00Z",
+      "episodes": []
+    },
+    "419d45e5266781aa8bfbe1abcb9958be": {
+      "title": "63 浪漫的谎言与小说的真实",
+      "category": "100 books / 模块五 人格底盘",
+      "url": "https://app.notion.com/p/419d45e5266781aa8bfbe1abcb9958be",
+      "last_edited": "2026-11-16T05:15:00Z",
+      "episodes": []
+    },
+    "420d45e52667817e8b6cfb83bae10ea5": {
+      "title": "4 Hermes Agent 源码精读：turn loop、冻结 memory、渐进式 skills、后台自学习",
+      "category": "独立技术教程 / Personal Agent 深度教程",
+      "url": "https://app.notion.com/p/420d45e52667817e8b6cfb83bae10ea5",
+      "last_edited": "2026-11-25T15:22:39Z",
+      "episodes": []
+    },
+    "420d45e5266781e1a405c4a43725ec3c": {
+      "title": "3 OpenClaw 源码精读：Gateway、队列、源自 Pi 的 agent loop、workspace",
+      "category": "独立技术教程 / Personal Agent 深度教程",
+      "url": "https://app.notion.com/p/420d45e5266781e1a405c4a43725ec3c",
+      "last_edited": "2026-11-25T15:22:00Z",
       "episodes": []
     }
   },
