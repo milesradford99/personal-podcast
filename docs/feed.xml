@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Thu, 17 Dec 2026 18:41:39 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 18:35:08 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1136,6 +1136,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-17-01-payment-ledger-reconciliation.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜65《艾希曼在耶路撒冷》：为什么“平庸之恶”被误读了六十年，以及阿伦特是不是被骗了</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-18-01-book65-eichmann-in-jerusalem</link>
+<description>从网上随处可见的“平庸之恶”误用聊起，一路拆透汉娜·阿伦特《艾希曼在耶路撒冷》的核心洞察与六十年历史翻案：耶路撒冷防弹玻璃亭里的六份精神鉴定与审判程序之争、纳粹语言规则如何切断执行者的痛觉警报、被汉斯·弗兰克篡改的康德定言令式与拉德布鲁赫公式、华沙与罗兹隔都犹太委员会的绝境和莱维的灰色地带、一九五七年阿根廷萨森录音带与维也纳流水线如何拆穿艾希曼的法庭表演，再从德国一〇一后备警察营与耶鲁米尔格拉姆档案里的投入式追随，一路聊到丹麦渔船、安东·施密特，以及人工智能与风控模型时代如何守住那场与自己的对话。</description>
+<content:encoded><![CDATA[<p>从网上随处可见的“平庸之恶”误用聊起，一路拆透汉娜·阿伦特《艾希曼在耶路撒冷》的核心洞察与六十年历史翻案：耶路撒冷防弹玻璃亭里的六份精神鉴定与审判程序之争、纳粹语言规则如何切断执行者的痛觉警报、被汉斯·弗兰克篡改的康德定言令式与拉德布鲁赫公式、华沙与罗兹隔都犹太委员会的绝境和莱维的灰色地带、一九五七年阿根廷萨森录音带与维也纳流水线如何拆穿艾希曼的法庭表演，再从德国一〇一后备警察营与耶鲁米尔格拉姆档案里的投入式追随，一路聊到丹麦渔船、安东·施密特，以及人工智能与风控模型时代如何守住那场与自己的对话。</p><p>章节</p><ul><li>00:00:00 第一章：玻璃防弹亭里的正常人，与六十年来最大的词义误读</li><li>00:14:13 第二章：官话防弹衣：为什么一个只会说套话的人，最容易参与毁灭</li><li>00:27:33 第三章：被篡改的康德、倒置的良心，与政治不是幼儿园</li><li>00:39:42 第四章：差点毁掉阿伦特的风暴：犹太委员会、绝交信与灰色地带</li><li>00:51:16 第五章：半个世纪后的翻案：阿根廷录音带证明阿伦特被骗了吗？</li><li>01:02:07 第六章：一个概念比它最初的案例更正确：从一〇一后备警察营到米尔格拉姆档案</li><li>01:13:44 第七章：丹麦的渔船、安东·施密特，以及人工智能时代的新无思</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e52667815bbf24e342df816caf">65 艾希曼在耶路撒冷：一份关于平庸的恶的报告</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-18-01-book65-eichmann-in-jerusalem</guid>
+<pubDate>Fri, 18 Dec 2026 18:35:08 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-18-01-book65-eichmann-in-jerusalem/2026-12-18-01-book65-eichmann-in-jerusalem.mp3" length="41575514" type="audio/mpeg"/>
+<itunes:duration>01:26:31</itunes:duration>
+<itunes:episode>81</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-18-01-book65-eichmann-in-jerusalem.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
