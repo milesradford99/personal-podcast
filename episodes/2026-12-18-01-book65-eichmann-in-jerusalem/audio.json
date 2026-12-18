@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-18-01-book65-eichmann-in-jerusalem/2026-12-18-01-book65-eichmann-in-jerusalem.mp3",
+  "bytes": 41575514,
+  "duration": 5191.4,
+  "chapters": [
+    {
+      "title": "第一章：玻璃防弹亭里的正常人，与六十年来最大的词义误读",
+      "startTime": 0.0,
+      "endTime": 853.1
+    },
+    {
+      "title": "第二章：官话防弹衣：为什么一个只会说套话的人，最容易参与毁灭",
+      "startTime": 853.1,
+      "endTime": 1653.77
+    },
+    {
+      "title": "第三章：被篡改的康德、倒置的良心，与政治不是幼儿园",
+      "startTime": 1653.77,
+      "endTime": 2382.8
+    },
+    {
+      "title": "第四章：差点毁掉阿伦特的风暴：犹太委员会、绝交信与灰色地带",
+      "startTime": 2382.8,
+      "endTime": 3076.35
+    },
+    {
+      "title": "第五章：半个世纪后的翻案：阿根廷录音带证明阿伦特被骗了吗？",
+      "startTime": 3076.35,
+      "endTime": 3727.1
+    },
+    {
+      "title": "第六章：一个概念比它最初的案例更正确：从一〇一后备警察营到米尔格拉姆档案",
+      "startTime": 3727.1,
+      "endTime": 4424.93
+    },
+    {
+      "title": "第七章：丹麦的渔船、安东·施密特，以及人工智能时代的新无思",
+      "startTime": 4424.93,
+      "endTime": 5191.4
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "91828125d2bb1f3b59a74fcbfbeaf0fb6fc2b137104a1eb48a33f2bd17af5a2f",
+  "rendered_at": "2026-12-18T18:33:04+00:00"
+}

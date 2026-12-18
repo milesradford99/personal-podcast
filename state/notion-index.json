@@ -1327,8 +1327,14 @@
       "title": "65 艾希曼在耶路撒冷：一份关于平庸的恶的报告",
       "category": "100 books / 模块五 人格底盘",
       "url": "https://app.notion.com/p/419d45e52667815bbf24e342df816caf",
-      "last_edited": "2026-11-16T05:18:00Z",
-      "episodes": []
+      "last_edited": "2026-11-16T05:18:00.358Z",
+      "episodes": [
+        {
+          "id": "2026-12-18-01-book65-eichmann-in-jerusalem",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-16T05:18:00.358Z"
+        }
+      ]
     },
     "419d45e526678119afd0f68b06ce20ef": {
       "title": "66 被淹没与被拯救的",
