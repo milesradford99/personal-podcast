@@ -4832,5 +4832,145 @@
       }
     ],
     "published_at": "2026-12-19T18:28:13+00:00"
+  },
+  {
+    "id": "2026-12-16-pg-s18",
+    "seq": 84,
+    "title": "Paul Graham 全集对谈（十八）｜书呆子、学校与长大",
+    "description": "保罗·格雷厄姆全集对谈第十八期，一次聊透他写成长、教育与人生选择的十二篇文章：从《书呆子为什么不受欢迎》《我们对孩子说的谎》聊到《将来你会希望早已知道的事》《本科生活》《来自前线的消息》《该忘掉的一课》《后文凭时代》，再到《城市与抱负》《凶猛的书呆子》《我的几位英雄》《我做过的事》，最后落回《有了孩子之后》。主线是一个人如何走出学校与文凭搭建的人造游戏，在真实世界里找到自己的同路人、难题与生活。",
+    "format": "双人对谈",
+    "sources": [
+      {
+        "title": "书呆子为什么不受欢迎",
+        "url": "https://app.notion.com/p/436d45e5266781498090dec725219dca",
+        "last_edited": "2026-12-14T11:31:35.041Z"
+      },
+      {
+        "title": "我们对孩子说的谎",
+        "url": "https://app.notion.com/p/436d45e52667811186becab139753db7",
+        "last_edited": "2026-12-14T03:34:42.346Z"
+      },
+      {
+        "title": "将来你会希望早已知道的事",
+        "url": "https://app.notion.com/p/436d45e52667811b9dbff9fcff1c6c51",
+        "last_edited": "2026-12-14T08:27:00.908Z"
+      },
+      {
+        "title": "本科生活",
+        "url": "https://app.notion.com/p/436d45e5266781a29c8aca3cb69d5fbc",
+        "last_edited": "2026-12-14T08:17:54.450Z"
+      },
+      {
+        "title": "该忘掉的一课",
+        "url": "https://app.notion.com/p/435d45e526678138aeacce0b8b05be7c",
+        "last_edited": "2026-12-13T22:12:36.399Z"
+      },
+      {
+        "title": "后文凭时代",
+        "url": "https://app.notion.com/p/435d45e5266781938fb6c1e241fce027",
+        "last_edited": "2026-12-13T17:41:44.986Z"
+      },
+      {
+        "title": "有了孩子之后",
+        "url": "https://app.notion.com/p/435d45e5266781ee95a0d21cf9124747",
+        "last_edited": "2026-12-13T22:06:35.105Z"
+      },
+      {
+        "title": "凶猛的书呆子",
+        "url": "https://app.notion.com/p/435d45e52667815e85f6c11aa2f40de8",
+        "last_edited": "2026-12-13T20:39:21.463Z"
+      },
+      {
+        "title": "我的几位英雄",
+        "url": "https://app.notion.com/p/435d45e52667811692b4d73b6d0d70b2",
+        "last_edited": "2026-12-13T17:48:26.492Z"
+      },
+      {
+        "title": "我做过的事",
+        "url": "https://app.notion.com/p/436d45e5266781cf94c4f1749f47b531",
+        "last_edited": "2026-12-14T07:12:31.755Z"
+      },
+      {
+        "title": "城市与抱负",
+        "url": "https://app.notion.com/p/435d45e5266781aeb3e7ce93195d3dcc",
+        "last_edited": "2026-12-13T17:59:15.193Z"
+      },
+      {
+        "title": "来自前线的消息",
+        "url": "https://app.notion.com/p/435d45e5266781ae8bdaed9669a4a6c2",
+        "last_edited": "2026-12-13T20:45:11.927Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s18/2026-12-16-pg-s18.mp3",
+    "bytes": 49015513,
+    "duration": 6120.4,
+    "chapters": [
+      {
+        "title": "《书呆子为什么不受欢迎》（上）：食堂里的五等餐桌与一场全年无休的仗",
+        "startTime": 0.0,
+        "endTime": 521.13
+      },
+      {
+        "title": "《书呆子为什么不受欢迎》（下）：半无菌半野性的兼职监狱",
+        "startTime": 521.13,
+        "endTime": 1005.21
+      },
+      {
+        "title": "《我们对孩子说的谎》：大人合谋搭出来的茧与成年后的“真相债”",
+        "startTime": 1005.21,
+        "endTime": 1529.3
+      },
+      {
+        "title": "《将来你会希望早已知道的事》：别放弃梦想？不如保持在上风处",
+        "startTime": 1529.3,
+        "endTime": 2022.21
+      },
+      {
+        "title": "《本科生活》：大学是装样子开始失灵的地方",
+        "startTime": 2022.21,
+        "endTime": 2535.65
+      },
+      {
+        "title": "《来自前线的消息》：上哪所大学，真的没那么重要吗",
+        "startTime": 2535.65,
+        "endTime": 2901.94
+      },
+      {
+        "title": "《该忘掉的一课》：为什么最聪明的学生，最容易把简单的事搞复杂",
+        "startTime": 2901.94,
+        "endTime": 3322.35
+      },
+      {
+        "title": "《后文凭时代》：从隋朝科举到小公司市场，文凭为什么在退潮",
+        "startTime": 3322.35,
+        "endTime": 3693.41
+      },
+      {
+        "title": "《城市与抱负》：每座城市都在悄悄对你耳语",
+        "startTime": 3693.41,
+        "endTime": 4140.49
+      },
+      {
+        "title": "《凶猛的书呆子》：离水的鱼回到水里，其实极其凶猛",
+        "startTime": 4140.49,
+        "endTime": 4503.56
+      },
+      {
+        "title": "《我的几位英雄》：不迎合观众的人，才配叫英雄",
+        "startTime": 4503.56,
+        "endTime": 4931.76
+      },
+      {
+        "title": "《我做过的事》：从地下室的死循环到英国海边的潮池",
+        "startTime": 4931.76,
+        "endTime": 5659.07
+      },
+      {
+        "title": "《有了孩子之后》：从怕当父母，到发现从前那份自由其实从没用过",
+        "startTime": 5659.07,
+        "endTime": 6120.4
+      }
+    ],
+    "published_at": "2026-12-19T18:34:53+00:00"
   }
 ]

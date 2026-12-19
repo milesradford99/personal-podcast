@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Sat, 19 Dec 2026 18:28:13 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:34:53 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1178,6 +1178,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-19-01-ai-logistics-supply-chain.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Paul Graham 全集对谈（十八）｜书呆子、学校与长大</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-16-pg-s18</link>
+<description>保罗·格雷厄姆全集对谈第十八期，一次聊透他写成长、教育与人生选择的十二篇文章：从《书呆子为什么不受欢迎》《我们对孩子说的谎》聊到《将来你会希望早已知道的事》《本科生活》《来自前线的消息》《该忘掉的一课》《后文凭时代》，再到《城市与抱负》《凶猛的书呆子》《我的几位英雄》《我做过的事》，最后落回《有了孩子之后》。主线是一个人如何走出学校与文凭搭建的人造游戏，在真实世界里找到自己的同路人、难题与生活。</description>
+<content:encoded><![CDATA[<p>保罗·格雷厄姆全集对谈第十八期，一次聊透他写成长、教育与人生选择的十二篇文章：从《书呆子为什么不受欢迎》《我们对孩子说的谎》聊到《将来你会希望早已知道的事》《本科生活》《来自前线的消息》《该忘掉的一课》《后文凭时代》，再到《城市与抱负》《凶猛的书呆子》《我的几位英雄》《我做过的事》，最后落回《有了孩子之后》。主线是一个人如何走出学校与文凭搭建的人造游戏，在真实世界里找到自己的同路人、难题与生活。</p><p>章节</p><ul><li>00:00:00 《书呆子为什么不受欢迎》（上）：食堂里的五等餐桌与一场全年无休的仗</li><li>00:08:41 《书呆子为什么不受欢迎》（下）：半无菌半野性的兼职监狱</li><li>00:16:45 《我们对孩子说的谎》：大人合谋搭出来的茧与成年后的“真相债”</li><li>00:25:29 《将来你会希望早已知道的事》：别放弃梦想？不如保持在上风处</li><li>00:33:42 《本科生活》：大学是装样子开始失灵的地方</li><li>00:42:15 《来自前线的消息》：上哪所大学，真的没那么重要吗</li><li>00:48:21 《该忘掉的一课》：为什么最聪明的学生，最容易把简单的事搞复杂</li><li>00:55:22 《后文凭时代》：从隋朝科举到小公司市场，文凭为什么在退潮</li><li>01:01:33 《城市与抱负》：每座城市都在悄悄对你耳语</li><li>01:09:00 《凶猛的书呆子》：离水的鱼回到水里，其实极其凶猛</li><li>01:15:03 《我的几位英雄》：不迎合观众的人，才配叫英雄</li><li>01:22:11 《我做过的事》：从地下室的死循环到英国海边的潮池</li><li>01:34:19 《有了孩子之后》：从怕当父母，到发现从前那份自由其实从没用过</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/436d45e5266781498090dec725219dca">书呆子为什么不受欢迎</a></li><li><a href="https://app.notion.com/p/436d45e52667811186becab139753db7">我们对孩子说的谎</a></li><li><a href="https://app.notion.com/p/436d45e52667811b9dbff9fcff1c6c51">将来你会希望早已知道的事</a></li><li><a href="https://app.notion.com/p/436d45e5266781a29c8aca3cb69d5fbc">本科生活</a></li><li><a href="https://app.notion.com/p/435d45e526678138aeacce0b8b05be7c">该忘掉的一课</a></li><li><a href="https://app.notion.com/p/435d45e5266781938fb6c1e241fce027">后文凭时代</a></li><li><a href="https://app.notion.com/p/435d45e5266781ee95a0d21cf9124747">有了孩子之后</a></li><li><a href="https://app.notion.com/p/435d45e52667815e85f6c11aa2f40de8">凶猛的书呆子</a></li><li><a href="https://app.notion.com/p/435d45e52667811692b4d73b6d0d70b2">我的几位英雄</a></li><li><a href="https://app.notion.com/p/436d45e5266781cf94c4f1749f47b531">我做过的事</a></li><li><a href="https://app.notion.com/p/435d45e5266781aeb3e7ce93195d3dcc">城市与抱负</a></li><li><a href="https://app.notion.com/p/435d45e5266781ae8bdaed9669a4a6c2">来自前线的消息</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-16-pg-s18</guid>
+<pubDate>Sat, 19 Dec 2026 18:34:53 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s18/2026-12-16-pg-s18.mp3" length="49015513" type="audio/mpeg"/>
+<itunes:duration>01:42:00</itunes:duration>
+<itunes:episode>84</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s18.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
