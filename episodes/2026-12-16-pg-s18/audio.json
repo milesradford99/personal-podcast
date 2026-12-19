@@ -1,0 +1,76 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s18/2026-12-16-pg-s18.mp3",
+  "bytes": 49015513,
+  "duration": 6120.4,
+  "chapters": [
+    {
+      "title": "《书呆子为什么不受欢迎》（上）：食堂里的五等餐桌与一场全年无休的仗",
+      "startTime": 0.0,
+      "endTime": 521.13
+    },
+    {
+      "title": "《书呆子为什么不受欢迎》（下）：半无菌半野性的兼职监狱",
+      "startTime": 521.13,
+      "endTime": 1005.21
+    },
+    {
+      "title": "《我们对孩子说的谎》：大人合谋搭出来的茧与成年后的“真相债”",
+      "startTime": 1005.21,
+      "endTime": 1529.3
+    },
+    {
+      "title": "《将来你会希望早已知道的事》：别放弃梦想？不如保持在上风处",
+      "startTime": 1529.3,
+      "endTime": 2022.21
+    },
+    {
+      "title": "《本科生活》：大学是装样子开始失灵的地方",
+      "startTime": 2022.21,
+      "endTime": 2535.65
+    },
+    {
+      "title": "《来自前线的消息》：上哪所大学，真的没那么重要吗",
+      "startTime": 2535.65,
+      "endTime": 2901.94
+    },
+    {
+      "title": "《该忘掉的一课》：为什么最聪明的学生，最容易把简单的事搞复杂",
+      "startTime": 2901.94,
+      "endTime": 3322.35
+    },
+    {
+      "title": "《后文凭时代》：从隋朝科举到小公司市场，文凭为什么在退潮",
+      "startTime": 3322.35,
+      "endTime": 3693.41
+    },
+    {
+      "title": "《城市与抱负》：每座城市都在悄悄对你耳语",
+      "startTime": 3693.41,
+      "endTime": 4140.49
+    },
+    {
+      "title": "《凶猛的书呆子》：离水的鱼回到水里，其实极其凶猛",
+      "startTime": 4140.49,
+      "endTime": 4503.56
+    },
+    {
+      "title": "《我的几位英雄》：不迎合观众的人，才配叫英雄",
+      "startTime": 4503.56,
+      "endTime": 4931.76
+    },
+    {
+      "title": "《我做过的事》：从地下室的死循环到英国海边的潮池",
+      "startTime": 4931.76,
+      "endTime": 5659.07
+    },
+    {
+      "title": "《有了孩子之后》：从怕当父母，到发现从前那份自由其实从没用过",
+      "startTime": 5659.07,
+      "endTime": 6120.4
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "36fdca0d4c692128a92b1af1578032f3ea78813aae99e333a1d1fdcd58bfe1de",
+  "rendered_at": "2026-12-19T18:34:04+00:00"
+}
