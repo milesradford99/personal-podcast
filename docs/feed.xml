@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Sat, 19 Dec 2026 17:07:36 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 18:28:13 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1164,6 +1164,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s17.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>AI 行业落地｜物流与供应链：为什么最先被吃掉的不是方向盘，而是打电话、填表和一按就扣钱的回访</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-19-01-ai-logistics-supply-chain</link>
+<description>从一通只有收到按一、没收到并投诉按二的物流机器人回访聊起，拆解中美物流与供应链人工智能落地的真实账本：中物联百分之三十七渗透率与 G7 易流百分之四规模化客户之间的温差、北美货代电话海与卡拉 OK 厂商一份十页白皮书引发的华尔街恐慌、田纳西州十四辆车老板用 Claude Code 月花五十五美元自建 TMS 并刻意守住对外更新红线、罗宾逊六亿零四百万美元天价判决如何把 AI 摄像头变成法律炸弹与漏报黑盒、中国快递加盟制与新规如何把数字员工传导成自动罚单、亚马逊经理求工程师关掉 AI 排班背后的强耦合队列与碎片时间算术，以及现场排障、回访改造与中小车队进场的实战框架。</description>
+<content:encoded><![CDATA[<p>从一通只有收到按一、没收到并投诉按二的物流机器人回访聊起，拆解中美物流与供应链人工智能落地的真实账本：中物联百分之三十七渗透率与 G7 易流百分之四规模化客户之间的温差、北美货代电话海与卡拉 OK 厂商一份十页白皮书引发的华尔街恐慌、田纳西州十四辆车老板用 Claude Code 月花五十五美元自建 TMS 并刻意守住对外更新红线、罗宾逊六亿零四百万美元天价判决如何把 AI 摄像头变成法律炸弹与漏报黑盒、中国快递加盟制与新规如何把数字员工传导成自动罚单、亚马逊经理求工程师关掉 AI 排班背后的强耦合队列与碎片时间算术，以及现场排障、回访改造与中小车队进场的实战框架。</p><p>章节</p><ul><li>00:00:00 第一章：一通挂不掉的机器人回访，与百分之三十七和百分之四之间的温差</li><li>00:12:32 第二章：货代办公室里的电话海，与卡拉 OK 厂商引发的华尔街恐慌</li><li>00:24:16 第三章：十四辆车的小老板自己写系统，为什么草根反杀了一千五百美元的商用软件</li><li>00:36:31 第四章：六亿美元天价判决之后，AI 摄像头为什么从省保费变成了法律炸弹</li><li>00:49:15 第五章：从“数字员工”到“一按就扣钱”，中国快递加盟制是怎么把 AI 变成罚单机器的</li><li>01:01:05 第六章：亚马逊经理为什么求工程师关掉 AI 排班，以及“省了路却没省下人”的仓库算术</li><li>01:13:30 第七章：真到现场怎么拆招——排障、改造与进场的实战框架</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/420d45e52667817c8ff7eccd3352940e">工业与实体｜物流与供应链</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-19-01-ai-logistics-supply-chain</guid>
+<pubDate>Sat, 19 Dec 2026 18:28:13 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-19-01-ai-logistics-supply-chain/2026-12-19-01-ai-logistics-supply-chain.mp3" length="40676944" type="audio/mpeg"/>
+<itunes:duration>01:24:39</itunes:duration>
+<itunes:episode>83</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-19-01-ai-logistics-supply-chain.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
