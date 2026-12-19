@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-19-01-ai-logistics-supply-chain/2026-12-19-01-ai-logistics-supply-chain.mp3",
+  "bytes": 40676944,
+  "duration": 5079.2,
+  "chapters": [
+    {
+      "title": "第一章：一通挂不掉的机器人回访，与百分之三十七和百分之四之间的温差",
+      "startTime": 0.0,
+      "endTime": 752.24
+    },
+    {
+      "title": "第二章：货代办公室里的电话海，与卡拉 OK 厂商引发的华尔街恐慌",
+      "startTime": 752.24,
+      "endTime": 1456.71
+    },
+    {
+      "title": "第三章：十四辆车的小老板自己写系统，为什么草根反杀了一千五百美元的商用软件",
+      "startTime": 1456.71,
+      "endTime": 2191.94
+    },
+    {
+      "title": "第四章：六亿美元天价判决之后，AI 摄像头为什么从省保费变成了法律炸弹",
+      "startTime": 2191.94,
+      "endTime": 2955.03
+    },
+    {
+      "title": "第五章：从“数字员工”到“一按就扣钱”，中国快递加盟制是怎么把 AI 变成罚单机器的",
+      "startTime": 2955.03,
+      "endTime": 3665.5
+    },
+    {
+      "title": "第六章：亚马逊经理为什么求工程师关掉 AI 排班，以及“省了路却没省下人”的仓库算术",
+      "startTime": 3665.5,
+      "endTime": 4410.31
+    },
+    {
+      "title": "第七章：真到现场怎么拆招——排障、改造与进场的实战框架",
+      "startTime": 4410.31,
+      "endTime": 5079.18
+    }
+  ],
+  "engine": "mlx",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+  "script_sha256": "d93ecf964884188c78a087e1c37143d577620ec870eed0c7745d757a4851661f",
+  "rendered_at": "2026-12-19T18:26:23+00:00"
+}
