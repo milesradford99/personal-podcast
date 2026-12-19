@@ -1,0 +1,76 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s20/2026-12-16-pg-s20.mp3",
+  "bytes": 48669502,
+  "duration": 6077.2,
+  "chapters": [
+    {
+      "title": "《从众心理的四个象限》：群里没人敢接茬，和四种人的叫声",
+      "startTime": 0.0,
+      "endTime": 674.91
+    },
+    {
+      "title": "《正统特权》：看不见的空气，为什么最难讲道理",
+      "startTime": 674.91,
+      "endTime": 1126.64
+    },
+    {
+      "title": "《异端》：从牛顿的三条死罪，到职场里的现代异端",
+      "startTime": 1126.64,
+      "endTime": 1664.56
+    },
+    {
+      "title": "《觉醒主义的起源》（上）：从八十年代校园长出来的第一波",
+      "startTime": 1664.56,
+      "endTime": 2200.98
+    },
+    {
+      "title": "《觉醒主义的起源》（下）：社交媒体、职业政委与退潮之后",
+      "startTime": 2200.98,
+      "endTime": 2750.2
+    },
+    {
+      "title": "《两种温和派》与《一种检测偏见的方法》：不靠站队，怎么看世界",
+      "startTime": 2750.2,
+      "endTime": 3211.98
+    },
+    {
+      "title": "《网络喷子》与《黑粉》：网上放蝙蝠的人，和符号取反的脑残粉",
+      "startTime": 3211.98,
+      "endTime": 3716.52
+    },
+    {
+      "title": "《新冠疫情与公信力》：潮水退去那一次，谁在裸泳",
+      "startTime": 3716.52,
+      "endTime": 4039.14
+    },
+    {
+      "title": "《潜艇》：藏在新闻报道底下，那艘安静的大潜艇",
+      "startTime": 4039.14,
+      "endTime": 4507.83
+    },
+    {
+      "title": "《笨蛋，是魅力》与《魅力与权力》：大选胜负与实干型老板",
+      "startTime": 4507.83,
+      "endTime": 4911.34
+    },
+    {
+      "title": "《布拉德利的幽灵》：不敢对民调员说出口的真心话",
+      "startTime": 4911.34,
+      "endTime": 5230.07
+    },
+    {
+      "title": "两篇死刑文：别扯哲学，这是一个小孩都能答上来的问题",
+      "startTime": 5230.07,
+      "endTime": 5650.34
+    },
+    {
+      "title": "《捐款别限定用途》与《一个能救命的 NFT》：怎么把善意花在刀刃上",
+      "startTime": 5650.34,
+      "endTime": 6077.19
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "9a9fcd45b28282edff2925c7c4e26460035a28d137b694540c417261502d7c2c",
+  "rendered_at": "2026-12-19T22:49:04+00:00"
+}
