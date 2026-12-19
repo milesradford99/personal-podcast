@@ -4972,5 +4972,145 @@
       }
     ],
     "published_at": "2026-12-19T18:34:53+00:00"
+  },
+  {
+    "id": "2026-12-16-pg-s19",
+    "seq": 85,
+    "title": "Paul Graham 全集对谈（十九）｜财富、不平等与社会",
+    "description": "保罗·格雷厄姆全集对谈第十九期，一口气聊完他剖析财富、不平等与社会结构的十二篇文章：从《经济不平等》《注意差距》《不平等与风险》，到用口算拆透财富税复利与二十倍换算的《为财富税建个模型》《如何在财富税与所得税之间换算》，再沿《再碎片化》《阶梯之后》《工会的另一种解释》《高分辨率社会》看二十世纪大颗粒世界如何解体，最后穿过《界定财产》《美国制造》落到二零二六年重磅长文《品牌时代》，看瑞士名表如何从黄金时代走向腕上的资产泡沫。",
+    "format": "双人对谈",
+    "sources": [
+      {
+        "title": "经济不平等",
+        "url": "https://app.notion.com/p/436d45e5266781afb354f14b53d800da",
+        "last_edited": "2026-12-14T07:17:16.160Z"
+      },
+      {
+        "title": "不平等与风险",
+        "url": "https://app.notion.com/p/436d45e5266781ddb5fcf93e11434846",
+        "last_edited": "2026-12-14T07:49:31.720Z"
+      },
+      {
+        "title": "注意差距",
+        "url": "https://app.notion.com/p/436d45e5266781829a24cd02f0511eb2",
+        "last_edited": "2026-12-14T12:48:09.581Z"
+      },
+      {
+        "title": "为财富税建个模型",
+        "url": "https://app.notion.com/p/436d45e526678192bab5f6bbd4832ea5",
+        "last_edited": "2026-12-14T03:11:46.736Z"
+      },
+      {
+        "title": "如何在财富税与所得税之间换算",
+        "url": "https://app.notion.com/p/436d45e526678141a740d392ab55d30d",
+        "last_edited": "2026-12-14T13:40:59.999Z"
+      },
+      {
+        "title": "再碎片化",
+        "url": "https://app.notion.com/p/436d45e526678120b1e8d6f4a57484ad",
+        "last_edited": "2026-12-14T02:49:02.161Z"
+      },
+      {
+        "title": "阶梯之后",
+        "url": "https://app.notion.com/p/436d45e5266781808cd6f36f39cb632d",
+        "last_edited": "2026-12-14T07:53:20.265Z"
+      },
+      {
+        "title": "高分辨率社会",
+        "url": "https://app.notion.com/p/435d45e5266781018846f4674d52c910",
+        "last_edited": "2026-12-13T16:54:25.000Z"
+      },
+      {
+        "title": "工会的另一种解释",
+        "url": "https://app.notion.com/p/435d45e52667818fbd2cc7589e7894e2",
+        "last_edited": "2026-12-13T18:08:54.797Z"
+      },
+      {
+        "title": "界定财产",
+        "url": "https://app.notion.com/p/436d45e52667819a9b28d797c3d401c2",
+        "last_edited": "2026-12-14T02:07:56.561Z"
+      },
+      {
+        "title": "美国制造",
+        "url": "https://app.notion.com/p/436d45e526678138b694c38a81bd7263",
+        "last_edited": "2026-12-14T08:15:15.883Z"
+      },
+      {
+        "title": "品牌时代",
+        "url": "https://app.notion.com/p/436d45e5266781daa2bdc403b4f8f748",
+        "last_edited": "2026-12-14T14:03:12.889Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s19/2026-12-16-pg-s19.mp3",
+    "bytes": 49944596,
+    "duration": 6236.4,
+    "chapters": [
+      {
+        "title": "《经济不平等》（上）：帮人创业，是不是在拉大贫富差距",
+        "startTime": 0.0,
+        "endTime": 504.52
+      },
+      {
+        "title": "《经济不平等》（下）：停水的时候，你在乎拉里·佩奇有多少钱吗",
+        "startTime": 504.52,
+        "endTime": 983.51
+      },
+      {
+        "title": "《注意差距》：五岁以为电是插座产生的",
+        "startTime": 983.51,
+        "endTime": 1585.22
+      },
+      {
+        "title": "《不平等与风险》：砍掉顶部回报，先消失的是谁",
+        "startTime": 1585.22,
+        "endTime": 2151.88
+      },
+      {
+        "title": "《财富税模型与换算》：区区百分之一，到底有多重",
+        "startTime": 2151.88,
+        "endTime": 2639.18
+      },
+      {
+        "title": "《再碎片化》（上）：那个大颗粒积木的世界",
+        "startTime": 2639.18,
+        "endTime": 3098.7
+      },
+      {
+        "title": "《再碎片化》（下）：当大象开始拆成碎片",
+        "startTime": 3098.7,
+        "endTime": 3557.84
+      },
+      {
+        "title": "《阶梯之后》与《工会的另一种解释》：铁饭碗和泡沫里的建站公司",
+        "startTime": 3557.84,
+        "endTime": 3996.34
+      },
+      {
+        "title": "《高分辨率社会》：越大越好这条规律，怎么突然翻车了",
+        "startTime": 3996.34,
+        "endTime": 4389.11
+      },
+      {
+        "title": "《界定财产》：穷书生闻菜香，到底算不算偷",
+        "startTime": 4389.11,
+        "endTime": 4804.96
+      },
+      {
+        "title": "《美国制造》：为什么最富的国家，城市和车这么丑",
+        "startTime": 4804.96,
+        "endTime": 5246.35
+      },
+      {
+        "title": "《品牌时代》（上）：当手表不再为了看时间",
+        "startTime": 5246.35,
+        "endTime": 5689.25
+      },
+      {
+        "title": "《品牌时代》（下）：经营一个腕上的资产泡沫",
+        "startTime": 5689.25,
+        "endTime": 6236.41
+      }
+    ],
+    "published_at": "2026-12-19T21:20:18+00:00"
   }
 ]

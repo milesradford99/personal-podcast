@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Sat, 19 Dec 2026 18:34:53 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 21:20:18 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1192,6 +1192,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s18.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Paul Graham 全集对谈（十九）｜财富、不平等与社会</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-16-pg-s19</link>
+<description>保罗·格雷厄姆全集对谈第十九期，一口气聊完他剖析财富、不平等与社会结构的十二篇文章：从《经济不平等》《注意差距》《不平等与风险》，到用口算拆透财富税复利与二十倍换算的《为财富税建个模型》《如何在财富税与所得税之间换算》，再沿《再碎片化》《阶梯之后》《工会的另一种解释》《高分辨率社会》看二十世纪大颗粒世界如何解体，最后穿过《界定财产》《美国制造》落到二零二六年重磅长文《品牌时代》，看瑞士名表如何从黄金时代走向腕上的资产泡沫。</description>
+<content:encoded><![CDATA[<p>保罗·格雷厄姆全集对谈第十九期，一口气聊完他剖析财富、不平等与社会结构的十二篇文章：从《经济不平等》《注意差距》《不平等与风险》，到用口算拆透财富税复利与二十倍换算的《为财富税建个模型》《如何在财富税与所得税之间换算》，再沿《再碎片化》《阶梯之后》《工会的另一种解释》《高分辨率社会》看二十世纪大颗粒世界如何解体，最后穿过《界定财产》《美国制造》落到二零二六年重磅长文《品牌时代》，看瑞士名表如何从黄金时代走向腕上的资产泡沫。</p><p>章节</p><ul><li>00:00:00 《经济不平等》（上）：帮人创业，是不是在拉大贫富差距</li><li>00:08:24 《经济不平等》（下）：停水的时候，你在乎拉里·佩奇有多少钱吗</li><li>00:16:23 《注意差距》：五岁以为电是插座产生的</li><li>00:26:25 《不平等与风险》：砍掉顶部回报，先消失的是谁</li><li>00:35:51 《财富税模型与换算》：区区百分之一，到底有多重</li><li>00:43:59 《再碎片化》（上）：那个大颗粒积木的世界</li><li>00:51:38 《再碎片化》（下）：当大象开始拆成碎片</li><li>00:59:17 《阶梯之后》与《工会的另一种解释》：铁饭碗和泡沫里的建站公司</li><li>01:06:36 《高分辨率社会》：越大越好这条规律，怎么突然翻车了</li><li>01:13:09 《界定财产》：穷书生闻菜香，到底算不算偷</li><li>01:20:04 《美国制造》：为什么最富的国家，城市和车这么丑</li><li>01:27:26 《品牌时代》（上）：当手表不再为了看时间</li><li>01:34:49 《品牌时代》（下）：经营一个腕上的资产泡沫</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/436d45e5266781afb354f14b53d800da">经济不平等</a></li><li><a href="https://app.notion.com/p/436d45e5266781ddb5fcf93e11434846">不平等与风险</a></li><li><a href="https://app.notion.com/p/436d45e5266781829a24cd02f0511eb2">注意差距</a></li><li><a href="https://app.notion.com/p/436d45e526678192bab5f6bbd4832ea5">为财富税建个模型</a></li><li><a href="https://app.notion.com/p/436d45e526678141a740d392ab55d30d">如何在财富税与所得税之间换算</a></li><li><a href="https://app.notion.com/p/436d45e526678120b1e8d6f4a57484ad">再碎片化</a></li><li><a href="https://app.notion.com/p/436d45e5266781808cd6f36f39cb632d">阶梯之后</a></li><li><a href="https://app.notion.com/p/435d45e5266781018846f4674d52c910">高分辨率社会</a></li><li><a href="https://app.notion.com/p/435d45e52667818fbd2cc7589e7894e2">工会的另一种解释</a></li><li><a href="https://app.notion.com/p/436d45e52667819a9b28d797c3d401c2">界定财产</a></li><li><a href="https://app.notion.com/p/436d45e526678138b694c38a81bd7263">美国制造</a></li><li><a href="https://app.notion.com/p/436d45e5266781daa2bdc403b4f8f748">品牌时代</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-16-pg-s19</guid>
+<pubDate>Sat, 19 Dec 2026 21:20:18 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s19/2026-12-16-pg-s19.mp3" length="49944596" type="audio/mpeg"/>
+<itunes:duration>01:43:56</itunes:duration>
+<itunes:episode>85</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s19.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
