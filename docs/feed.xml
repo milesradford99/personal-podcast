@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Fri, 18 Dec 2026 18:35:08 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 17:07:36 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1150,6 +1150,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-18-01-book65-eichmann-in-jerusalem.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Paul Graham 全集对谈（十七）｜工作、时间与热爱</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-16-pg-s17</link>
+<description>保罗·格雷厄姆全集对谈第十七期，人生与社会篇开篇，一口气聊完他谈工作、时间与热爱的十三篇文章：从《如何做你热爱的事》《什么事对你来说不像工作？》《认真》《当个菜鸟》聊到《如何努力工作》《属于自己的项目》，再从《创造者的日程，管理者的日程》《如何损失时间和金钱》《断开分心》《成瘾性的加速》《东西》落回《我待办清单的最顶端》与《人生苦短》。从周日晚上对周一上班的焦虑切入，聊聊普通人怎么辨别真假工作、守住大块时间、卸掉物欲和分心的沙袋，把有限的人生花在真正重要的事上。</description>
+<content:encoded><![CDATA[<p>保罗·格雷厄姆全集对谈第十七期，人生与社会篇开篇，一口气聊完他谈工作、时间与热爱的十三篇文章：从《如何做你热爱的事》《什么事对你来说不像工作？》《认真》《当个菜鸟》聊到《如何努力工作》《属于自己的项目》，再从《创造者的日程，管理者的日程》《如何损失时间和金钱》《断开分心》《成瘾性的加速》《东西》落回《我待办清单的最顶端》与《人生苦短》。从周日晚上对周一上班的焦虑切入，聊聊普通人怎么辨别真假工作、守住大块时间、卸掉物欲和分心的沙袋，把有限的人生花在真正重要的事上。</p><p>章节</p><ul><li>00:00:00 《如何做你热爱的事》（上）：为什么从小就被教成工作等于受罪</li><li>00:10:04 《如何做你热爱的事》（下）：名望、金钱与找热爱的两条路</li><li>00:20:31 《什么事对你来说不像工作？》：像侦探一样找自己的古怪嗜好</li><li>00:27:44 《认真》：为什么书呆子和天真反而成了杀手锏</li><li>00:36:01 《当个菜鸟》：越觉得自己笨，说明你懂的越多</li><li>00:41:40 《如何努力工作》（上）：努力不是把旋钮拧到十一</li><li>00:49:29 《如何努力工作》（下）：瞄准硬核，以及怎么判断该不该换道</li><li>00:56:54 《属于自己的项目》：滑冰和走路根本不是一回事</li><li>01:05:25 《创造者的日程，管理者的日程》：为什么下午一个会能毁掉一整天</li><li>01:12:31 《如何损失时间和金钱》：比躺平更危险的是假工作</li><li>01:18:03 《断开分心》与《成瘾性的加速》：当世界专门进化来抢你时间</li><li>01:26:06 《东西》：不是你拥有东西，是东西拥有你</li><li>01:33:26 《我待办清单的最顶端》与《人生苦短》：别做齿轮，想做的事别等</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/436d45e52667815ba1f0cab3cd2ff24f">如何做你热爱的事</a></li><li><a href="https://app.notion.com/p/435d45e52667819caa14e29516170105">什么事对你来说不像工作？</a></li><li><a href="https://app.notion.com/p/435d45e52667810c813afda33f3b7c23">如何努力工作</a></li><li><a href="https://app.notion.com/p/435d45e5266781c6a302dabcc9b97a46">属于自己的项目</a></li><li><a href="https://app.notion.com/p/435d45e5266781f8a5c2ecf61b414d8f">创造者的日程，管理者的日程</a></li><li><a href="https://app.notion.com/p/435d45e5266781c1a026c87723f4273d">断开分心</a></li><li><a href="https://app.notion.com/p/435d45e52667814d8427c2c3a815b7b8">我待办清单的最顶端</a></li><li><a href="https://app.notion.com/p/435d45e52667818d8e36f2747d1e571b">人生苦短</a></li><li><a href="https://app.notion.com/p/435d45e526678194ac0af16c2b8607c6">当个菜鸟</a></li><li><a href="https://app.notion.com/p/435d45e5266781fdbd4fc1f5abc52c8e">认真</a></li><li><a href="https://app.notion.com/p/435d45e5266781948ed7d643cc04a4cc">成瘾性的加速</a></li><li><a href="https://app.notion.com/p/435d45e5266781818ffbd65160f741cd">东西</a></li><li><a href="https://app.notion.com/p/435d45e5266781dfbc7ecfc6a6c56f9f">如何损失时间和金钱</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-16-pg-s17</guid>
+<pubDate>Sat, 19 Dec 2026 17:07:36 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s17/2026-12-16-pg-s17.mp3" length="49258133" type="audio/mpeg"/>
+<itunes:duration>01:42:30</itunes:duration>
+<itunes:episode>82</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s17.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
