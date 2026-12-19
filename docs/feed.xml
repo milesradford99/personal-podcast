@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Sat, 19 Dec 2026 21:20:18 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 22:50:22 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1206,6 +1206,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s19.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Paul Graham 全集对谈（二十）｜从众、异端与公共讨论</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-16-pg-s20</link>
+<description>保罗·格雷厄姆全集对谈第二十期（收官篇），一口气聊完他谈公共讨论与社会现实的十七篇文章：从《从众心理的四个象限》《正统特权》《异端》《觉醒主义的起源》，聊到《两种温和派》《一种检测偏见的方法》《网络喷子》《黑粉》，再拆解《新冠疫情与公信力》《潜艇》《笨蛋，是魅力》《魅力与权力》《布拉德利的幽灵》，最后落到两篇死刑文章以及《捐款别限定用途》和《一个能救命的 NFT》。从小区群里没人敢接茬聊起，在吵吵嚷嚷的公共世界里，看清规矩怎么运转、怎么守住独立判断，并把善意花在实在的地方。</description>
+<content:encoded><![CDATA[<p>保罗·格雷厄姆全集对谈第二十期（收官篇），一口气聊完他谈公共讨论与社会现实的十七篇文章：从《从众心理的四个象限》《正统特权》《异端》《觉醒主义的起源》，聊到《两种温和派》《一种检测偏见的方法》《网络喷子》《黑粉》，再拆解《新冠疫情与公信力》《潜艇》《笨蛋，是魅力》《魅力与权力》《布拉德利的幽灵》，最后落到两篇死刑文章以及《捐款别限定用途》和《一个能救命的 NFT》。从小区群里没人敢接茬聊起，在吵吵嚷嚷的公共世界里，看清规矩怎么运转、怎么守住独立判断，并把善意花在实在的地方。</p><p>章节</p><ul><li>00:00:00 《从众心理的四个象限》：群里没人敢接茬，和四种人的叫声</li><li>00:11:14 《正统特权》：看不见的空气，为什么最难讲道理</li><li>00:18:46 《异端》：从牛顿的三条死罪，到职场里的现代异端</li><li>00:27:44 《觉醒主义的起源》（上）：从八十年代校园长出来的第一波</li><li>00:36:40 《觉醒主义的起源》（下）：社交媒体、职业政委与退潮之后</li><li>00:45:50 《两种温和派》与《一种检测偏见的方法》：不靠站队，怎么看世界</li><li>00:53:31 《网络喷子》与《黑粉》：网上放蝙蝠的人，和符号取反的脑残粉</li><li>01:01:56 《新冠疫情与公信力》：潮水退去那一次，谁在裸泳</li><li>01:07:19 《潜艇》：藏在新闻报道底下，那艘安静的大潜艇</li><li>01:15:07 《笨蛋，是魅力》与《魅力与权力》：大选胜负与实干型老板</li><li>01:21:51 《布拉德利的幽灵》：不敢对民调员说出口的真心话</li><li>01:27:10 两篇死刑文：别扯哲学，这是一个小孩都能答上来的问题</li><li>01:34:10 《捐款别限定用途》与《一个能救命的 NFT》：怎么把善意花在刀刃上</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/435d45e5266781808935c89ea07e0e30">从众心理的四个象限</a></li><li><a href="https://app.notion.com/p/435d45e5266781e78a2ad2ba7cb23da5">正统特权</a></li><li><a href="https://app.notion.com/p/435d45e5266781de9a4dc40fcf318d85">异端</a></li><li><a href="https://app.notion.com/p/436d45e526678141b696c818fae0b476">觉醒主义的起源</a></li><li><a href="https://app.notion.com/p/435d45e5266781fe96fac9ac2d059b02">两种温和派</a></li><li><a href="https://app.notion.com/p/435d45e5266781b6be5aeec3912cf545">一种检测偏见的方法</a></li><li><a href="https://app.notion.com/p/435d45e5266781d89680c9a90fbc83c7">网络喷子</a></li><li><a href="https://app.notion.com/p/435d45e526678112be74cd3fb5891c76">黑粉</a></li><li><a href="https://app.notion.com/p/435d45e5266781ed9c40c541cebf0fa8">新冠疫情与公信力</a></li><li><a href="https://app.notion.com/p/436d45e5266781a8921de5a407b8d14e">潜艇</a></li><li><a href="https://app.notion.com/p/436d45e5266781099f43cb0d9a6da464">笨蛋，是魅力</a></li><li><a href="https://app.notion.com/p/435d45e5266781d3bc33d963cc33f275">布拉德利的幽灵</a></li><li><a href="https://app.notion.com/p/435d45e5266781eeac0fffbd7f3cc0e9">魅力与权力</a></li><li><a href="https://app.notion.com/p/435d45e52667811c833ec22f9cbc695d">废除死刑的真正理由</a></li><li><a href="https://app.notion.com/p/435d45e5266781b39bcfcd3123263dbf">今年，我们可以在加州废除死刑</a></li><li><a href="https://app.notion.com/p/435d45e526678180ae0cc0c7527996c2">捐款别限定用途</a></li><li><a href="https://app.notion.com/p/435d45e5266781ac99d8edc406076cb9">一个能救命的 NFT</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-16-pg-s20</guid>
+<pubDate>Sat, 19 Dec 2026 22:50:22 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s20/2026-12-16-pg-s20.mp3" length="48669502" type="audio/mpeg"/>
+<itunes:duration>01:41:17</itunes:duration>
+<itunes:episode>86</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s20.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
