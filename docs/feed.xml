@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Sat, 19 Dec 2026 22:50:22 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 18:42:14 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1220,6 +1220,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s20.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>源码精读｜vLLM 与 SGLang：同样一张显卡，调度器怎么把吞吐榨出十几倍</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-20-01-vllm-sglang-scheduler-radixcache</link>
+<description>从公司拿原生框架跑 H100 显存爆红、算力闲置聊起，一路拆透 vLLM 新版架构与 SGLang 调度器和前缀缓存的底层源码：显存分页与连续批处理、统一词元预算与持久化增量批次表、链式块哈希与压缩基数树的分水岭、缓存感知路由与最长前缀匹配的热点权衡、负数期货占位符零开销重叠调度、业务落地三大线上大坑与 PD 分离边界，以及通用系统架构心法。</description>
+<content:encoded><![CDATA[<p>从公司拿原生框架跑 H100 显存爆红、算力闲置聊起，一路拆透 vLLM 新版架构与 SGLang 调度器和前缀缓存的底层源码：显存分页与连续批处理、统一词元预算与持久化增量批次表、链式块哈希与压缩基数树的分水岭、缓存感知路由与最长前缀匹配的热点权衡、负数期货占位符零开销重叠调度、业务落地三大线上大坑与 PD 分离边界，以及通用系统架构心法。</p><p>章节</p><ul><li>00:00:00 第一章：同样一张卡，为什么自己写推理脚本连人家零头都跑不到</li><li>00:13:34 第二章：推倒重来——vLLM 新版架构为什么敢把跑了两年的核心引擎重写一遍</li><li>00:26:24 第三章：链式哈希块 vs 压缩基数树——前缀缓存的数据结构分水岭</li><li>00:39:35 第四章：向显卡偷回两成时间——SGLang 重叠调度怎么绕过因果死结</li><li>00:52:00 第五章：一行代码烧掉一半显卡钱——业务落地最冤枉的三个线上大坑</li><li>01:05:04 第六章：选型没有银弹——vLLM 新版和 SGLang 怎么挑，背后的生态与基准测试猫腻</li><li>01:16:55 第七章：跳出大模型看系统——从推理引擎源码里带走的三条通用架构心法</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e52667815ebcbbff5bbbca88af">08-vLLM与SGLang推理调度与RadixCache源码精读</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-20-01-vllm-sglang-scheduler-radixcache</guid>
+<pubDate>Sun, 20 Dec 2026 18:42:14 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-20-01-vllm-sglang-scheduler-radixcache/2026-12-20-01-vllm-sglang-scheduler-radixcache.mp3" length="42167946" type="audio/mpeg"/>
+<itunes:duration>01:27:45</itunes:duration>
+<itunes:episode>87</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-20-01-vllm-sglang-scheduler-radixcache.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

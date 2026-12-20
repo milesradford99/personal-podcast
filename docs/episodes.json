@@ -5277,5 +5277,62 @@
       }
     ],
     "published_at": "2026-12-19T22:50:22+00:00"
+  },
+  {
+    "id": "2026-12-20-01-vllm-sglang-scheduler-radixcache",
+    "seq": 87,
+    "title": "源码精读｜vLLM 与 SGLang：同样一张显卡，调度器怎么把吞吐榨出十几倍",
+    "description": "从公司拿原生框架跑 H100 显存爆红、算力闲置聊起，一路拆透 vLLM 新版架构与 SGLang 调度器和前缀缓存的底层源码：显存分页与连续批处理、统一词元预算与持久化增量批次表、链式块哈希与压缩基数树的分水岭、缓存感知路由与最长前缀匹配的热点权衡、负数期货占位符零开销重叠调度、业务落地三大线上大坑与 PD 分离边界，以及通用系统架构心法。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "08-vLLM与SGLang推理调度与RadixCache源码精读",
+        "category": "09-源码精读",
+        "url": "https://app.notion.com/p/423d45e52667815ebcbbff5bbbca88af",
+        "page_id": "423d45e52667815ebcbbff5bbbca88af",
+        "last_edited": "2026-11-25T11:49:04.836Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-20-01-vllm-sglang-scheduler-radixcache/2026-12-20-01-vllm-sglang-scheduler-radixcache.mp3",
+    "bytes": 42167946,
+    "duration": 5265.4,
+    "chapters": [
+      {
+        "title": "第一章：同样一张卡，为什么自己写推理脚本连人家零头都跑不到",
+        "startTime": 0.0,
+        "endTime": 814.1
+      },
+      {
+        "title": "第二章：推倒重来——vLLM 新版架构为什么敢把跑了两年的核心引擎重写一遍",
+        "startTime": 814.1,
+        "endTime": 1584.78
+      },
+      {
+        "title": "第三章：链式哈希块 vs 压缩基数树——前缀缓存的数据结构分水岭",
+        "startTime": 1584.78,
+        "endTime": 2375.62
+      },
+      {
+        "title": "第四章：向显卡偷回两成时间——SGLang 重叠调度怎么绕过因果死结",
+        "startTime": 2375.62,
+        "endTime": 3120.41
+      },
+      {
+        "title": "第五章：一行代码烧掉一半显卡钱——业务落地最冤枉的三个线上大坑",
+        "startTime": 3120.41,
+        "endTime": 3904.78
+      },
+      {
+        "title": "第六章：选型没有银弹——vLLM 新版和 SGLang 怎么挑，背后的生态与基准测试猫腻",
+        "startTime": 3904.78,
+        "endTime": 4615.84
+      },
+      {
+        "title": "第七章：跳出大模型看系统——从推理引擎源码里带走的三条通用架构心法",
+        "startTime": 4615.84,
+        "endTime": 5265.37
+      }
+    ],
+    "published_at": "2026-12-20T18:42:14+00:00"
   }
 ]
