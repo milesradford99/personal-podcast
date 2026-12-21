@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Mon, 21 Dec 2026 18:49:30 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 19:41:53 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1290,6 +1290,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-21-01-book24-great-transformation.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Paul Graham 全集对谈（十六）｜怎样做出了不起的工作</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-16-pg-s16</link>
+<description>保罗·格雷厄姆全集对谈第十六期，完整聊透他关于如何做出了不起工作的十三篇核心文章：从集大成之作《如何做出伟大的工作》和姊妹篇《超线性回报》出发，依次拆解《聪明之外》《天才的公交车票理论》《你脑中的首要念头》《好的拖延与坏的拖延》《边缘的力量》《创造新事物的六条原则》《1.0 版》《对的那种固执》《如何在变化的世界里当专家》，最后落到《何时该做你热爱的事》与《该做什么》。从一本压箱底的大学五年规划聊起，看看普通人怎样找到好奇心、保护注意力、在边缘动手拼凑，并活出自己的创造潜能。</description>
+<content:encoded><![CDATA[<p>保罗·格雷厄姆全集对谈第十六期，完整聊透他关于如何做出了不起工作的十三篇核心文章：从集大成之作《如何做出伟大的工作》和姊妹篇《超线性回报》出发，依次拆解《聪明之外》《天才的公交车票理论》《你脑中的首要念头》《好的拖延与坏的拖延》《边缘的力量》《创造新事物的六条原则》《1.0 版》《对的那种固执》《如何在变化的世界里当专家》，最后落到《何时该做你热爱的事》与《该做什么》。从一本压箱底的大学五年规划聊起，看看普通人怎样找到好奇心、保护注意力、在边缘动手拼凑，并活出自己的创造潜能。</p><p>章节</p><ul><li>00:00:00 《如何做出伟大的工作》（上）：别急着做五年规划，先找让你好奇过头的事</li><li>00:09:31 《如何做出伟大的工作》（下）：真诚、困惑，和只退一步的勇气</li><li>00:18:00 《超线性回报》：一分耕耘一分收获，为什么常常骗了你</li><li>00:25:47 《聪明之外》：那么多聪明人，为什么什么也没发现</li><li>00:32:12 《天才的公交车票理论》：无关利害的痴迷，为什么比野心更管用</li><li>00:39:07 《你脑中的首要念头》：早上洗澡时，你脑子里在转什么</li><li>00:45:29 《好的拖延与坏的拖延》：把待办清单全打勾，可能正是最大的拖延</li><li>00:52:44 《边缘的力量》（上）：为什么好东西总从车库和边缘冒出来</li><li>01:00:40 《边缘的力量》（下）：自己吹玻璃、动手拼凑，和“不合时宜”的夸奖</li><li>01:07:47 《创造新事物的六条原则》与《一点零版》：招致轻蔑的配方，和写四字留一字的草稿</li><li>01:14:21 《对的那种固执》：引擎停不下来，和船舵转不动</li><li>01:20:17 《如何在变化的世界里当专家》：别当旧版世界的专家</li><li>01:26:03 《何时该做你热爱的事》与《该做什么》：追随热爱的边界，和做出好的新东西</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/436d45e5266781238434c980ed559a18">如何做出伟大的工作</a></li><li><a href="https://app.notion.com/p/436d45e5266781868f82fad551ef9599">超线性回报</a></li><li><a href="https://app.notion.com/p/435d45e5266781449da6f52bb578be52">聪明之外</a></li><li><a href="https://app.notion.com/p/435d45e526678185882bc8532ea6468e">天才的公交车票理论</a></li><li><a href="https://app.notion.com/p/435d45e5266781629cbac0f8a21fd6ef">你脑中的首要念头</a></li><li><a href="https://app.notion.com/p/436d45e5266781c987fefa08aad35597">好的拖延与坏的拖延</a></li><li><a href="https://app.notion.com/p/436d45e52667817eb76cfc947cb85268">边缘的力量</a></li><li><a href="https://app.notion.com/p/436d45e52667816e9218cbb44a1f7d27">对的那种固执</a></li><li><a href="https://app.notion.com/p/435d45e526678135bca2e6a98a80bbb5">如何在变化的世界里当专家</a></li><li><a href="https://app.notion.com/p/435d45e52667818baa1fea2716c91a2a">创造新事物的六条原则</a></li><li><a href="https://app.notion.com/p/436d45e52667818da87fcfa207c71c1c">1.0 版</a></li><li><a href="https://app.notion.com/p/436d45e5266781b58825cf6de5c73a8b">何时该做你热爱的事</a></li><li><a href="https://app.notion.com/p/436d45e5266781d09912f95d3eb93d84">该做什么</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-16-pg-s16</guid>
+<pubDate>Mon, 21 Dec 2026 19:41:53 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s16/2026-12-16-pg-s16.mp3" length="45322179" type="audio/mpeg"/>
+<itunes:duration>01:34:19</itunes:duration>
+<itunes:episode>92</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s16.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
