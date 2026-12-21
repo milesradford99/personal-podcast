@@ -1,0 +1,71 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s15/2026-12-16-pg-s15.mp3",
+  "bytes": 46227584,
+  "duration": 5772.2,
+  "chapters": [
+    {
+      "title": "《如何独立思考》（上）：嘴上都说自己独立，其实全在随大流",
+      "startTime": 0.0,
+      "endTime": 624.83
+    },
+    {
+      "title": "《如何独立思考》（下）与《时髦的问题》：三块肌肉，和没人看的金矿",
+      "startTime": 624.83,
+      "endTime": 1099.69
+    },
+    {
+      "title": "《不能说的话》（上）：坐时间机器回去，你先得管住嘴",
+      "startTime": 1099.69,
+      "endTime": 1621.55
+    },
+    {
+      "title": "《不能说的话》（下）与《让你的身份认同小一点》：思想紧闭，标签越少越清醒",
+      "startTime": 1621.55,
+      "endTime": 2113.48
+    },
+    {
+      "title": "《两种评判》：被拒的时候，对方其实不是法官",
+      "startTime": 2113.48,
+      "endTime": 2448.19
+    },
+    {
+      "title": "《世上有没有好品味这回事？》与《艺术何以为好》：品味真的纯主观吗？",
+      "startTime": 2448.19,
+      "endTime": 2971.68
+    },
+    {
+      "title": "《创造者的品味》（上）：做东西的人，怎么认出什么是好的",
+      "startTime": 2971.68,
+      "endTime": 3478.31
+    },
+    {
+      "title": "《创造者的品味》（下）：重做、奇特、佛罗伦萨，和对丑的不忍",
+      "startTime": 3478.31,
+      "endTime": 3968.04
+    },
+    {
+      "title": "《模仿你喜欢的东西》：别模仿让你“觉得厉害”的东西",
+      "startTime": 3968.04,
+      "endTime": 4392.8
+    },
+    {
+      "title": "《你（想要）* 想要的东西》：你到底能不能控制自己的欲望？",
+      "startTime": 4392.8,
+      "endTime": 4734.17
+    },
+    {
+      "title": "《怎样做哲学》：两千五百年，怎么大多在跟词语打架？",
+      "startTime": 4734.17,
+      "endTime": 5290.35
+    },
+    {
+      "title": "《做个有智慧的人值得吗？》：智慧是平均分，聪明是尖峰",
+      "startTime": 5290.35,
+      "endTime": 5772.22
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "1afea46b3ac01d04cf5ff52c767f4291913f8e3a144faf51ae3e85d0c9fccaff",
+  "rendered_at": "2026-12-21T17:53:16+00:00"
+}
