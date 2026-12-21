@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Mon, 21 Dec 2026 17:54:12 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 18:49:30 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1276,6 +1276,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s15.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜24《大转型》：市场不是自然长出来的，而是国家硬造出来的</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-21-01-book24-great-transformation</link>
+<description>一百本书系列深度精读卡尔·波兰尼《大转型》。从“没办法这是市场规律”聊起，拆解全国市场如何由国家硬造出来、经济原本如何嵌入社会、劳动力土地货币三种虚拟商品与数字时代的第四种，并用布劳格与艾肯格林的现代经济史实证重估斯品汉姆兰与金本位崩溃，最后回到中国现实与哈耶克的终极对决。</description>
+<content:encoded><![CDATA[<p>一百本书系列深度精读卡尔·波兰尼《大转型》。从“没办法这是市场规律”聊起，拆解全国市场如何由国家硬造出来、经济原本如何嵌入社会、劳动力土地货币三种虚拟商品与数字时代的第四种，并用布劳格与艾肯格林的现代经济史实证重估斯品汉姆兰与金本位崩溃，最后回到中国现实与哈耶克的终极对决。</p><p>章节</p><ul><li>00:00:00 第一章：市场不是自然长出来的，而是国家硬造出来的</li><li>00:13:29 第二章：经济原本“嵌入”在社会里，而不是反过来</li><li>00:24:22 第三章：三种“虚拟商品”与数字时代的第四种</li><li>00:35:38 第四章：斯品汉姆兰、山羊与狗，以及波兰尼有没有看错历史</li><li>00:50:16 第五章：安居还是改良，变化的速度本身就是生死问题</li><li>01:01:04 第六章：双重运动、金本位与“黄金枷锁”，十九世纪文明怎么拧断的</li><li>01:16:03 第七章：中国现实的灰度、寻租陷阱与哈耶克的终极反击</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e526678127bd3ae85b87355b99">24 大转型：我们时代的政治与经济起源</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-21-01-book24-great-transformation</guid>
+<pubDate>Mon, 21 Dec 2026 18:49:30 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-21-01-book24-great-transformation/2026-12-21-01-book24-great-transformation.mp3" length="41781019" type="audio/mpeg"/>
+<itunes:duration>01:26:57</itunes:duration>
+<itunes:episode>91</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-21-01-book24-great-transformation.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

@@ -5749,5 +5749,60 @@
       }
     ],
     "published_at": "2026-12-21T17:54:12+00:00"
+  },
+  {
+    "id": "2026-12-21-01-book24-great-transformation",
+    "seq": 91,
+    "title": "100本书｜24《大转型》：市场不是自然长出来的，而是国家硬造出来的",
+    "description": "一百本书系列深度精读卡尔·波兰尼《大转型》。从“没办法这是市场规律”聊起，拆解全国市场如何由国家硬造出来、经济原本如何嵌入社会、劳动力土地货币三种虚拟商品与数字时代的第四种，并用布劳格与艾肯格林的现代经济史实证重估斯品汉姆兰与金本位崩溃，最后回到中国现实与哈耶克的终极对决。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "24 大转型：我们时代的政治与经济起源",
+        "url": "https://app.notion.com/p/419d45e526678127bd3ae85b87355b99",
+        "last_edited": "2026-11-21T07:03:38.514Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-21-01-book24-great-transformation/2026-12-21-01-book24-great-transformation.mp3",
+    "bytes": 41781019,
+    "duration": 5217.1,
+    "chapters": [
+      {
+        "title": "第一章：市场不是自然长出来的，而是国家硬造出来的",
+        "startTime": 0.0,
+        "endTime": 809.08
+      },
+      {
+        "title": "第二章：经济原本“嵌入”在社会里，而不是反过来",
+        "startTime": 809.08,
+        "endTime": 1462.15
+      },
+      {
+        "title": "第三章：三种“虚拟商品”与数字时代的第四种",
+        "startTime": 1462.15,
+        "endTime": 2138.75
+      },
+      {
+        "title": "第四章：斯品汉姆兰、山羊与狗，以及波兰尼有没有看错历史",
+        "startTime": 2138.75,
+        "endTime": 3016.29
+      },
+      {
+        "title": "第五章：安居还是改良，变化的速度本身就是生死问题",
+        "startTime": 3016.29,
+        "endTime": 3664.58
+      },
+      {
+        "title": "第六章：双重运动、金本位与“黄金枷锁”，十九世纪文明怎么拧断的",
+        "startTime": 3664.58,
+        "endTime": 4563.78
+      },
+      {
+        "title": "第七章：中国现实的灰度、寻租陷阱与哈耶克的终极反击",
+        "startTime": 4563.78,
+        "endTime": 5217.08
+      }
+    ],
+    "published_at": "2026-12-21T18:49:30+00:00"
   }
 ]
