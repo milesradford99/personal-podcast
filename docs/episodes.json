@@ -5479,5 +5479,140 @@
       }
     ],
     "published_at": "2026-12-21T15:00:57+00:00"
+  },
+  {
+    "id": "2026-12-16-pg-s14",
+    "seq": 89,
+    "title": "Paul Graham 全集对谈（十四）｜新想法从哪里冒出来",
+    "description": "保罗·格雷厄姆全集对谈第十四期，完整聊透他讲思考、发现与公共讨论的十二篇文章：从《如何获得新想法》《疯狂的新想法》《新意与异端》《既普遍又出人意料》《外星真理》，聊到《你是怎么知道的》《早期作品》《发现的风险》《看见随机》，再到《说服，或者发现》《后媒介时代的出版》和流传最广的《如何表达不同意见》。主线很贴近日常：公司头脑风暴憋不出点子时，真正的新想法究竟是从哪里冒出来的，又怎么熬过最初的粗糙与反对。",
+    "format": "双人对谈",
+    "sources": [
+      {
+        "title": "如何获得新想法",
+        "url": "https://app.notion.com/p/435d45e52667811ba798d096ace82b82",
+        "last_edited": "2026-12-13T20:56:13.933Z"
+      },
+      {
+        "title": "疯狂的新想法",
+        "url": "https://app.notion.com/p/435d45e526678165bae3e5edbdb744fc",
+        "last_edited": "2026-12-13T20:29:50.047Z"
+      },
+      {
+        "title": "新意与异端",
+        "url": "https://app.notion.com/p/435d45e52667814db8b4cdb99d5849f4",
+        "last_edited": "2026-12-13T15:43:41.493Z"
+      },
+      {
+        "title": "既普遍又出人意料",
+        "url": "https://app.notion.com/p/435d45e5266781a4b46afedec804670b",
+        "last_edited": "2026-12-13T15:38:33.851Z"
+      },
+      {
+        "title": "外星真理",
+        "url": "https://app.notion.com/p/435d45e52667819ab44af3d0aa11a0f8",
+        "last_edited": "2026-12-13T18:14:02.383Z"
+      },
+      {
+        "title": "说服，或者发现",
+        "url": "https://app.notion.com/p/435d45e526678130ae94f7da8b9abe3e",
+        "last_edited": "2026-12-13T15:51:48.414Z"
+      },
+      {
+        "title": "后媒介时代的出版",
+        "url": "https://app.notion.com/p/435d45e5266781a69568c45758373076",
+        "last_edited": "2026-12-13T15:56:48.607Z"
+      },
+      {
+        "title": "你是怎么知道的",
+        "url": "https://app.notion.com/p/435d45e526678117bb3eef7540d6674e",
+        "last_edited": "2026-12-13T16:23:09.818Z"
+      },
+      {
+        "title": "早期作品",
+        "url": "https://app.notion.com/p/435d45e5266781e2a760c407a9f88613",
+        "last_edited": "2026-12-13T21:05:48.983Z"
+      },
+      {
+        "title": "发现的风险",
+        "url": "https://app.notion.com/p/435d45e5266781538032d366cdad0fa4",
+        "last_edited": "2026-12-13T21:20:35.275Z"
+      },
+      {
+        "title": "看见随机",
+        "url": "https://app.notion.com/p/435d45e5266781b99690ccb04a2e53cb",
+        "last_edited": "2026-12-13T23:42:17.745Z"
+      },
+      {
+        "title": "如何表达不同意见",
+        "url": "https://app.notion.com/p/435d45e526678185a49fcded6d72b13f",
+        "last_edited": "2026-12-13T23:25:57.251Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s14/2026-12-16-pg-s14.mp3",
+    "bytes": 45270693,
+    "duration": 5652.8,
+    "chapters": [
+      {
+        "title": "《如何获得新想法》：头脑风暴憋不出来，去知识边缘找空隙",
+        "startTime": 0.0,
+        "endTime": 425.68
+      },
+      {
+        "title": "《疯狂的新想法》：专家说了一句荒唐话，千万别急着反驳",
+        "startTime": 425.68,
+        "endTime": 983.95
+      },
+      {
+        "title": "《新意与异端》：错误假设周围的死区，反而是矿藏",
+        "startTime": 983.95,
+        "endTime": 1317.01
+      },
+      {
+        "title": "《既普遍又出人意料》：太阳底下几乎没新事，但乘数大得吓人",
+        "startTime": 1317.01,
+        "endTime": 1756.17
+      },
+      {
+        "title": "《外星真理》：如果宇宙别处有智慧生命，我们会共享什么",
+        "startTime": 1756.17,
+        "endTime": 2203.59
+      },
+      {
+        "title": "《你是怎么知道的》：大脑是个丢了源代码的已编译程序",
+        "startTime": 2203.59,
+        "endTime": 2654.47
+      },
+      {
+        "title": "《早期作品》：把刚起头的烂草稿，熬成丑小鸭变天鹅",
+        "startTime": 2654.47,
+        "endTime": 3322.65
+      },
+      {
+        "title": "《发现的风险》：牛顿下了三个赌注，炼金术当时也很像大事",
+        "startTime": 3322.65,
+        "endTime": 3624.92
+      },
+      {
+        "title": "《看见随机》：室友吃了你的蛋糕，多半只是他饿了",
+        "startTime": 3624.92,
+        "endTime": 4032.9
+      },
+      {
+        "title": "《说服，或者发现》：文章里加一勺糖，慢慢就开始骗自己了",
+        "startTime": 4032.9,
+        "endTime": 4537.57
+      },
+      {
+        "title": "《后媒介时代的出版》：出版商从来卖的不是内容，是给纸加价",
+        "startTime": 4537.57,
+        "endTime": 5087.45
+      },
+      {
+        "title": "《如何表达不同意见》：从谩骂到驳倒核心，往上爬人会更快乐",
+        "startTime": 5087.45,
+        "endTime": 5652.8
+      }
+    ],
+    "published_at": "2026-12-21T16:27:05+00:00"
   }
 ]

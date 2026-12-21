@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Mon, 21 Dec 2026 15:00:57 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 16:27:05 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1248,6 +1248,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s13.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Paul Graham 全集对谈（十四）｜新想法从哪里冒出来</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-16-pg-s14</link>
+<description>保罗·格雷厄姆全集对谈第十四期，完整聊透他讲思考、发现与公共讨论的十二篇文章：从《如何获得新想法》《疯狂的新想法》《新意与异端》《既普遍又出人意料》《外星真理》，聊到《你是怎么知道的》《早期作品》《发现的风险》《看见随机》，再到《说服，或者发现》《后媒介时代的出版》和流传最广的《如何表达不同意见》。主线很贴近日常：公司头脑风暴憋不出点子时，真正的新想法究竟是从哪里冒出来的，又怎么熬过最初的粗糙与反对。</description>
+<content:encoded><![CDATA[<p>保罗·格雷厄姆全集对谈第十四期，完整聊透他讲思考、发现与公共讨论的十二篇文章：从《如何获得新想法》《疯狂的新想法》《新意与异端》《既普遍又出人意料》《外星真理》，聊到《你是怎么知道的》《早期作品》《发现的风险》《看见随机》，再到《说服，或者发现》《后媒介时代的出版》和流传最广的《如何表达不同意见》。主线很贴近日常：公司头脑风暴憋不出点子时，真正的新想法究竟是从哪里冒出来的，又怎么熬过最初的粗糙与反对。</p><p>章节</p><ul><li>00:00:00 《如何获得新想法》：头脑风暴憋不出来，去知识边缘找空隙</li><li>00:07:05 《疯狂的新想法》：专家说了一句荒唐话，千万别急着反驳</li><li>00:16:23 《新意与异端》：错误假设周围的死区，反而是矿藏</li><li>00:21:57 《既普遍又出人意料》：太阳底下几乎没新事，但乘数大得吓人</li><li>00:29:16 《外星真理》：如果宇宙别处有智慧生命，我们会共享什么</li><li>00:36:43 《你是怎么知道的》：大脑是个丢了源代码的已编译程序</li><li>00:44:14 《早期作品》：把刚起头的烂草稿，熬成丑小鸭变天鹅</li><li>00:55:22 《发现的风险》：牛顿下了三个赌注，炼金术当时也很像大事</li><li>01:00:24 《看见随机》：室友吃了你的蛋糕，多半只是他饿了</li><li>01:07:12 《说服，或者发现》：文章里加一勺糖，慢慢就开始骗自己了</li><li>01:15:37 《后媒介时代的出版》：出版商从来卖的不是内容，是给纸加价</li><li>01:24:47 《如何表达不同意见》：从谩骂到驳倒核心，往上爬人会更快乐</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/435d45e52667811ba798d096ace82b82">如何获得新想法</a></li><li><a href="https://app.notion.com/p/435d45e526678165bae3e5edbdb744fc">疯狂的新想法</a></li><li><a href="https://app.notion.com/p/435d45e52667814db8b4cdb99d5849f4">新意与异端</a></li><li><a href="https://app.notion.com/p/435d45e5266781a4b46afedec804670b">既普遍又出人意料</a></li><li><a href="https://app.notion.com/p/435d45e52667819ab44af3d0aa11a0f8">外星真理</a></li><li><a href="https://app.notion.com/p/435d45e526678130ae94f7da8b9abe3e">说服，或者发现</a></li><li><a href="https://app.notion.com/p/435d45e5266781a69568c45758373076">后媒介时代的出版</a></li><li><a href="https://app.notion.com/p/435d45e526678117bb3eef7540d6674e">你是怎么知道的</a></li><li><a href="https://app.notion.com/p/435d45e5266781e2a760c407a9f88613">早期作品</a></li><li><a href="https://app.notion.com/p/435d45e5266781538032d366cdad0fa4">发现的风险</a></li><li><a href="https://app.notion.com/p/435d45e5266781b99690ccb04a2e53cb">看见随机</a></li><li><a href="https://app.notion.com/p/435d45e526678185a49fcded6d72b13f">如何表达不同意见</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-16-pg-s14</guid>
+<pubDate>Mon, 21 Dec 2026 16:27:05 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s14/2026-12-16-pg-s14.mp3" length="45270693" type="audio/mpeg"/>
+<itunes:duration>01:34:12</itunes:duration>
+<itunes:episode>89</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s14.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
