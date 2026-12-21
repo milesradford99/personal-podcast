@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Mon, 21 Dec 2026 16:27:05 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 17:54:12 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1262,6 +1262,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s14.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Paul Graham 全集对谈（十五）｜独立思考与品味</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-16-pg-s15</link>
+<description>保罗·格雷厄姆全集对谈第十五期，聊完他关于独立思考、品味与哲学的十二篇文章：从《如何独立思考》《时髦的问题》《不能说的话》《让你的身份认同小一点》《两种评判》，一路聊到《世上有没有好品味这回事？》《艺术何以为好》《创造者的品味》《模仿你喜欢的东西》，再收束到《你（想要）* 想要的东西》《怎样做哲学》与《做个有智慧的人值得吗？》。主线是一个日常困惑：人人嘴上都说自己独立思考、品味纯主观，可怎么才能真的看清什么是好的、什么才是自己想要的。</description>
+<content:encoded><![CDATA[<p>保罗·格雷厄姆全集对谈第十五期，聊完他关于独立思考、品味与哲学的十二篇文章：从《如何独立思考》《时髦的问题》《不能说的话》《让你的身份认同小一点》《两种评判》，一路聊到《世上有没有好品味这回事？》《艺术何以为好》《创造者的品味》《模仿你喜欢的东西》，再收束到《你（想要）* 想要的东西》《怎样做哲学》与《做个有智慧的人值得吗？》。主线是一个日常困惑：人人嘴上都说自己独立思考、品味纯主观，可怎么才能真的看清什么是好的、什么才是自己想要的。</p><p>章节</p><ul><li>00:00:00 《如何独立思考》（上）：嘴上都说自己独立，其实全在随大流</li><li>00:10:24 《如何独立思考》（下）与《时髦的问题》：三块肌肉，和没人看的金矿</li><li>00:18:19 《不能说的话》（上）：坐时间机器回去，你先得管住嘴</li><li>00:27:01 《不能说的话》（下）与《让你的身份认同小一点》：思想紧闭，标签越少越清醒</li><li>00:35:13 《两种评判》：被拒的时候，对方其实不是法官</li><li>00:40:48 《世上有没有好品味这回事？》与《艺术何以为好》：品味真的纯主观吗？</li><li>00:49:31 《创造者的品味》（上）：做东西的人，怎么认出什么是好的</li><li>00:57:58 《创造者的品味》（下）：重做、奇特、佛罗伦萨，和对丑的不忍</li><li>01:06:08 《模仿你喜欢的东西》：别模仿让你“觉得厉害”的东西</li><li>01:13:12 《你（想要）* 想要的东西》：你到底能不能控制自己的欲望？</li><li>01:18:54 《怎样做哲学》：两千五百年，怎么大多在跟词语打架？</li><li>01:28:10 《做个有智慧的人值得吗？》：智慧是平均分，聪明是尖峰</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/435d45e52667810f9ba1e0887475d85b">如何独立思考</a></li><li><a href="https://app.notion.com/p/436d45e5266781cba3f8f0bb21c77131">不能说的话</a></li><li><a href="https://app.notion.com/p/435d45e5266781738cccd12ab6ab1fdf">让你的身份认同小一点</a></li><li><a href="https://app.notion.com/p/435d45e526678144b771cada0d7a09fc">时髦的问题</a></li><li><a href="https://app.notion.com/p/435d45e5266781df9fe6ecfe969056e0">两种评判</a></li><li><a href="https://app.notion.com/p/435d45e526678170b0f8db24c5643a86">世上有没有好品味这回事？</a></li><li><a href="https://app.notion.com/p/436d45e5266781e0ad85d12e816113f7">创造者的品味</a></li><li><a href="https://app.notion.com/p/436d45e5266781a18865e8468c27f458">艺术何以为好</a></li><li><a href="https://app.notion.com/p/436d45e52667814cbfb7cc9ef2af8796">模仿你喜欢的东西</a></li><li><a href="https://app.notion.com/p/435d45e526678167bc2bd5c26fa8002d">你（想要）* 想要的东西</a></li><li><a href="https://app.notion.com/p/436d45e526678132bfddfcec4b4ba736">怎样做哲学</a></li><li><a href="https://app.notion.com/p/436d45e5266781a1865ddbf9801ad9f0">做个有智慧的人值得吗？</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-16-pg-s15</guid>
+<pubDate>Mon, 21 Dec 2026 17:54:12 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s15/2026-12-16-pg-s15.mp3" length="46227584" type="audio/mpeg"/>
+<itunes:duration>01:36:12</itunes:duration>
+<itunes:episode>90</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s15.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
