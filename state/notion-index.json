@@ -1312,8 +1312,14 @@
       "title": "24 大转型：我们时代的政治与经济起源",
       "category": "100 books / 模块二 系统、博弈与全球结构",
       "url": "https://app.notion.com/p/419d45e526678127bd3ae85b87355b99",
-      "last_edited": "2026-11-21T07:03:00Z",
-      "episodes": []
+      "last_edited": "2026-11-21T07:03:38.514Z",
+      "episodes": [
+        {
+          "id": "2026-12-21-01-book24-great-transformation",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-21T07:03:38.514Z"
+        }
+      ]
     },
     "419d45e526678189aceef7b3a3b43be2": {
       "title": "27 漫长的20世纪：金钱、权力与我们社会的根源",
@@ -4009,6 +4015,13 @@
       "category": "100 books / 模块七 人机边界与价值锚点",
       "url": "https://app.notion.com/p/419d45e526678133b787e88370885fad",
       "last_edited": "2026-11-24T08:49:00Z",
+      "episodes": []
+    },
+    "431d45e5266781a6bee0dd98c39ce2db": {
+      "title": "LULU 露露乐蒙：2026 财年三季报，下调全年收入指引，宣布退出鞋类",
+      "category": "定时报告归档 / 定时报告库",
+      "url": "https://app.notion.com/p/431d45e5266781a6bee0dd98c39ce2db",
+      "last_edited": "2026-12-09T14:10:47.941Z",
       "episodes": []
     }
   },
