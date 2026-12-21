@@ -5334,5 +5334,150 @@
       }
     ],
     "published_at": "2026-12-20T18:42:14+00:00"
+  },
+  {
+    "id": "2026-12-16-pg-s13",
+    "seq": 88,
+    "title": "Paul Graham 全集对谈（十三）｜怎样把文章写好",
+    "description": "保罗·格雷厄姆全集对谈第十三期，进入思考篇第一集，一口气聊完他谈写作与思考的十三篇文章：从 AI 时代的《会写的人与不会写的人》《为什么非读不可》《把想法写成文字》《写作与演讲》，到拆解学校作文宿醉的《随笔的时代》与《“N 件事”式清单文》，再到文风与手艺的《写得简单些》《像说话一样写作》《好的文字》《写作，简而言之》，最后深入《如何写出有用的文章》《最好的文章》与《文章领域的形状》。主线是一个真问题：当 AI 可以一键写出工整漂亮的复盘，为什么我们依然必须自己动笔，又该怎样通过写作发现真正的新想法。",
+    "format": "双人对谈",
+    "sources": [
+      {
+        "title": "好的文字",
+        "url": "https://app.notion.com/p/436d45e5266781ba9aa5ed8d12775ad7",
+        "last_edited": "2026-12-14T13:54:41.045Z"
+      },
+      {
+        "title": "写得简单些",
+        "url": "https://app.notion.com/p/435d45e5266781128f5bc958ddf54220",
+        "last_edited": "2026-12-13T15:28:45.684Z"
+      },
+      {
+        "title": "像说话一样写作",
+        "url": "https://app.notion.com/p/435d45e5266781ccb4dcfe9e978941b3",
+        "last_edited": "2026-12-13T15:40:56.816Z"
+      },
+      {
+        "title": "写作，简而言之",
+        "url": "https://app.notion.com/p/435d45e526678114876fee44f642b625",
+        "last_edited": "2026-12-13T17:00:15.272Z"
+      },
+      {
+        "title": "把想法写成文字",
+        "url": "https://app.notion.com/p/435d45e5266781f68ca1e644cb35af3e",
+        "last_edited": "2026-12-13T20:24:34.317Z"
+      },
+      {
+        "title": "写作与演讲",
+        "url": "https://app.notion.com/p/436d45e5266781d6a6d6cbc443e30cf9",
+        "last_edited": "2026-12-14T02:04:15.504Z"
+      },
+      {
+        "title": "会写的人与不会写的人",
+        "url": "https://app.notion.com/p/436d45e5266781a59ddbeafc8e59a9c1",
+        "last_edited": "2026-12-14T13:29:23.489Z"
+      },
+      {
+        "title": "为什么非读不可",
+        "url": "https://app.notion.com/p/435d45e5266781a2aff7ec7f182308bb",
+        "last_edited": "2026-12-13T20:24:34.317Z"
+      },
+      {
+        "title": "如何写出有用的文章",
+        "url": "https://app.notion.com/p/435d45e5266781e78b28ccb63adcb84b",
+        "last_edited": "2026-12-13T22:01:00.965Z"
+      },
+      {
+        "title": "最好的文章",
+        "url": "https://app.notion.com/p/436d45e52667819eb5e5d2fea80ca03d",
+        "last_edited": "2026-12-14T14:14:30.469Z"
+      },
+      {
+        "title": "随笔的时代",
+        "url": "https://app.notion.com/p/436d45e52667817f9834e1534da135bf",
+        "last_edited": "2026-12-14T08:49:09.394Z"
+      },
+      {
+        "title": "文章领域的形状",
+        "url": "https://app.notion.com/p/436d45e5266781718ca7e82326b230f4",
+        "last_edited": "2026-12-14T13:29:23.489Z"
+      },
+      {
+        "title": "“N 件事”式清单文",
+        "url": "https://app.notion.com/p/435d45e52667817ca689e40977fac732",
+        "last_edited": "2026-12-13T15:54:23.597Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s13/2026-12-16-pg-s13.mp3",
+    "bytes": 49635167,
+    "duration": 6197.8,
+    "chapters": [
+      {
+        "title": "《会写的人与不会写的人》与《为什么非读不可》：AI 替你写完复盘以后",
+        "startTime": 0.0,
+        "endTime": 536.35
+      },
+      {
+        "title": "《把想法写成文字》：脑子里想明白，怎么一写就散架",
+        "startTime": 536.35,
+        "endTime": 1018.65
+      },
+      {
+        "title": "《写作与演讲》：听完一场热烈的演讲，怎么啥也没记住",
+        "startTime": 1018.65,
+        "endTime": 1472.89
+      },
+      {
+        "title": "《随笔的时代》（上）：学校里的议论文，原来是七百年前的误会",
+        "startTime": 1472.89,
+        "endTime": 1998.75
+      },
+      {
+        "title": "《随笔的时代》（下）：像河流一样写，顺着意外往下挖",
+        "startTime": 1998.75,
+        "endTime": 2541.17
+      },
+      {
+        "title": "《“N 件事”式清单文》：为什么“七大秘诀”这种清单文这么好读",
+        "startTime": 2541.17,
+        "endTime": 2983.69
+      },
+      {
+        "title": "《写得简单些》与《像说话一样写作》：写得简单点，像跟朋友聊天那样",
+        "startTime": 2983.69,
+        "endTime": 3415.77
+      },
+      {
+        "title": "《好的文字》：读起来顺耳的句子，真就更容易对吗",
+        "startTime": 3415.77,
+        "endTime": 3921.93
+      },
+      {
+        "title": "《写作，简而言之》：六十七分钟回出来的写作清单",
+        "startTime": 3921.93,
+        "endTime": 4330.49
+      },
+      {
+        "title": "《如何写出有用的文章》（上）：有用的文章，靠四个数相乘",
+        "startTime": 4330.49,
+        "endTime": 4761.87
+      },
+      {
+        "title": "《如何写出有用的文章》（下）：写得越有用，越容易把人惹毛",
+        "startTime": 4761.87,
+        "endTime": 5230.6
+      },
+      {
+        "title": "《最好的文章》（上）：写文章到底怎么“找问题”",
+        "startTime": 5230.6,
+        "endTime": 5745.73
+      },
+      {
+        "title": "《最好的文章》（下）与《文章领域的形状》：好文章能永恒吗？以及写给谁看",
+        "startTime": 5745.73,
+        "endTime": 6197.78
+      }
+    ],
+    "published_at": "2026-12-21T15:00:57+00:00"
   }
 ]

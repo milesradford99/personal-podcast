@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Sun, 20 Dec 2026 18:42:14 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 15:00:57 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1234,6 +1234,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-20-01-vllm-sglang-scheduler-radixcache.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Paul Graham 全集对谈（十三）｜怎样把文章写好</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-16-pg-s13</link>
+<description>保罗·格雷厄姆全集对谈第十三期，进入思考篇第一集，一口气聊完他谈写作与思考的十三篇文章：从 AI 时代的《会写的人与不会写的人》《为什么非读不可》《把想法写成文字》《写作与演讲》，到拆解学校作文宿醉的《随笔的时代》与《“N 件事”式清单文》，再到文风与手艺的《写得简单些》《像说话一样写作》《好的文字》《写作，简而言之》，最后深入《如何写出有用的文章》《最好的文章》与《文章领域的形状》。主线是一个真问题：当 AI 可以一键写出工整漂亮的复盘，为什么我们依然必须自己动笔，又该怎样通过写作发现真正的新想法。</description>
+<content:encoded><![CDATA[<p>保罗·格雷厄姆全集对谈第十三期，进入思考篇第一集，一口气聊完他谈写作与思考的十三篇文章：从 AI 时代的《会写的人与不会写的人》《为什么非读不可》《把想法写成文字》《写作与演讲》，到拆解学校作文宿醉的《随笔的时代》与《“N 件事”式清单文》，再到文风与手艺的《写得简单些》《像说话一样写作》《好的文字》《写作，简而言之》，最后深入《如何写出有用的文章》《最好的文章》与《文章领域的形状》。主线是一个真问题：当 AI 可以一键写出工整漂亮的复盘，为什么我们依然必须自己动笔，又该怎样通过写作发现真正的新想法。</p><p>章节</p><ul><li>00:00:00 《会写的人与不会写的人》与《为什么非读不可》：AI 替你写完复盘以后</li><li>00:08:56 《把想法写成文字》：脑子里想明白，怎么一写就散架</li><li>00:16:58 《写作与演讲》：听完一场热烈的演讲，怎么啥也没记住</li><li>00:24:32 《随笔的时代》（上）：学校里的议论文，原来是七百年前的误会</li><li>00:33:18 《随笔的时代》（下）：像河流一样写，顺着意外往下挖</li><li>00:42:21 《“N 件事”式清单文》：为什么“七大秘诀”这种清单文这么好读</li><li>00:49:43 《写得简单些》与《像说话一样写作》：写得简单点，像跟朋友聊天那样</li><li>00:56:55 《好的文字》：读起来顺耳的句子，真就更容易对吗</li><li>01:05:21 《写作，简而言之》：六十七分钟回出来的写作清单</li><li>01:12:10 《如何写出有用的文章》（上）：有用的文章，靠四个数相乘</li><li>01:19:21 《如何写出有用的文章》（下）：写得越有用，越容易把人惹毛</li><li>01:27:10 《最好的文章》（上）：写文章到底怎么“找问题”</li><li>01:35:45 《最好的文章》（下）与《文章领域的形状》：好文章能永恒吗？以及写给谁看</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/436d45e5266781ba9aa5ed8d12775ad7">好的文字</a></li><li><a href="https://app.notion.com/p/435d45e5266781128f5bc958ddf54220">写得简单些</a></li><li><a href="https://app.notion.com/p/435d45e5266781ccb4dcfe9e978941b3">像说话一样写作</a></li><li><a href="https://app.notion.com/p/435d45e526678114876fee44f642b625">写作，简而言之</a></li><li><a href="https://app.notion.com/p/435d45e5266781f68ca1e644cb35af3e">把想法写成文字</a></li><li><a href="https://app.notion.com/p/436d45e5266781d6a6d6cbc443e30cf9">写作与演讲</a></li><li><a href="https://app.notion.com/p/436d45e5266781a59ddbeafc8e59a9c1">会写的人与不会写的人</a></li><li><a href="https://app.notion.com/p/435d45e5266781a2aff7ec7f182308bb">为什么非读不可</a></li><li><a href="https://app.notion.com/p/435d45e5266781e78b28ccb63adcb84b">如何写出有用的文章</a></li><li><a href="https://app.notion.com/p/436d45e52667819eb5e5d2fea80ca03d">最好的文章</a></li><li><a href="https://app.notion.com/p/436d45e52667817f9834e1534da135bf">随笔的时代</a></li><li><a href="https://app.notion.com/p/436d45e5266781718ca7e82326b230f4">文章领域的形状</a></li><li><a href="https://app.notion.com/p/435d45e52667817ca689e40977fac732">“N 件事”式清单文</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-16-pg-s13</guid>
+<pubDate>Mon, 21 Dec 2026 15:00:57 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s13/2026-12-16-pg-s13.mp3" length="49635167" type="audio/mpeg"/>
+<itunes:duration>01:43:17</itunes:duration>
+<itunes:episode>88</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s13.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
