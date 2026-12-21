@@ -1,0 +1,71 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-16-pg-s14/2026-12-16-pg-s14.mp3",
+  "bytes": 45270693,
+  "duration": 5652.8,
+  "chapters": [
+    {
+      "title": "《如何获得新想法》：头脑风暴憋不出来，去知识边缘找空隙",
+      "startTime": 0.0,
+      "endTime": 425.68
+    },
+    {
+      "title": "《疯狂的新想法》：专家说了一句荒唐话，千万别急着反驳",
+      "startTime": 425.68,
+      "endTime": 983.95
+    },
+    {
+      "title": "《新意与异端》：错误假设周围的死区，反而是矿藏",
+      "startTime": 983.95,
+      "endTime": 1317.01
+    },
+    {
+      "title": "《既普遍又出人意料》：太阳底下几乎没新事，但乘数大得吓人",
+      "startTime": 1317.01,
+      "endTime": 1756.17
+    },
+    {
+      "title": "《外星真理》：如果宇宙别处有智慧生命，我们会共享什么",
+      "startTime": 1756.17,
+      "endTime": 2203.59
+    },
+    {
+      "title": "《你是怎么知道的》：大脑是个丢了源代码的已编译程序",
+      "startTime": 2203.59,
+      "endTime": 2654.47
+    },
+    {
+      "title": "《早期作品》：把刚起头的烂草稿，熬成丑小鸭变天鹅",
+      "startTime": 2654.47,
+      "endTime": 3322.65
+    },
+    {
+      "title": "《发现的风险》：牛顿下了三个赌注，炼金术当时也很像大事",
+      "startTime": 3322.65,
+      "endTime": 3624.92
+    },
+    {
+      "title": "《看见随机》：室友吃了你的蛋糕，多半只是他饿了",
+      "startTime": 3624.92,
+      "endTime": 4032.9
+    },
+    {
+      "title": "《说服，或者发现》：文章里加一勺糖，慢慢就开始骗自己了",
+      "startTime": 4032.9,
+      "endTime": 4537.57
+    },
+    {
+      "title": "《后媒介时代的出版》：出版商从来卖的不是内容，是给纸加价",
+      "startTime": 4537.57,
+      "endTime": 5087.45
+    },
+    {
+      "title": "《如何表达不同意见》：从谩骂到驳倒核心，往上爬人会更快乐",
+      "startTime": 5087.45,
+      "endTime": 5652.8
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "df7432513078186065fe44f325e61c17d95f6db19d9036776ceca6ad9f186530",
+  "rendered_at": "2026-12-21T16:26:22+00:00"
+}
