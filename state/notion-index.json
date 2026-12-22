@@ -1141,8 +1141,14 @@
       "title": "02-共识算法与Raft生产工程",
       "category": "05-分布式系统与中间件",
       "url": "https://app.notion.com/p/423d45e526678179b56fdcc0b29a3286",
-      "last_edited": null,
-      "episodes": []
+      "last_edited": "2026-11-25T02:38:04.264Z",
+      "episodes": [
+        {
+          "id": "2026-12-22-01-raft-production-engineering",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T02:38:04.264Z"
+        }
+      ]
     },
     "41fd45e5266781b2925bcbbca5c74a00": {
       "title": "大语言模型是怎么造出来的：不用数学也能看懂的通俗版",
