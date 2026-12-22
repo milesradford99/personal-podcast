@@ -5949,5 +5949,60 @@
       }
     ],
     "published_at": "2026-12-21T19:41:53+00:00"
+  },
+  {
+    "id": "2026-12-22-01-raft-production-engineering",
+    "seq": 93,
+    "title": "Raft 生产工程深潜：从两台机器脑裂到 Multi-Raft 与 KRaft",
+    "description": "从两台机器主备脚本脑裂的深夜事故聊起，把 Raft 共识算法和生产落地剥开七层：奇数节点与 FLP 数学账、被多数笔记漏掉的 Figure 8 跨任期丢账与 no-op 空日志、PreVote/CheckQuorum 与成员变更幽灵脑裂、CPU 百分之十却疯狂切主的硬盘 wal fsync 真相、ReadIndex 与 LeaseRead 时钟漂移翻车、TiKV Multi-Raft 休眠分片对比 Kafka 拉模式 KRaft，以及线上故障前 3 分钟保命铁律。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "02-共识算法与Raft生产工程",
+        "url": "https://app.notion.com/p/423d45e526678179b56fdcc0b29a3286",
+        "last_edited": "2026-11-25T02:38:04.264Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-22-01-raft-production-engineering/2026-12-22-01-raft-production-engineering.mp3",
+    "bytes": 41173198,
+    "duration": 5141.1,
+    "chapters": [
+      {
+        "title": "第 1 章：两台机器为什么比一台还脆？从脑裂现场聊起",
+        "startTime": 0.0,
+        "endTime": 785.67
+      },
+      {
+        "title": "第 2 章：选老大与记账的暗门——过半落盘为什么还会丢数据？",
+        "startTime": 785.67,
+        "endTime": 1543.83
+      },
+      {
+        "title": "第 3 章：孤立节点掀翻集群？PreVote、CheckQuorum 与成员变更幽灵脑裂",
+        "startTime": 1543.83,
+        "endTime": 2396.23
+      },
+      {
+        "title": "第 4 章：CPU 只有百分之十，etcd 为什么疯狂切主？硬盘引发的雪崩",
+        "startTime": 2396.23,
+        "endTime": 3045.25
+      },
+      {
+        "title": "第 5 章：强一致读的生死权衡——ReadIndex、LeaseRead 与时钟漂移翻车记",
+        "startTime": 3045.25,
+        "endTime": 3773.92
+      },
+      {
+        "title": "第 6 章：突破单组天花板——TiKV 的 Multi-Raft 炼狱与 Kafka KRaft 的另类反叛",
+        "startTime": 3773.92,
+        "endTime": 4522.31
+      },
+      {
+        "title": "第 7 章：成年人的架构灰度——什么时候别用 Raft？以及线上炸了前 3 分钟怎么保命",
+        "startTime": 4522.31,
+        "endTime": 5141.15
+      }
+    ],
+    "published_at": "2026-12-22T19:13:13+00:00"
   }
 ]

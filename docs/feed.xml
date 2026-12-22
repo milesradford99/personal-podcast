@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Mon, 21 Dec 2026 19:41:53 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:13:13 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1304,6 +1304,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-16-pg-s16.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>Raft 生产工程深潜：从两台机器脑裂到 Multi-Raft 与 KRaft</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-22-01-raft-production-engineering</link>
+<description>从两台机器主备脚本脑裂的深夜事故聊起，把 Raft 共识算法和生产落地剥开七层：奇数节点与 FLP 数学账、被多数笔记漏掉的 Figure 8 跨任期丢账与 no-op 空日志、PreVote/CheckQuorum 与成员变更幽灵脑裂、CPU 百分之十却疯狂切主的硬盘 wal fsync 真相、ReadIndex 与 LeaseRead 时钟漂移翻车、TiKV Multi-Raft 休眠分片对比 Kafka 拉模式 KRaft，以及线上故障前 3 分钟保命铁律。</description>
+<content:encoded><![CDATA[<p>从两台机器主备脚本脑裂的深夜事故聊起，把 Raft 共识算法和生产落地剥开七层：奇数节点与 FLP 数学账、被多数笔记漏掉的 Figure 8 跨任期丢账与 no-op 空日志、PreVote/CheckQuorum 与成员变更幽灵脑裂、CPU 百分之十却疯狂切主的硬盘 wal fsync 真相、ReadIndex 与 LeaseRead 时钟漂移翻车、TiKV Multi-Raft 休眠分片对比 Kafka 拉模式 KRaft，以及线上故障前 3 分钟保命铁律。</p><p>章节</p><ul><li>00:00:00 第 1 章：两台机器为什么比一台还脆？从脑裂现场聊起</li><li>00:13:05 第 2 章：选老大与记账的暗门——过半落盘为什么还会丢数据？</li><li>00:25:43 第 3 章：孤立节点掀翻集群？PreVote、CheckQuorum 与成员变更幽灵脑裂</li><li>00:39:56 第 4 章：CPU 只有百分之十，etcd 为什么疯狂切主？硬盘引发的雪崩</li><li>00:50:45 第 5 章：强一致读的生死权衡——ReadIndex、LeaseRead 与时钟漂移翻车记</li><li>01:02:53 第 6 章：突破单组天花板——TiKV 的 Multi-Raft 炼狱与 Kafka KRaft 的另类反叛</li><li>01:15:22 第 7 章：成年人的架构灰度——什么时候别用 Raft？以及线上炸了前 3 分钟怎么保命</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e526678179b56fdcc0b29a3286">02-共识算法与Raft生产工程</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-22-01-raft-production-engineering</guid>
+<pubDate>Tue, 22 Dec 2026 19:13:13 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-22-01-raft-production-engineering/2026-12-22-01-raft-production-engineering.mp3" length="41173198" type="audio/mpeg"/>
+<itunes:duration>01:25:41</itunes:duration>
+<itunes:episode>93</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-22-01-raft-production-engineering.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

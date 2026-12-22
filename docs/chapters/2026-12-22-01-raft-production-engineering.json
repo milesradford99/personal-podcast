@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "第 1 章：两台机器为什么比一台还脆？从脑裂现场聊起",
+      "startTime": 0.0,
+      "endTime": 785.67
+    },
+    {
+      "title": "第 2 章：选老大与记账的暗门——过半落盘为什么还会丢数据？",
+      "startTime": 785.67,
+      "endTime": 1543.83
+    },
+    {
+      "title": "第 3 章：孤立节点掀翻集群？PreVote、CheckQuorum 与成员变更幽灵脑裂",
+      "startTime": 1543.83,
+      "endTime": 2396.23
+    },
+    {
+      "title": "第 4 章：CPU 只有百分之十，etcd 为什么疯狂切主？硬盘引发的雪崩",
+      "startTime": 2396.23,
+      "endTime": 3045.25
+    },
+    {
+      "title": "第 5 章：强一致读的生死权衡——ReadIndex、LeaseRead 与时钟漂移翻车记",
+      "startTime": 3045.25,
+      "endTime": 3773.92
+    },
+    {
+      "title": "第 6 章：突破单组天花板——TiKV 的 Multi-Raft 炼狱与 Kafka KRaft 的另类反叛",
+      "startTime": 3773.92,
+      "endTime": 4522.31
+    },
+    {
+      "title": "第 7 章：成年人的架构灰度——什么时候别用 Raft？以及线上炸了前 3 分钟怎么保命",
+      "startTime": 4522.31,
+      "endTime": 5141.15
+    }
+  ]
+}
