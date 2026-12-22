@@ -233,6 +233,8 @@ def merge_turns(ep):
                     else:
                         if prev["speaker"] != line["speaker"]:
                             base = PAUSES["turn_question"] if end in "？?" else PAUSES["turn"]
+                        elif k == 0 and end in "，,、：:；;":
+                            base = PAUSES["clause"]  # 一句话被拆到两行，别按换段停顿
                         elif k == 0:
                             base = max(PAUSES["line"], PAUSES["question"]) if end in "？?" else PAUSES["line"]
                         else:
@@ -249,23 +251,57 @@ POLY_SECOND = "行率"  # 这几个字多在词尾（运行、执行、效率）
 CAPS_RE = re.compile(r"(?<![A-Za-z0-9_])[A-Z][A-Z0-9]{2,}(?![A-Za-z0-9_])")
 
 
+SENT_END = "。？！…?!"
+BOOKISH_RE = re.compile(r"作者(说|认为|觉得|指出|写)|(书|文章|报告|笔记)里(说|写|讲|提)|"
+                        r"他(还|又|自己|特别|就|甚至|特意|专门)*(说|写道|认为|指出|举了|提醒)")
+
+
+def lint_dialogue(ep, turns, ordinal_count):
+    """对话结构的毛病。只指出具体位置，不设比例指标：
+    以前按“短句占比”“问号占比”提醒，写稿的 agent 就往主讲的话中间塞短句凑数，反而把对话弄碎了。"""
+    out, fillers = [], []
+    for ch in ep["chapters"]:
+        ls = [(l.get("speaker"), l.get("text", "").strip()) for l in ch["lines"] if l.get("text", "").strip()]
+        for i, (spk, t) in enumerate(ls):
+            for left, right in ("《》", "“”"):
+                if t.count(left) != t.count(right):
+                    out.append(f"{left}{right} 不成对，多半是一句话被拆断了：{t[-24:]}")
+            nxt = ls[i + 1] if i + 1 < len(ls) else None
+            end = _tail(t)
+            if nxt and end not in SENT_END:
+                if nxt[0] == spk:
+                    out.append(f"一句话断成了两行：…{t[-16:]} ‖ {nxt[1][:16]}…")
+                elif end in "—-":
+                    out.append(f"抢话，确认插话的人没有说出对方还没讲的内容：…{t[-16:]} ‖ {nxt[1][:16]}…")
+                else:
+                    out.append(f"{spk} 的话没说完就插进了 {nxt[0]}：…{t[-16:]} ‖ {nxt[1][:16]}…")
+            if (spk == "A" and nxt and i and ls[i - 1][0] == nxt[0] == "B"
+                    and len(t) <= 16 and end not in "？?"):
+                fillers.append(t)
+    if fillers:
+        out.append(f"搭档的短附和 {len(fillers)} 处，逐句试试删掉后上下文是否照样通顺，通顺就删：" + " / ".join(fillers[:40]))
+    total = sum(len(t) for _, t, _ in turns)
+    bookish = [m.group(0) for _, t, _ in turns for m in BOOKISH_RE.finditer(t)]
+    if len(bookish) * 10000 > 5 * total:
+        out.append(f"讲书腔 {len(bookish)} 处（“{bookish[0]}”等），改成直接讲内容")
+    if ordinal_count > 3:
+        out.append(f"清单腔：{ordinal_count} 处序数词（第一/第二/一来/二来），像念提纲")
+    return out
+
+
 def lint(ep):
     """朗读稿里容易读错的地方 + 播客对话质感体检（只提醒，不拦）"""
     out, words, letters = [], pronounce_map(ep), known_letters()
     caps, poly = {}, {}
     turns = []  # [(speaker, merged_text, ch_title)]
     cur_spk, cur_txt, cur_ch = None, "", ""
-    gap_count, dash_count, ordinal_count = 0, 0, 0
+    ordinal_count = 0
 
     for ch in ep["chapters"]:
         ch_title = ch.get("title", "")
         for line in ch["lines"]:
             t = line.get("text", "")
             spk = line.get("speaker", "")
-            if "gap" in line:
-                gap_count += 1
-            if t.rstrip("”’」』）) ").endswith(("——", "—")):
-                dash_count += 1
             ordinal_count += len(re.findall(r"第[一二三四五六七八][，、：个点条层步块招类项]|其[一二三四][，、：]|一来[，、]|二来[，、]", t))
             if spk == cur_spk:
                 cur_txt += t
@@ -285,7 +321,7 @@ def lint(ep):
                     if LATIN_START.match(s):
                         out.append(f"句中有英文开头的句子（会和上一句合在一起合成，句间停顿变短）：{s[:20]}")
             if len(t) > 80:
-                out.append(f"句子太长（{len(t)} 字）：{t[:20]}")
+                out.append(f"句子太长（{len(t)} 字，改写成几句完整的话，别在逗号处断行）：{t[:20]}")
             for m in CAPS_RE.findall(t):
                 if m not in words and m not in letters:
                     caps[m] = caps.get(m, 0) + 1
@@ -297,30 +333,7 @@ def lint(ep):
     if cur_spk is not None:
         turns.append((cur_spk, cur_txt, cur_ch))
 
-    # --- 播客对话质感与人味门禁 ---
-    if turns:
-        a_turns = [t for s, t, _ in turns if s == "A"]
-        if a_turns:
-            a_q = sum(1 for t in a_turns if "？" in t or "?" in t)
-            ratio = a_q / len(a_turns)
-            if ratio > 0.38:
-                out.append(f"对话人味提醒：搭档 A 带问号轮次占比 {ratio:.0%}（{a_q}/{len(a_turns)}，建议 <=35%，"
-                           "减少报幕式提问，改用接茬算账、抬杠吐槽或抢接半句）")
-        short_turns = sum(1 for _, t, _ in turns if len(t) <= 22)
-        s_ratio = short_turns / len(turns)
-        if s_ratio < 0.11:
-            out.append(f"对话节奏提醒：短平快反应轮次（<=22字）仅占 {s_ratio:.0%}（{short_turns}/{len(turns)}，"
-                       "建议 >=12%，每章穿插 3~4 轮短句快接）")
-        for s, t, ch_t in turns:
-            if len(t) > 250:
-                out.append(f"独白过长提醒：{s} 在「{ch_t[:12]}」连续独白 {len(t)} 字未换人（建议 <=220 字插入搭档反应）：{t[:22]}…")
-        if ordinal_count > 3:
-            out.append(f"清单腔提醒：全集出现 {ordinal_count} 处序数词（第一/第二/一来/二来，建议 <=3 处，避免有声 PPT 感）")
-        ack_turns = sum(1 for _, t, _ in turns if re.match(r"^(对[，。啊呀]|没错[，。]|确实[，。是]|是这个理|就是这)", t))
-        if ack_turns / len(turns) > 0.20:
-            out.append(f"AI 盖章起手式提醒：{ack_turns}/{len(turns)} 轮（{ack_turns/len(turns):.0%}）以“对/没错/确实”开头（建议 <=18%，直接顺着话头接）")
-        if gap_count == 0 and dash_count == 0:
-            out.append("呼吸节奏提醒：全集未使用 gap 或破折号抢话（建议在抢话处用 —— 配 gap:0.05，在思考/反转前配 gap:0.65~0.8）")
+    out.extend(lint_dialogue(ep, turns, ordinal_count))
 
     for m, n in caps.items():
         out.append(f"全大写单词「{m}」×{n} 会被逐个字母读：要整词读就在 pronounce.json 的 words 里写读法"
