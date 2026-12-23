@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-23-01-ai-design-industry/2026-12-23-01-ai-design-industry.mp3",
+  "bytes": 40138284,
+  "duration": 5011.9,
+  "chapters": [
+    {
+      "title": "第一章：一张像杂志大片的网购毛衣图，与设计更重要和单价腰斩的温差",
+      "startTime": 0.0,
+      "endTime": 671.53
+    },
+    {
+      "title": "第二章：中间段消失的杠铃账本——为什么砍掉九成外包，却愿花双倍买那百分之十",
+      "startTime": 671.53,
+      "endTime": 1344.15
+    },
+    {
+      "title": "第三章：客户自带 AI 稿的清理工陷阱——一小时的活变三小时，凭什么还要降价",
+      "startTime": 1344.15,
+      "endTime": 2090.14
+    },
+    {
+      "title": "第四章：图实不符、退货账本与盗脸风波——电商商拍为什么在狂欢后回摆实拍",
+      "startTime": 2090.14,
+      "endTime": 2776.95
+    },
+    {
+      "title": "第五章：产品设计师杀进代码仓——Figma MCP、Claude Skill 与绝不编造数值的 L4 玩法",
+      "startTime": 2776.95,
+      "endTime": 3513.83
+    },
+    {
+      "title": "第六章：Agent 的自称合规陷阱——一点一比一的无障碍笑话与 WCAG、APCA 双轨审计",
+      "startTime": 3513.83,
+      "endTime": 4223.03
+    },
+    {
+      "title": "第七章：梯子被抽掉之后——入门岗塌陷、成年人灰度与可落地的进场框架",
+      "startTime": 4223.03,
+      "endTime": 5011.92
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "291ac329a1298dca5900d361cdbffe6087635e6a32316e7120c90bcc50a24670",
+  "rendered_at": "2026-12-23T18:40:31+00:00"
+}
