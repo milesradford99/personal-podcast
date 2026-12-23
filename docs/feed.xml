@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Tue, 22 Dec 2026 19:13:13 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 18:42:39 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1318,6 +1318,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-22-01-raft-production-engineering.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>AI 行业落地｜设计：为什么先塌的是单价、最贵的变成“签字和核验”，而不是谁画得更快</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-23-01-ai-design-industry</link>
+<description>从一件详情页像杂志大片、拆开像抹布的网购灰色毛衣聊起，深度拆解二零二六年人工智能在设计行业落地的真实账本：工具层 Figma 与 Adobe 财报狂飙和一线插画、原画、电商单价腰斩的温差；游戏美术外包砍掉九成却愿花双倍价钱买头部百分之十的买量算术；客户自带 AI 稿把一小时活变成三小时逆向工程债的清理工陷阱；服装电商在退货率、FPA 盗脸风波与中美欧肖像版权红线里的实拍回摆；产品设计师用 Figma MCP、Claude Skill 与 Design in Git 杀进代码仓的 L4 玩法与前端维护债边界；Figma agent 自称无障碍优先却做出一点一比一对比度笑话背后的 WCAG 二点一与 APCA 双轨审计机理；以及入门岗塌陷后的模拟器式新人培养和十五分钟红字审计体检进场框架。</description>
+<content:encoded><![CDATA[<p>从一件详情页像杂志大片、拆开像抹布的网购灰色毛衣聊起，深度拆解二零二六年人工智能在设计行业落地的真实账本：工具层 Figma 与 Adobe 财报狂飙和一线插画、原画、电商单价腰斩的温差；游戏美术外包砍掉九成却愿花双倍价钱买头部百分之十的买量算术；客户自带 AI 稿把一小时活变成三小时逆向工程债的清理工陷阱；服装电商在退货率、FPA 盗脸风波与中美欧肖像版权红线里的实拍回摆；产品设计师用 Figma MCP、Claude Skill 与 Design in Git 杀进代码仓的 L4 玩法与前端维护债边界；Figma agent 自称无障碍优先却做出一点一比一对比度笑话背后的 WCAG 二点一与 APCA 双轨审计机理；以及入门岗塌陷后的模拟器式新人培养和十五分钟红字审计体检进场框架。</p><p>章节</p><ul><li>00:00:00 第一章：一张像杂志大片的网购毛衣图，与设计更重要和单价腰斩的温差</li><li>00:11:11 第二章：中间段消失的杠铃账本——为什么砍掉九成外包，却愿花双倍买那百分之十</li><li>00:22:24 第三章：客户自带 AI 稿的清理工陷阱——一小时的活变三小时，凭什么还要降价</li><li>00:34:50 第四章：图实不符、退货账本与盗脸风波——电商商拍为什么在狂欢后回摆实拍</li><li>00:46:16 第五章：产品设计师杀进代码仓——Figma MCP、Claude Skill 与绝不编造数值的 L4 玩法</li><li>00:58:33 第六章：Agent 的自称合规陷阱——一点一比一的无障碍笑话与 WCAG、APCA 双轨审计</li><li>01:10:23 第七章：梯子被抽掉之后——入门岗塌陷、成年人灰度与可落地的进场框架</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/420d45e526678186ac8cd25ec94e3534">设计</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-23-01-ai-design-industry</guid>
+<pubDate>Wed, 23 Dec 2026 18:42:39 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-23-01-ai-design-industry/2026-12-23-01-ai-design-industry.mp3" length="40138284" type="audio/mpeg"/>
+<itunes:duration>01:23:31</itunes:duration>
+<itunes:episode>94</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-23-01-ai-design-industry.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

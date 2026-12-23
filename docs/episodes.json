@@ -6004,5 +6004,62 @@
       }
     ],
     "published_at": "2026-12-22T19:13:13+00:00"
+  },
+  {
+    "id": "2026-12-23-01-ai-design-industry",
+    "seq": 94,
+    "title": "AI 行业落地｜设计：为什么先塌的是单价、最贵的变成“签字和核验”，而不是谁画得更快",
+    "description": "从一件详情页像杂志大片、拆开像抹布的网购灰色毛衣聊起，深度拆解二零二六年人工智能在设计行业落地的真实账本：工具层 Figma 与 Adobe 财报狂飙和一线插画、原画、电商单价腰斩的温差；游戏美术外包砍掉九成却愿花双倍价钱买头部百分之十的买量算术；客户自带 AI 稿把一小时活变成三小时逆向工程债的清理工陷阱；服装电商在退货率、FPA 盗脸风波与中美欧肖像版权红线里的实拍回摆；产品设计师用 Figma MCP、Claude Skill 与 Design in Git 杀进代码仓的 L4 玩法与前端维护债边界；Figma agent 自称无障碍优先却做出一点一比一对比度笑话背后的 WCAG 二点一与 APCA 双轨审计机理；以及入门岗塌陷后的模拟器式新人培养和十五分钟红字审计体检进场框架。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "设计",
+        "category": "AI 行业落地研究 / 行业报告库",
+        "url": "https://app.notion.com/p/420d45e526678186ac8cd25ec94e3534",
+        "page_id": "420d45e526678186ac8cd25ec94e3534",
+        "last_edited": "2026-12-07T03:53:19.972Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-23-01-ai-design-industry/2026-12-23-01-ai-design-industry.mp3",
+    "bytes": 40138284,
+    "duration": 5011.9,
+    "chapters": [
+      {
+        "title": "第一章：一张像杂志大片的网购毛衣图，与设计更重要和单价腰斩的温差",
+        "startTime": 0.0,
+        "endTime": 671.53
+      },
+      {
+        "title": "第二章：中间段消失的杠铃账本——为什么砍掉九成外包，却愿花双倍买那百分之十",
+        "startTime": 671.53,
+        "endTime": 1344.15
+      },
+      {
+        "title": "第三章：客户自带 AI 稿的清理工陷阱——一小时的活变三小时，凭什么还要降价",
+        "startTime": 1344.15,
+        "endTime": 2090.14
+      },
+      {
+        "title": "第四章：图实不符、退货账本与盗脸风波——电商商拍为什么在狂欢后回摆实拍",
+        "startTime": 2090.14,
+        "endTime": 2776.95
+      },
+      {
+        "title": "第五章：产品设计师杀进代码仓——Figma MCP、Claude Skill 与绝不编造数值的 L4 玩法",
+        "startTime": 2776.95,
+        "endTime": 3513.83
+      },
+      {
+        "title": "第六章：Agent 的自称合规陷阱——一点一比一的无障碍笑话与 WCAG、APCA 双轨审计",
+        "startTime": 3513.83,
+        "endTime": 4223.03
+      },
+      {
+        "title": "第七章：梯子被抽掉之后——入门岗塌陷、成年人灰度与可落地的进场框架",
+        "startTime": 4223.03,
+        "endTime": 5011.92
+      }
+    ],
+    "published_at": "2026-12-23T18:42:39+00:00"
   }
 ]
