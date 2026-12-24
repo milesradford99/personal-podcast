@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 23 Dec 2026 18:42:39 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 18:34:55 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1332,6 +1332,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-23-01-ai-design-industry.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>100本书｜18《集体行动的逻辑》：为什么人越多越办不成事，人少的反而总能赢</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-24-01-book18-logic-of-collective-action</link>
+<description>一百本书系列深度精读曼瑟尔·奥尔森《集体行动的逻辑》。从五百人业主群众筹修门禁和十万网约车司机切入，拆解公共物品搭便车、群体规模与“小的剥削大的”、选择性激励与副产品理论（美国医学会、农业局与工会强制入会史）、美国糖业关税账本与国会选票交易、续作《国家的兴衰》里的制度硬化，再拿奥斯特罗姆公地自治与 OpenSSL 心脏出血正面撞击奥尔森，最后落回普通人破局的反噬与止损心法。</description>
+<content:encoded><![CDATA[<p>一百本书系列深度精读曼瑟尔·奥尔森《集体行动的逻辑》。从五百人业主群众筹修门禁和十万网约车司机切入，拆解公共物品搭便车、群体规模与“小的剥削大的”、选择性激励与副产品理论（美国医学会、农业局与工会强制入会史）、美国糖业关税账本与国会选票交易、续作《国家的兴衰》里的制度硬化，再拿奥斯特罗姆公地自治与 OpenSSL 心脏出血正面撞击奥尔森，最后落回普通人破局的反噬与止损心法。</p><p>章节</p><ul><li>00:00:00 第一章：业主群修门禁与网约车司机——为什么人越多越办不成事</li><li>00:10:23 第二章：规模的算术秘密——“小的剥削大的”与排他相容的瞬间切换</li><li>00:22:42 第三章：大组织到底靠什么活着——选择性激励、副产品与强制的边界</li><li>00:36:16 第四章：集中的少数如何赢过分散的多数——糖业关税账本与“被遗忘的群体”</li><li>00:47:44 第五章：从集体行动到《国家的兴衰》——和平年代如何患上“制度硬化”</li><li>00:59:29 第六章：奥尔森的盲区与两大当代大考——奥斯特罗姆、心脏出血与网络联署</li><li>01:13:47 第七章：破局的反噬与成年人的止损——看清结构之后，普通人该怎么出手</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e52667818daf2cc5fe40132ae5">18 集体行动的逻辑</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-24-01-book18-logic-of-collective-action</guid>
+<pubDate>Thu, 24 Dec 2026 18:34:55 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-24-01-book18-logic-of-collective-action/2026-12-24-01-book18-logic-of-collective-action.mp3" length="41231226" type="audio/mpeg"/>
+<itunes:duration>01:25:48</itunes:duration>
+<itunes:episode>95</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-24-01-book18-logic-of-collective-action.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
