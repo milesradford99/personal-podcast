@@ -1311,8 +1311,14 @@
       "title": "18 集体行动的逻辑",
       "category": "100 books / 模块二 系统、博弈与全球结构",
       "url": "https://app.notion.com/p/419d45e52667818daf2cc5fe40132ae5",
-      "last_edited": "2026-11-21T04:36:44Z",
-      "episodes": []
+      "last_edited": "2026-11-21T04:36:44.912Z",
+      "episodes": [
+        {
+          "id": "2026-12-24-01-book18-logic-of-collective-action",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-21T04:36:44.912Z"
+        }
+      ]
     },
     "419d45e526678127bd3ae85b87355b99": {
       "title": "24 大转型：我们时代的政治与经济起源",
@@ -4034,6 +4040,13 @@
       "category": "定时报告归档 / 定时报告库",
       "url": "https://app.notion.com/p/431d45e5266781a6bee0dd98c39ce2db",
       "last_edited": "2026-12-09T14:10:47.941Z",
+      "episodes": []
+    },
+    "424d45e5266781ee99e7ea075717057a": {
+      "title": "春江花月夜｜张若虚",
+      "category": "语文教材文学经典重读库",
+      "url": "https://app.notion.com/p/424d45e5266781ee99e7ea075717057a",
+      "last_edited": "2026-11-26T03:33:28.532Z",
       "episodes": []
     }
   },
