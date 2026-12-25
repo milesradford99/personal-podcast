@@ -6116,5 +6116,60 @@
       }
     ],
     "published_at": "2026-12-24T18:34:55+00:00"
+  },
+  {
+    "id": "2026-12-25-01-virtual-memory-internals",
+    "seq": 96,
+    "title": "虚拟内存深潜：操作系统怎么用一场“集体骗局”，把物理内存管得服服帖帖",
+    "description": "从退出码一百三十七和 free 命令误读切入，深潜 Linux 六点几内核虚拟内存全链路：四级页表与快表覆盖率硬账、Maple Tree 与 per-VMA 锁、写时复制与透明大页及 mTHP、脏页悬崖与 Swap 认知反转、cgroups 第二代与 Go 内存软限制、伙伴系统与 SLUB 及分配器暗战，最后以真实容器故障跑通五分钟排障闭环。",
+    "format": "双人精读",
+    "sources": [
+      {
+        "title": "03-内存管理与虚拟内存",
+        "url": "https://app.notion.com/p/423d45e526678153acb1f01c6b9d31b9",
+        "last_edited": "2026-11-25T03:42:19.630Z"
+      }
+    ],
+    "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-25-01-virtual-memory-internals/2026-12-25-01-virtual-memory-internals.mp3",
+    "bytes": 40332300,
+    "duration": 5036.2,
+    "chapters": [
+      {
+        "title": "四个反直觉现场：虚拟内存画大饼与硬件翻译链",
+        "startTime": 0.0,
+        "endTime": 766.89
+      },
+      {
+        "title": "按需分配、缺页中断与超卖的隐形账单",
+        "startTime": 766.89,
+        "endTime": 1490.79
+      },
+      {
+        "title": "写时复制与 fork 的陷阱：从 Redis 抖动到透明大页",
+        "startTime": 1490.79,
+        "endTime": 2197.29
+      },
+      {
+        "title": "页缓存、脏页悬崖与线上该不该关 Swap 的反转",
+        "startTime": 2197.29,
+        "endTime": 2914.74
+      },
+      {
+        "title": "崩盘现场：cgroups 第二代、PSI 与 Go 内存软限制",
+        "startTime": 2914.74,
+        "endTime": 3647.97
+      },
+      {
+        "title": "内存分配暗战：伙伴系统、SLUB 与用户态分配器",
+        "startTime": 3647.97,
+        "endTime": 4353.52
+      },
+      {
+        "title": "拿得走的排障心法：以退出码一百三十七实战破案",
+        "startTime": 4353.52,
+        "endTime": 5036.21
+      }
+    ],
+    "published_at": "2026-12-25T18:37:05+00:00"
   }
 ]

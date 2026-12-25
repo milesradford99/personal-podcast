@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Thu, 24 Dec 2026 18:34:55 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 18:37:05 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1346,6 +1346,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-24-01-book18-logic-of-collective-action.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>虚拟内存深潜：操作系统怎么用一场“集体骗局”，把物理内存管得服服帖帖</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-25-01-virtual-memory-internals</link>
+<description>从退出码一百三十七和 free 命令误读切入，深潜 Linux 六点几内核虚拟内存全链路：四级页表与快表覆盖率硬账、Maple Tree 与 per-VMA 锁、写时复制与透明大页及 mTHP、脏页悬崖与 Swap 认知反转、cgroups 第二代与 Go 内存软限制、伙伴系统与 SLUB 及分配器暗战，最后以真实容器故障跑通五分钟排障闭环。</description>
+<content:encoded><![CDATA[<p>从退出码一百三十七和 free 命令误读切入，深潜 Linux 六点几内核虚拟内存全链路：四级页表与快表覆盖率硬账、Maple Tree 与 per-VMA 锁、写时复制与透明大页及 mTHP、脏页悬崖与 Swap 认知反转、cgroups 第二代与 Go 内存软限制、伙伴系统与 SLUB 及分配器暗战，最后以真实容器故障跑通五分钟排障闭环。</p><p>章节</p><ul><li>00:00:00 四个反直觉现场：虚拟内存画大饼与硬件翻译链</li><li>00:12:46 按需分配、缺页中断与超卖的隐形账单</li><li>00:24:50 写时复制与 fork 的陷阱：从 Redis 抖动到透明大页</li><li>00:36:37 页缓存、脏页悬崖与线上该不该关 Swap 的反转</li><li>00:48:34 崩盘现场：cgroups 第二代、PSI 与 Go 内存软限制</li><li>01:00:47 内存分配暗战：伙伴系统、SLUB 与用户态分配器</li><li>01:12:33 拿得走的排障心法：以退出码一百三十七实战破案</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e526678153acb1f01c6b9d31b9">03-内存管理与虚拟内存</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-25-01-virtual-memory-internals</guid>
+<pubDate>Fri, 25 Dec 2026 18:37:05 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-25-01-virtual-memory-internals/2026-12-25-01-virtual-memory-internals.mp3" length="40332300" type="audio/mpeg"/>
+<itunes:duration>01:23:56</itunes:duration>
+<itunes:episode>96</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-25-01-virtual-memory-internals.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
