@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-25-01-virtual-memory-internals/2026-12-25-01-virtual-memory-internals.mp3",
+  "bytes": 40332300,
+  "duration": 5036.2,
+  "chapters": [
+    {
+      "title": "四个反直觉现场：虚拟内存画大饼与硬件翻译链",
+      "startTime": 0.0,
+      "endTime": 766.89
+    },
+    {
+      "title": "按需分配、缺页中断与超卖的隐形账单",
+      "startTime": 766.89,
+      "endTime": 1490.79
+    },
+    {
+      "title": "写时复制与 fork 的陷阱：从 Redis 抖动到透明大页",
+      "startTime": 1490.79,
+      "endTime": 2197.29
+    },
+    {
+      "title": "页缓存、脏页悬崖与线上该不该关 Swap 的反转",
+      "startTime": 2197.29,
+      "endTime": 2914.74
+    },
+    {
+      "title": "崩盘现场：cgroups 第二代、PSI 与 Go 内存软限制",
+      "startTime": 2914.74,
+      "endTime": 3647.97
+    },
+    {
+      "title": "内存分配暗战：伙伴系统、SLUB 与用户态分配器",
+      "startTime": 3647.97,
+      "endTime": 4353.52
+    },
+    {
+      "title": "拿得走的排障心法：以退出码一百三十七实战破案",
+      "startTime": 4353.52,
+      "endTime": 5036.21
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "571b65e214dcc73bd8454e39590ba8fee574a7e58d9a2daece2fb14fc6c90a57",
+  "rendered_at": "2026-12-25T18:34:36+00:00"
+}

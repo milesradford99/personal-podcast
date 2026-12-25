@@ -64,8 +64,14 @@
       "title": "03-内存管理与虚拟内存",
       "category": "01-操作系统与计算机基础",
       "url": "https://app.notion.com/p/423d45e526678153acb1f01c6b9d31b9",
-      "last_edited": "2026-11-25T03:42:00Z",
-      "episodes": []
+      "last_edited": "2026-11-25T03:42:19.630Z",
+      "episodes": [
+        {
+          "id": "2026-12-25-01-virtual-memory-internals",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T03:42:19.630Z"
+        }
+      ]
     },
     "423d45e5266781158c43c33da63fc321": {
       "title": "04-进程线程调度与死锁",
