@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Fri, 25 Dec 2026 18:37:05 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:30:04 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1360,6 +1360,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-25-01-virtual-memory-internals.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>AI 行业落地｜游戏：当一半新游都在用 AI，为什么赚钱的偏偏藏在玩家看不见的地方</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-26-01-ai-gaming-industry</link>
+<description>从周末刷 Steam 满屏油光水滑的封面图聊起，深度拆解二零二六年人工智能在游戏行业落地的真实账本：Steam 半数新游披露用 AI 却收入中位数仅三百美元、前百分之一拿走九成四的供给洪水与算法绞杀；三 A 大厂在通胀水分与七成二老游戏锁死时间的死账下强推 AI 优先导致的 Epic 延期、育碧撕裂与 Take-Two 裁掉自家 AI 团队；中美叙事温差下美术变抽卡精修工、策划陷隐性知识与审核债；AI 原生游戏一小时两块到十二块正边际算力账与长对话状态漂移；本地化砍掉译后编辑与独立开发者 opmasgame 的 AI 验收八项全绿却开局两百八十八个选项、八天烧掉一百亿 token 的警钟；单人成军的幸存者偏差与初级岗位梯子被拆的行业困局；以及接手三百人游戏公司的落地护栏与创业机会泼冷水指南。</description>
+<content:encoded><![CDATA[<p>从周末刷 Steam 满屏油光水滑的封面图聊起，深度拆解二零二六年人工智能在游戏行业落地的真实账本：Steam 半数新游披露用 AI 却收入中位数仅三百美元、前百分之一拿走九成四的供给洪水与算法绞杀；三 A 大厂在通胀水分与七成二老游戏锁死时间的死账下强推 AI 优先导致的 Epic 延期、育碧撕裂与 Take-Two 裁掉自家 AI 团队；中美叙事温差下美术变抽卡精修工、策划陷隐性知识与审核债；AI 原生游戏一小时两块到十二块正边际算力账与长对话状态漂移；本地化砍掉译后编辑与独立开发者 opmasgame 的 AI 验收八项全绿却开局两百八十八个选项、八天烧掉一百亿 token 的警钟；单人成军的幸存者偏差与初级岗位梯子被拆的行业困局；以及接手三百人游戏公司的落地护栏与创业机会泼冷水指南。</p><p>章节</p><ul><li>00:00:00 第一章：开场与核心悖论：Steam 一半新游都用 AI 了，为什么收入中位数只有三百美金</li><li>00:11:11 第二章：老板的焦虑账本：为什么三 A 大厂明明知道员工反感，还要硬推“AI 优先”</li><li>00:24:06 第三章：美术、策划与中美温差：产能涨了六到八成，为什么干活的人反而更卷了</li><li>00:35:43 第四章：AI 原生玩法的集体撞墙：为什么一小时两块到十二块的算力账，根本算不平</li><li>00:48:04 第五章：玩家最晚看到的防线：本地化、QA 与“AI 验收 AI 一路绿灯”的致命幻觉</li><li>00:59:10 第六章：单人成军与初级岗位塌方：当一个人顶一个团队，行业未来的梯子拆了怎么办</li><li>01:10:38 第七章：成年人的落地框架：如果你接手一家三百人的游戏公司，到底该怎么用 AI</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/420d45e52667816d9abaf7f428a1ec6d">内容与创意｜游戏</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-26-01-ai-gaming-industry</guid>
+<pubDate>Sat, 26 Dec 2026 18:30:04 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-26-01-ai-gaming-industry/2026-12-26-01-ai-gaming-industry.mp3" length="39500290" type="audio/mpeg"/>
+<itunes:duration>01:22:12</itunes:duration>
+<itunes:episode>97</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-26-01-ai-gaming-industry.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
