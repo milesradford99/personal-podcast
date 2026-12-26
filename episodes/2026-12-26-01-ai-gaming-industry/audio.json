@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-26-01-ai-gaming-industry/2026-12-26-01-ai-gaming-industry.mp3",
+  "bytes": 39500290,
+  "duration": 4932.2,
+  "chapters": [
+    {
+      "title": "第一章：开场与核心悖论：Steam 一半新游都用 AI 了，为什么收入中位数只有三百美金",
+      "startTime": 0.0,
+      "endTime": 671.83
+    },
+    {
+      "title": "第二章：老板的焦虑账本：为什么三 A 大厂明明知道员工反感，还要硬推“AI 优先”",
+      "startTime": 671.83,
+      "endTime": 1446.89
+    },
+    {
+      "title": "第三章：美术、策划与中美温差：产能涨了六到八成，为什么干活的人反而更卷了",
+      "startTime": 1446.89,
+      "endTime": 2143.89
+    },
+    {
+      "title": "第四章：AI 原生玩法的集体撞墙：为什么一小时两块到十二块的算力账，根本算不平",
+      "startTime": 2143.89,
+      "endTime": 2884.57
+    },
+    {
+      "title": "第五章：玩家最晚看到的防线：本地化、QA 与“AI 验收 AI 一路绿灯”的致命幻觉",
+      "startTime": 2884.57,
+      "endTime": 3550.91
+    },
+    {
+      "title": "第六章：单人成军与初级岗位塌方：当一个人顶一个团队，行业未来的梯子拆了怎么办",
+      "startTime": 3550.91,
+      "endTime": 4238.53
+    },
+    {
+      "title": "第七章：成年人的落地框架：如果你接手一家三百人的游戏公司，到底该怎么用 AI",
+      "startTime": 4238.53,
+      "endTime": 4932.2
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "70d61f8be47366e69dc4f4773584d9adfcc7e58868b9c1fa056a992e335d4678",
+  "rendered_at": "2026-12-26T18:28:12+00:00"
+}
