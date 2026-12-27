@@ -28,7 +28,7 @@
   /home/bm/.local/share/personal-podcast-venv/bin/python tools/local_publish.py --engine colab
   ```
   完成 Colab GPU 批量克隆配音、本地拼接响度归一、写章节、上传 MP3 到 GitHub Release、写入 `episodes/<id>/audio.json` 并提交推送到 `main`。
-- **超时/配额兜底**：若 Colab 额度不足、网络异常或耗时逼近定时任务 60 分钟上限，则改为仅提交并推送 `episodes/<id>/episode.json` 与 `state/notion-index.json` 到 `main`，交由仓库自带的 GitHub Actions + Kaggle GPU 自动完成配音与发布，并在汇报中说明。
+- **不可用时兜底 Kaggle**：不设总时长限制，**只要 Colab 正常可用就一直运行至配音完成，不要因耗时较长而主动中止**；仅在 Colab 配额不足、网络异常或运行报错不可用时，才改为仅提交并推送 `episodes/<id>/episode.json` 与 `state/notion-index.json` 到 `main`，交由仓库自带的 GitHub Actions + Kaggle GPU 自动完成配音与发布，并在汇报中说明。
 - 推送后可用 `gh run list --limit 3` 确认 GitHub Actions 完成 RSS 与网页播放器登记。
 
 ## 5. 规则与汇报
