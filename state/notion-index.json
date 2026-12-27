@@ -1302,8 +1302,14 @@
       "title": "10 科学革命的结构",
       "category": "100 books / 模块一 破妄与祛魅",
       "url": "https://app.notion.com/p/419d45e5266781e2af3dedde4a5d8092",
-      "last_edited": "2026-11-24T12:42:00Z",
-      "episodes": []
+      "last_edited": "2026-11-24T12:42:25.280Z",
+      "episodes": [
+        {
+          "id": "2026-12-27-01-book10-scientific-revolutions",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-24T12:42:25.280Z"
+        }
+      ]
     },
     "419d45e52667810c9cc0f6d0aa7a8af5": {
       "title": "11 公众舆论",
