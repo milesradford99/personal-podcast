@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Sun, 27 Dec 2026 21:45:16 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 20:34:59 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1388,6 +1388,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-27-01-book10-scientific-revolutions.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>深拆 ClickHouse 列存与实时 OLAP：五亿行半秒出结果的物理账，与上线两周最容易踩的五个大坑</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-28-01-clickhouse-columnar-olap</link>
+<description>从五亿行订单把 MySQL 从库打满、换 ClickHouse 半秒出结果且省五分之四磁盘聊起，完整拆解列式存储、高压缩率与 SIMD 向量化的硬件账本；深挖 MergeTree 只追加合并与 Too many parts、8192 行稀疏主键索引、PARTITION BY 与 ORDER BY 排错代价；对比传统重型 Mutation、ReplacingMergeTree 异步去重陷阱（FINAL 与 argMax）及 25.7 补丁块轻量更新；拆透写入时触发的物化视图与 AggregatingMergeTree 状态合并；剖析大表 JOIN 爆内存、内存字典 dictGet、大宽表与 Grace Hash Join 的演进权衡；复盘 Cloudflare 与 Uber 替换 Elasticsearch 的真实降本账及分片副本与 ClickHouse Keeper；最后通过凌晨两点五张系统表连环排障现场与中小团队运维税评估，给出一份带得走的上线检查单。</description>
+<content:encoded><![CDATA[<p>从五亿行订单把 MySQL 从库打满、换 ClickHouse 半秒出结果且省五分之四磁盘聊起，完整拆解列式存储、高压缩率与 SIMD 向量化的硬件账本；深挖 MergeTree 只追加合并与 Too many parts、8192 行稀疏主键索引、PARTITION BY 与 ORDER BY 排错代价；对比传统重型 Mutation、ReplacingMergeTree 异步去重陷阱（FINAL 与 argMax）及 25.7 补丁块轻量更新；拆透写入时触发的物化视图与 AggregatingMergeTree 状态合并；剖析大表 JOIN 爆内存、内存字典 dictGet、大宽表与 Grace Hash Join 的演进权衡；复盘 Cloudflare 与 Uber 替换 Elasticsearch 的真实降本账及分片副本与 ClickHouse Keeper；最后通过凌晨两点五张系统表连环排障现场与中小团队运维税评估，给出一份带得走的上线检查单。</p><p>章节</p><ul><li>00:00:00 第一章：五亿行订单把主库打满，换上 ClickHouse 半秒出结果，到底省了什么活</li><li>00:12:25 第二章：每秒插一千条记录就报“目录太多”，拆开 MergeTree 的物理盘面和稀疏索引</li><li>00:24:12 第三章：同一个订单查出两条？ReplacingMergeTree、重型 Mutation 和轻量更新的账</li><li>00:35:33 第四章：十亿条日志十毫秒出大盘：物化视图怎么把计算从“查”挪到“写”</li><li>00:46:54 第五章：大表 JOIN 一跑就爆内存？宽表反范式、内存字典和现代 JOIN 演进</li><li>00:57:41 第六章：Cloudflare 和 Uber 拿它替掉 Elasticsearch，省下的八成成本到底换走了什么</li><li>01:09:32 第七章：凌晨两点的排障现场，和一套能帮小团队省下冤枉钱的引入清单</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e52667814098dfddf11626717f">06-ClickHouse列存与实时OLAP</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-28-01-clickhouse-columnar-olap</guid>
+<pubDate>Mon, 28 Dec 2026 20:34:59 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-28-01-clickhouse-columnar-olap/2026-12-28-01-clickhouse-columnar-olap.mp3" length="38878532" type="audio/mpeg"/>
+<itunes:duration>01:20:54</itunes:duration>
+<itunes:episode>99</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-28-01-clickhouse-columnar-olap.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>

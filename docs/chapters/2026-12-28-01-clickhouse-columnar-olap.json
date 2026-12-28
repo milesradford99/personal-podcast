@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "title": "第一章：五亿行订单把主库打满，换上 ClickHouse 半秒出结果，到底省了什么活",
+      "startTime": 0.0,
+      "endTime": 745.85
+    },
+    {
+      "title": "第二章：每秒插一千条记录就报“目录太多”，拆开 MergeTree 的物理盘面和稀疏索引",
+      "startTime": 745.85,
+      "endTime": 1452.58
+    },
+    {
+      "title": "第三章：同一个订单查出两条？ReplacingMergeTree、重型 Mutation 和轻量更新的账",
+      "startTime": 1452.58,
+      "endTime": 2133.98
+    },
+    {
+      "title": "第四章：十亿条日志十毫秒出大盘：物化视图怎么把计算从“查”挪到“写”",
+      "startTime": 2133.98,
+      "endTime": 2814.09
+    },
+    {
+      "title": "第五章：大表 JOIN 一跑就爆内存？宽表反范式、内存字典和现代 JOIN 演进",
+      "startTime": 2814.09,
+      "endTime": 3461.69
+    },
+    {
+      "title": "第六章：Cloudflare 和 Uber 拿它替掉 Elasticsearch，省下的八成成本到底换走了什么",
+      "startTime": 3461.69,
+      "endTime": 4172.67
+    },
+    {
+      "title": "第七章：凌晨两点的排障现场，和一套能帮小团队省下冤枉钱的引入清单",
+      "startTime": 4172.67,
+      "endTime": 4854.62
+    }
+  ]
+}
