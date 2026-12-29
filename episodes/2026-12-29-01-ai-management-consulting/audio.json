@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-29-01-ai-management-consulting/2026-12-29-01-ai-management-consulting.mp3",
+  "bytes": 39558759,
+  "duration": 4939.6,
+  "chapters": [
+    {
+      "title": "第 1 章：三分钟出完诊断报告，咨询公司的“建议费”怎么开始卖不动了？",
+      "startTime": 0.0,
+      "endTime": 763.86
+    },
+    {
+      "title": "第 2 章：按结果收费喊了两年，为什么一上采购桌还是按人头比价？",
+      "startTime": 763.86,
+      "endTime": 1451.38
+    },
+    {
+      "title": "第 3 章：从金字塔到菱形：底座的人砍掉了，为什么在职的人反而更累？",
+      "startTime": 1451.38,
+      "endTime": 2167.69
+    },
+    {
+      "title": "第 4 章：外骨骼拿掉之后：当新人一追问就露馅，判断力断层怎么补？",
+      "startTime": 2167.69,
+      "endTime": 2849.41
+    },
+    {
+      "title": "第 5 章：假引用连环爆雷，人工核验怎么从“成本开销”变成“产品本身”？",
+      "startTime": 2849.41,
+      "endTime": 3544.81
+    },
+    {
+      "title": "第 6 章：FDE 进驻产线：从卖两百页 PPT 到退定金的落地温差",
+      "startTime": 3544.81,
+      "endTime": 4252.41
+    },
+    {
+      "title": "第 7 章：普通顾问还在聊天框改 PPT，一线高手怎么把 AI 跑成带质检的流水线？",
+      "startTime": 4252.41,
+      "endTime": 4939.56
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "8941a4c7d238f3231fc86f434e7d7307a4e66ef677dc76bb559dff7106dafa21",
+  "rendered_at": "2026-12-29T18:27:49+00:00"
+}

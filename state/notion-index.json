@@ -1632,8 +1632,15 @@
       "title": "专业服务｜管理咨询",
       "category": "AI 行业落地研究 / 行业报告库",
       "url": "https://app.notion.com/p/420d45e5266781f8977bf3ba0bda2791",
-      "last_edited": "2026-12-07T00:00:00Z",
-      "episodes": []
+      "last_edited": "2026-12-07T03:45:49Z",
+      "episodes": [
+        {
+          "id": "2026-12-29-01-ai-management-consulting",
+          "format": "双人精读",
+          "style": "深度对谈",
+          "made_from_edit": "2026-12-07T03:45:49Z"
+        }
+      ]
     },
     "430d45e5266781548566ed74f4f07134": {
       "title": "第 1 章 · 数一数，猜下一个：计数模型与它的死胡同",
