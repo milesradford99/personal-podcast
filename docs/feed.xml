@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Tue, 29 Dec 2026 18:28:31 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 23:20:13 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1416,6 +1416,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-29-01-ai-management-consulting.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>精读《冲突的战略》：为什么在谈判和对峙里，自断退路的人反而占上风？</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-30-01-book16-strategy-of-conflict</link>
+<description>从陪表弟去汽车门店砍价却被销售一句“系统锁死了改不了”拿捏聊起，完整精读二零零五年诺贝尔经济学奖得主托马斯·谢林一九六零年经典《冲突的战略》（王水雄二零一九年重译本）：为什么现实里绝大多数僵局都是既想合作又想占便宜的混合动机博弈；战略不是使用武力，而是利用还没用出来的潜在武力；纽黑文四十二人课堂实验、中央车站正午十二点与“放弃对称性”如何揭示无沟通下的谢林点（焦点），以及整数、对半分、现状与“下不为例”的先例陷阱；窄路两辆炸药卡车扔出方向盘的承诺三条件、授权有限代理人、定金双向锁与“能被告上法庭”的能力；考场作弊测试、随机化抽查必须脱离事后控制、绑匪与人质的把柄交换，以及威慑与强制的难度鸿沟；悬崖边系绳跳舞的边缘政策、古巴导弹危机、西柏林绊马索、《奇爱博士》与一九六三年美苏热线；深夜下楼撞见持枪小偷的先发优势恐惧递归、核查证明清白，以及二零零五年诺奖演讲《令人惊叹的六十年》里“核与非核”质的界线；最后厘清谢林在重复博弈、坐标系错位与组织执行变形上的盲区，沉淀出普通人可随时掏出的三件诊断工具。</description>
+<content:encoded><![CDATA[<p>从陪表弟去汽车门店砍价却被销售一句“系统锁死了改不了”拿捏聊起，完整精读二零零五年诺贝尔经济学奖得主托马斯·谢林一九六零年经典《冲突的战略》（王水雄二零一九年重译本）：为什么现实里绝大多数僵局都是既想合作又想占便宜的混合动机博弈；战略不是使用武力，而是利用还没用出来的潜在武力；纽黑文四十二人课堂实验、中央车站正午十二点与“放弃对称性”如何揭示无沟通下的谢林点（焦点），以及整数、对半分、现状与“下不为例”的先例陷阱；窄路两辆炸药卡车扔出方向盘的承诺三条件、授权有限代理人、定金双向锁与“能被告上法庭”的能力；考场作弊测试、随机化抽查必须脱离事后控制、绑匪与人质的把柄交换，以及威慑与强制的难度鸿沟；悬崖边系绳跳舞的边缘政策、古巴导弹危机、西柏林绊马索、《奇爱博士》与一九六三年美苏热线；深夜下楼撞见持枪小偷的先发优势恐惧递归、核查证明清白，以及二零零五年诺奖演讲《令人惊叹的六十年》里“核与非核”质的界线；最后厘清谢林在重复博弈、坐标系错位与组织执行变形上的盲区，沉淀出普通人可随时掏出的三件诊断工具。</p><p>章节</p><ul><li>00:00:00 第一章：为什么“选择多、讲道理”的人，在谈判里反而老吃亏</li><li>00:11:51 第二章：没法商量也能想到一起去？谢林点与“放弃对称性”</li><li>00:24:10 第三章：自断后路的力量——把方向盘扔出窗外，为什么弱反而成了强</li><li>00:36:03 第四章：威胁为什么常常没人信？威慑、强制与把大惩罚拆成概率</li><li>00:47:57 第五章：悬崖边跳舞——边缘政策、理性的非理性与古巴导弹危机</li><li>00:59:48 第六章：谁都不想打，为什么还是开了枪？先发优势与“核禁忌”的奇迹</li><li>01:11:58 第七章：从冷战棋盘回到普通人的饭桌——三件随身工具与谢林的盲区</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/419d45e52667814bbc7bde8d2db74a0f">16 冲突的战略</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-30-01-book16-strategy-of-conflict</guid>
+<pubDate>Wed, 30 Dec 2026 23:20:13 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-30-01-book16-strategy-of-conflict/2026-12-30-01-book16-strategy-of-conflict.mp3" length="39811193" type="audio/mpeg"/>
+<itunes:duration>01:22:51</itunes:duration>
+<itunes:episode>101</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-30-01-book16-strategy-of-conflict.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
