@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-30-01-book16-strategy-of-conflict/2026-12-30-01-book16-strategy-of-conflict.mp3",
+  "bytes": 39811193,
+  "duration": 4971.1,
+  "chapters": [
+    {
+      "title": "第一章：为什么“选择多、讲道理”的人，在谈判里反而老吃亏",
+      "startTime": 0.0,
+      "endTime": 711.97
+    },
+    {
+      "title": "第二章：没法商量也能想到一起去？谢林点与“放弃对称性”",
+      "startTime": 711.97,
+      "endTime": 1450.86
+    },
+    {
+      "title": "第三章：自断后路的力量——把方向盘扔出窗外，为什么弱反而成了强",
+      "startTime": 1450.86,
+      "endTime": 2163.96
+    },
+    {
+      "title": "第四章：威胁为什么常常没人信？威慑、强制与把大惩罚拆成概率",
+      "startTime": 2163.96,
+      "endTime": 2877.01
+    },
+    {
+      "title": "第五章：悬崖边跳舞——边缘政策、理性的非理性与古巴导弹危机",
+      "startTime": 2877.01,
+      "endTime": 3588.4
+    },
+    {
+      "title": "第六章：谁都不想打，为什么还是开了枪？先发优势与“核禁忌”的奇迹",
+      "startTime": 3588.4,
+      "endTime": 4318.08
+    },
+    {
+      "title": "第七章：从冷战棋盘回到普通人的饭桌——三件随身工具与谢林的盲区",
+      "startTime": 4318.08,
+      "endTime": 4971.1
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "14b3f9a4a7a42c1e21916f32a0d1a73fbe6f846773a166797c788a31c1b96539",
+  "rendered_at": "2026-12-30T18:31:47+00:00"
+}

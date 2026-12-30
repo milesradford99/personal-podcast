@@ -4021,8 +4021,14 @@
       "title": "16 冲突的战略",
       "category": "100 books / 模块二 系统、博弈与全球结构",
       "url": "https://app.notion.com/p/419d45e52667814bbc7bde8d2db74a0f",
-      "last_edited": "2026-11-21T07:02:45Z",
-      "episodes": []
+      "last_edited": "2026-11-21T07:02:45.090Z",
+      "episodes": [
+        {
+          "id": "2026-12-30-01-book16-strategy-of-conflict",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-21T07:02:45.090Z"
+        }
+      ]
     },
     "419d45e5266781e38092d934356a2033": {
       "title": "17 合作的进化",
@@ -4083,6 +4089,6 @@
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "AI 行业落地研究 / 行业报告库"
+    "last_category": "100 books / 模块二 系统、博弈与全球结构"
   }
 }
