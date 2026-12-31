@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Wed, 30 Dec 2026 23:20:13 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 18:35:46 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1430,6 +1430,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-30-01-book16-strategy-of-conflict.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>多人在线文档为什么不打架？拆透协同编辑的 OT、CRDT 与生产架构</title>
+<link>https://milesradford99.github.io/personal-podcast/#2026-12-31-01-collaborative-editing-ot-crdt</link>
+<description>从高铁过隧道断网二十分钟回网无损合并排期文档聊起，结合《在线协同编辑 OT 与 CRDT 设计》及多篇经典工程文献，完整拆解多人实时协同编辑的底层原理与生产架构：为什么本地乐观上屏叠加数组下标漂移会导致“春夏秋冬”式状态分叉；中心化 OT（操作转换）如何通过一九九五年木星协议单在途批次状态机绕开去中心化 TP2 数学死结，又为何在富文本时代陷入平方级规则组合爆炸；Yjs（YATA）与 Automerge（RGA）如何通过全局永久身份证与双锚点链表解决乱序合并与字母交错，以及 Peritext 如何处理富文本格式边界扩展；揭秘 Figma 真实架构为什么既不用纯 OT 也不用纯点对点 CRDT，而是中心权威服务器加属性级 LWW、分数索引、防成环拒绝与回声抑制，并对照 Notion/飞书的块级混合架构与 CRDT 读视图投影税负；最后落地到后端五十毫秒微批、按文档编号路由到带租约锁与代际号的单线程内存房间、Snapshot 加 OpLog 与历史版本，以及墓碑区间折叠清理、个人局部撤销、热文档读写分离旁路广播、断网本地压缩限流、Awareness 光标锚点降级，和面对代码仓库 Git 与企业安全合规时的工程边界与三步选型框架。</description>
+<content:encoded><![CDATA[<p>从高铁过隧道断网二十分钟回网无损合并排期文档聊起，结合《在线协同编辑 OT 与 CRDT 设计》及多篇经典工程文献，完整拆解多人实时协同编辑的底层原理与生产架构：为什么本地乐观上屏叠加数组下标漂移会导致“春夏秋冬”式状态分叉；中心化 OT（操作转换）如何通过一九九五年木星协议单在途批次状态机绕开去中心化 TP2 数学死结，又为何在富文本时代陷入平方级规则组合爆炸；Yjs（YATA）与 Automerge（RGA）如何通过全局永久身份证与双锚点链表解决乱序合并与字母交错，以及 Peritext 如何处理富文本格式边界扩展；揭秘 Figma 真实架构为什么既不用纯 OT 也不用纯点对点 CRDT，而是中心权威服务器加属性级 LWW、分数索引、防成环拒绝与回声抑制，并对照 Notion/飞书的块级混合架构与 CRDT 读视图投影税负；最后落地到后端五十毫秒微批、按文档编号路由到带租约锁与代际号的单线程内存房间、Snapshot 加 OpLog 与历史版本，以及墓碑区间折叠清理、个人局部撤销、热文档读写分离旁路广播、断网本地压缩限流、Awareness 光标锚点降级，和面对代码仓库 Git 与企业安全合规时的工程边界与三步选型框架。</p><p>章节</p><ul><li>00:00:00 第一章：从共享盘“谁后保存谁覆盖”说起，并发编辑为什么会打架</li><li>00:12:07 第二章：OT 操作转换——中心裁判怎么帮你改坐标，以及 Google Docs 的真正秘密</li><li>00:23:55 第三章：CRDT 与“永久身份证”——不用下标之后，为什么还会撞出乱码？</li><li>00:36:22 第四章：从算法回到现实——Figma 为什么“既不用纯 OT，也不用纯 P2P CRDT”？</li><li>00:48:33 第五章：后端怎么扛住协同写？从数据库乐观锁翻车到 Room + 快照 + 日志</li><li>01:00:45 第六章：上量之后逃不掉的四个实战深坑（墓碑、撤销、热文档、断网重连）</li><li>01:12:27 第七章：丝滑体验的最后一公里——光标同步、边界反思与选型框架</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/423d45e52667818a8c66cc9816ba46e7">08-在线协同编辑OT与CRDT设计</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2026-12-31-01-collaborative-editing-ot-crdt</guid>
+<pubDate>Thu, 31 Dec 2026 18:35:46 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2026-12-31-01-collaborative-editing-ot-crdt/2026-12-31-01-collaborative-editing-ot-crdt.mp3" length="40658034" type="audio/mpeg"/>
+<itunes:duration>01:24:36</itunes:duration>
+<itunes:episode>102</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-31-01-collaborative-editing-ot-crdt.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
