@@ -532,8 +532,14 @@
       "title": "08-在线协同编辑OT与CRDT设计",
       "category": "07-系统设计",
       "url": "https://app.notion.com/p/423d45e52667818a8c66cc9816ba46e7",
-      "last_edited": "2026-11-25T06:47:00Z",
-      "episodes": []
+      "last_edited": "2026-11-25T06:47:07.149Z",
+      "episodes": [
+        {
+          "id": "2026-12-31-01-collaborative-editing-ot-crdt",
+          "format": "双人精读",
+          "made_from_edit": "2026-11-25T06:47:07.149Z"
+        }
+      ]
     },
     "423d45e5266781c8b1a0ea1db30c25a5": {
       "title": "09-AI专题-LLM网关与Token治理设计",
@@ -4089,6 +4095,6 @@
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "100 books / 模块二 系统、博弈与全球结构"
+    "last_category": "07-系统设计"
   }
 }
