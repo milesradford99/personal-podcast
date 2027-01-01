@@ -7,7 +7,7 @@
 <description>由我的 Notion 技术知识库自动生成的个人播客，永远有下一段可听。</description>
 <itunes:summary>由我的 Notion 技术知识库自动生成的个人播客，永远有下一段可听。</itunes:summary>
 <language>zh-cn</language>
-<copyright>© 2026 fly</copyright>
+<copyright>© 2027 fly</copyright>
 <itunes:author>fly</itunes:author>
 <itunes:owner><itunes:name>fly</itunes:name></itunes:owner>
 <itunes:category text="Technology"/>
@@ -16,7 +16,7 @@
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <image><url>https://milesradford99.github.io/personal-podcast/cover.png</url><title>我的无限电台</title><link>https://milesradford99.github.io/personal-podcast/</link></image>
 <generator>personal-podcast/tools/render.py</generator>
-<lastBuildDate>Thu, 31 Dec 2026 18:35:46 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 18:31:07 +0000</lastBuildDate>
 <item>
 <title>面试：缓存满了该扔谁？从 LRU 一路问到 S3-FIFO</title>
 <link>https://milesradford99.github.io/personal-podcast/#2026-11-25-cache-eviction</link>
@@ -1444,6 +1444,20 @@
 <itunes:episodeType>full</itunes:episodeType>
 <itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
 <podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2026-12-31-01-collaborative-editing-ot-crdt.json" type="application/json+chapters"/>
+</item>
+<item>
+<title>深拆 AI 客服账本：为什么越智能越找不到人工，钱又流向了哪里？</title>
+<link>https://milesradford99.github.io/personal-podcast/#2027-01-01-01-ai-customer-service</link>
+<description>从对着客服对话框连打几遍人工却被推回常见问答的日常经历聊起，基于二零二六年六月至十二月中美与东南亚一线调研，完整拆解 AI 客服的真实账本：企业按拦截率而不是解决率考核，导致自助解决不到三分之一、每次人工接触成本反涨至七点八零美元；揭开中国电商店群用假排队与真人头像演假人工的灰色生态，以及机器人乱承诺赔偿引发的责任灰区；结合阿里巴巴客服实地随机对照实验与工会证词，剖析 AI 助手帮新手、伤高手与能力断层的底层机理；复盘全球客服外包巨头业绩下调、股价承压与按人头收费模式动摇，以及资金涌向三百亿美元估值 Sierra 与自研大模型 Decagon 后“按解决收费”的裁判权暗战；最后拆解五个把 AI 藏在后台、放开转人工的一线高手做法，给出一套第一个月救火与创业进场的实战框架。</description>
+<content:encoded><![CDATA[<p>从对着客服对话框连打几遍人工却被推回常见问答的日常经历聊起，基于二零二六年六月至十二月中美与东南亚一线调研，完整拆解 AI 客服的真实账本：企业按拦截率而不是解决率考核，导致自助解决不到三分之一、每次人工接触成本反涨至七点八零美元；揭开中国电商店群用假排队与真人头像演假人工的灰色生态，以及机器人乱承诺赔偿引发的责任灰区；结合阿里巴巴客服实地随机对照实验与工会证词，剖析 AI 助手帮新手、伤高手与能力断层的底层机理；复盘全球客服外包巨头业绩下调、股价承压与按人头收费模式动摇，以及资金涌向三百亿美元估值 Sierra 与自研大模型 Decagon 后“按解决收费”的裁判权暗战；最后拆解五个把 AI 藏在后台、放开转人工的一线高手做法，给出一套第一个月救火与创业进场的实战框架。</p><p>章节</p><ul><li>00:00:00 第一章：打不穿的转人工——技术没难度，为什么偏要让你绕十三轮？</li><li>00:12:35 第二章：披着人皮的机器人——中国店群的“假人工”与承诺算不算数的灰区</li><li>00:24:51 第三章：一线坐席的双重挤压——前面 AI 搓大招，后面活人用脸接伤害</li><li>00:36:48 第四章：三百三十九亿美元外包盘子动摇——按人头收费怎么“自己颠覆自己”</li><li>00:48:21 第五章：钱流向了谁？三百亿估值的 Sierra、自研模型的 Decagon 与“按解决收费”的暗战</li><li>00:59:54 第六章：真正把 AI 客服用顺的人，为什么都把 AI 藏在后台？</li><li>01:11:57 第七章：如果老板明天让你救火——一套可落地的拆账、改造与进场框架</li></ul><p>参考</p><ul><li><a href="https://app.notion.com/p/420d45e5266781869f67ebe56bc436f3">商业与消费｜客户服务</a></li></ul>]]></content:encoded>
+<guid isPermaLink="false">2027-01-01-01-ai-customer-service</guid>
+<pubDate>Fri, 01 Jan 2027 18:31:07 +0000</pubDate>
+<enclosure url="https://github.com/milesradford99/personal-podcast/releases/download/ep-2027-01-01-01-ai-customer-service/2027-01-01-01-ai-customer-service.mp3" length="39974413" type="audio/mpeg"/>
+<itunes:duration>01:23:11</itunes:duration>
+<itunes:episode>103</itunes:episode>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:image href="https://milesradford99.github.io/personal-podcast/cover.png"/>
+<podcast:chapters url="https://milesradford99.github.io/personal-podcast/chapters/2027-01-01-01-ai-customer-service.json" type="application/json+chapters"/>
 </item>
 </channel>
 </rss>
