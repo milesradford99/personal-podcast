@@ -1025,8 +1025,10 @@
       "title": "商业与消费｜客户服务",
       "category": "AI 行业落地研究 / 行业报告库",
       "url": "https://app.notion.com/p/420d45e5266781869f67ebe56bc436f3",
-      "last_edited": "2026-12-05T00:00:00Z",
-      "episodes": []
+      "last_edited": "2026-12-05T05:33:39.749Z",
+      "episodes": [],
+      "episode": "2027-01-01-01-ai-customer-service",
+      "done_at": "2027-01-01"
     },
     "420d45e526678190ba9de9bd23c14874": {
       "title": "医疗健康｜医院与临床",
@@ -4095,6 +4097,6 @@
   },
   "rotation": {
     "last_style": "挑刺面",
-    "last_category": "07-系统设计"
+    "last_category": "AI 行业落地研究 / 行业报告库"
   }
 }

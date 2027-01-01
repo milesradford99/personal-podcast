@@ -1,0 +1,46 @@
+{
+  "url": "https://github.com/milesradford99/personal-podcast/releases/download/ep-2027-01-01-01-ai-customer-service/2027-01-01-01-ai-customer-service.mp3",
+  "bytes": 39974413,
+  "duration": 4991.5,
+  "chapters": [
+    {
+      "title": "第一章：打不穿的转人工——技术没难度，为什么偏要让你绕十三轮？",
+      "startTime": 0.0,
+      "endTime": 755.93
+    },
+    {
+      "title": "第二章：披着人皮的机器人——中国店群的“假人工”与承诺算不算数的灰区",
+      "startTime": 755.93,
+      "endTime": 1491.77
+    },
+    {
+      "title": "第三章：一线坐席的双重挤压——前面 AI 搓大招，后面活人用脸接伤害",
+      "startTime": 1491.77,
+      "endTime": 2208.5
+    },
+    {
+      "title": "第四章：三百三十九亿美元外包盘子动摇——按人头收费怎么“自己颠覆自己”",
+      "startTime": 2208.5,
+      "endTime": 2901.44
+    },
+    {
+      "title": "第五章：钱流向了谁？三百亿估值的 Sierra、自研模型的 Decagon 与“按解决收费”的暗战",
+      "startTime": 2901.44,
+      "endTime": 3594.49
+    },
+    {
+      "title": "第六章：真正把 AI 客服用顺的人，为什么都把 AI 藏在后台？",
+      "startTime": 3594.49,
+      "endTime": 4317.01
+    },
+    {
+      "title": "第七章：如果老板明天让你救火——一套可落地的拆账、改造与进场框架",
+      "startTime": 4317.01,
+      "endTime": 4991.47
+    }
+  ],
+  "engine": "colab",
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-Base",
+  "script_sha256": "76255254c81f2ff44d4d5f24021a706439705908892a9a4a7dbd706148ec0c7e",
+  "rendered_at": "2027-01-01T18:30:36+00:00"
+}
